@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ficha de cerda</title>
+<meta name="claude:search" content="Ficha de una cerda que se abre al escanear su QR de caravana. Muestra genética, paridad, ubicación, etapa actual y la que sigue, la última condición corporal en una escala de colores, su evolución en un gráfico y el historial de partos. Pensada para el celular en el galpón.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: herramienta de galpón, clara y rápida, se lee con una mano y con guantes.
+   IDEA: la tarjeta de jaula de la cerda, con su número grande arriba.
+   PICTURE: la regla de condición corporal con la cerda marcada sobre ella.
+   COLOUR and TYPE: rosa piel como campo dominante, tinta oscura, acentos de la escala de CC; Archivo.
+   LAYOUT: una columna en el celular, dos en pantalla ancha. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141618);--ink:light-dark(#1b1f23,#eef0f2);--mute:light-dark(#5d6670,#a3abb3);--line:light-dark(#e4e7ea,#2b2f33);--pink:light-dark(#f7c9d4,#5a2433);--pinkink:light-dark(#4a1222,#ffe3ea);--card:light-dark(#f6f7f8,#1c1f22);--acc:#d6336c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,4vw,48px) max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+header.band{background:var(--pink);color:var(--pinkink)}
+.top{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between}
+h1{font-size:clamp(44px,12vw,76px);line-height:1;margin:6px 0 10px;font-weight:800;letter-spacing:-.02em}
+.chip{display:inline-block;padding:4px 12px;border-radius:999px;font-weight:600;font-size:14px;background:#fff8;color:inherit}
+.chip.baja{background:#1b1f23;color:#fff}
+.meta{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:17px}
+.meta b{font-weight:800}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:22px}
+@media(min-width:860px){.grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.card{background:var(--card);border-radius:14px;padding:18px}
+h2{font-size:20px;margin:0 0 12px;font-weight:800}
+.ahora{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.k{font-size:13px;color:var(--mute)}
+.v{font-size:22px;font-weight:800;white-space:nowrap}
+.next .v{color:var(--acc)}
+.scale{margin-top:18px}
+.bar{position:relative;display:flex;height:34px;border-radius:8px;overflow:hidden}
+.bar div{flex:var(--w);display:grid;place-items:center;font-size:12px;font-weight:600;color:#1b1f23}
+.pin{position:absolute;top:-8px;bottom:-8px;width:4px;margin-left:-2px;background:var(--ink);border-radius:2px}
+.pinlab{position:absolute;top:-34px;transform:translateX(-50%);font-weight:800;font-size:18px;white-space:nowrap}
+.ticks{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);margin-top:4px}
+.fig{position:relative;min-height:240px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:14px}
+.stats .v{font-size:26px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th{font-size:13px;color:var(--mute);font-weight:600}
+td:first-child,th:first-child,td.l,th.l{text-align:left}
+.obs{font-size:13px;color:var(--mute);white-space:normal}
+.busca{display:flex;gap:8px;flex-wrap:wrap}
+input{font:inherit;font-size:16px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:44px;flex:1 1 160px}
+button,.m{font:inherit;font-weight:600;min-height:44px;padding:0 16px;border-radius:10px;border:0;background:var(--ink);color:var(--bg);cursor:pointer}
+.m{background:var(--card);color:var(--ink);border:1px solid var(--line);min-height:40px;font-size:14px}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.muestras{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.msg{font-size:18px}
+footer{font-size:13px;color:var(--mute)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:9em;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:8.5em;margin-inline-start:-9em;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<main id="app"><div class="band wrap msg">Cargando ficha…</div></main>
+<section class="band wrap">
+  <div class="card">
+    <h2>Buscar otra cerda</h2>
+    <form class="busca" id="f"><input id="q" placeholder="Caravana, por ejemplo Z9798" autocomplete="off" aria-label="Caravana"><button>Ver ficha</button></form>
+    <div class="muestras" id="mu"></div>
+  </div>
+</section>
+<script>
+{
+const ESC=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const BANDS=[{n:'Muy flaca',a:5,b:10,c:'#f08c8c'},{n:'Flaca',a:10,b:13,c:'#f7c873'},{n:'Ideal',a:13,b:16,c:'#8fd19e'},{n:'Gorda',a:16,b:19,c:'#f7c873'},{n:'Muy gorda',a:19,b:24,c:'#f08c8c'}];
+const SIG={'Parto':'Destete','Destete':'Servicio','Servicio':'30 Días','30 Días':'60 Días','60 Días':'Preparto','Preparto':'Parto'};
+const band=v=>BANDS.find(x=>v>=x.a&&v<x.b)||(v<5?BANDS[0]:BANDS[4]);
+const fd=s=>{if(!s)return '—';const [y,m,d]=s.split('-');return `${d}/${m}/${y.slice(2)}`};
+const num=v=>v==null||v===''?'—':ESC(v);
+const app=document.getElementById('app');
+function getId(){const u=new URLSearchParams(location.search).get('id');if(u)return u.trim();return decodeURIComponent(location.hash.slice(1)).trim()}
+async function load(id){
+  if(!id){app.innerHTML='<div class="band wrap msg">Escaneá el QR de la caravana o buscá la cerda abajo.</div>';return}
+  app.innerHTML='<div class="band wrap msg">Cargando ficha de '+ESC(id)+'…</div>';
+  try{const r=await fetch('data/'+encodeURIComponent(id.toUpperCase())+'.json',{cache:'no-cache'});if(!r.ok)throw 0;render(await r.json())}
+  catch(e){app.innerHTML='<div class="band wrap msg">No encontramos la cerda <b>'+ESC(id)+'</b>. Revisá la caravana.</div>'}
+}
+function render(c){
+  const ult=c.ultima_cc, b=ult!=null?band(ult):null, baja=c.estado&&c.estado!=='Activa';
+  const pos=v=>Math.max(0,Math.min(100,(v-5)/(24-5)*100));
+  const ps=c.partos||[], nt=ps.filter(p=>p.nt!=null), nv=ps.filter(p=>p.nv!=null);
+  const avg=(a,k)=>a.length?(a.reduce((s,p)=>s+p[k],0)/a.length).toFixed(1):'—';
+  app.innerHTML=`
+  <header class="band"><div class="wrap">
+    <div class="top"><span class="k" style="color:inherit">Caravana</span><span class="chip ${baja?'baja':''}">${ESC(c.estado||'Activa')}${baja&&c.baja?' · '+fd(c.baja):''}</span></div>
+    <h1>${ESC(c.caravana)}</h1>
+    <div class="meta"><span>Genética <b>${num(c.genetica)}</b></span><span>Paridad <b>${num(c.paridad)}</b></span><span>Ubicación <b>${num(c.ubicacion)}</b></span></div>
+    ${baja&&c.motivo_baja?`<p>Motivo de baja: <b>${ESC(c.motivo_baja)}</b></p>`:''}
+  </div></header>
+  <div class="band wrap grid">
+    <section class="card">
+      <h2>Dónde está ahora</h2>
+      <div class="ahora">
+        <div><div class="k">Última etapa</div><div class="v">${num(c.ultima_etapa)}</div><div class="k">${fd(c.fecha_ultima_etapa)}</div></div>
+        <div class="next"><div class="k">Etapa siguiente</div><div class="v">${baja?'—':num(SIG[c.ultima_etapa])}</div></div>
+      </div>
+      <div class="scale" style="margin-top:46px">
+        <div class="bar">${BANDS.map(x=>`<div style="--w:${x.b-x.a};background:${x.c}">${x.n}</div>`).join('')}
+          ${ult!=null?`<span class="pin" style="left:${pos(ult)}%"></span><span class="pinlab" style="left:${Math.max(6,Math.min(94,pos(ult)))}%">CC ${ESC(ult)}</span>`:''}</div>
+        <div class="ticks"><span>5</span><span>10</span><span>13</span><span>16</span><span>19</span><span>24</span></div>
+        <p class="k">Última CC ${ult!=null?`<b>${ESC(ult)}</b> (${b.n.toLowerCase()})`:'sin medir'} · ${fd(c.fecha_ultima_cc)}</p>
+      </div>
+    </section>
+    <section class="card">
+      <h2>Condición corporal en el tiempo</h2>
+      <div class="fig"><svg id="cc" role="img" aria-label="Evolución de la condición corporal"></svg></div>
+    </section>
+  </div>
+  <section class="band wrap" style="padding-top:0">
+    <div class="card">
+      <h2>Historial de partos</h2>
+      <div class="stats">
+        <div><div class="k">Partos</div><div class="v">${ps.length}</div></div>
+        <div><div class="k">Nac. totales prom.</div><div class="v">${avg(nt,'nt')}</div></div>
+        <div><div class="k">Nac. vivos prom.</div><div class="v">${avg(nv,'nv')}</div></div>
+      </div>
+      ${ps.length?`<table class="stack"><thead><tr><th>Parto</th><th>Fecha</th><th>Totales</th><th>Vivos</th><th>Muertos</th><th>Momias</th><th>Peso camada</th><th>CC parto</th><th>CC destete</th><th>Puntos perdidos</th><th class="l">Descarte</th></tr></thead><tbody>
+      ${ps.slice().reverse().map(p=>`<tr><td><b>${num(p.n)}</b>${p.ind==='Si'?' · inducida':''}${p.asist==='Si'?' · asistida':''}</td><td>${fd(p.fecha)}</td><td>${num(p.nt)}</td><td>${num(p.nv)}</td><td>${num(p.nm)}</td><td>${num(p.mo)}</td><td>${p.peso!=null?ESC(p.peso)+' kg':'—'}</td><td>${num(p.cc)}</td><td>${num(p.cc_dest)}</td><td>${num(p.pts)}</td><td class="l">${p.descarte==='Si'?'Sí'+(p.motivo?': '+ESC(p.motivo):''):(p.descarte?ESC(p.descarte):'—')}</td></tr>
+      ${p.obs||p.obs_dest?`<tr><td colspan="11" class="obs">${p.obs?'Parto: '+ESC(p.obs):''}${p.obs&&p.obs_dest?' · ':''}${p.obs_dest?'Destete: '+ESC(p.obs_dest):''}</td></tr>`:''}`).join('')}
+      </tbody></table>`:'<p>Todavía no tiene partos registrados.</p>'}
+    </div>
+  </section>
+  <footer class="band wrap" style="padding-top:0">Datos actualizados al ${fd(c.actualizado)}.</footer>`;
+  drawCC(c.cc||[]);
+}
+let ccData=[];
+const svg=()=>document.getElementById('cc');
+function drawCC(d){ccData=d.filter(x=>x.cc!=null&&x.fecha);const s=svg();if(s)ro.observe(s.parentElement);draw()}
+function draw(){
+  const s=svg();if(!s)return;const W=s.clientWidth,H=s.clientHeight;if(!W)return;
+  const d=ccData;if(!d.length){s.innerHTML=`<text x="${W/2}" y="${H/2}" text-anchor="middle" fill="currentColor" font-size="15">Sin mediciones</text>`;return}
+  const L=30,R=12,T=12,B=34,t=d.map(x=>Date.parse(x.fecha+'T12:00:00')),t0=Math.min(...t),t1=Math.max(...t),span=Math.max(t1-t0,864e5);
+  const X=v=>L+(W-L-R)*(d.length===1?.5:(v-t0)/span),Y=v=>T+(H-T-B)*(1-(v-5)/(24-5));
+  let o=BANDS.map(b=>`<rect x="${L}" y="${Y(b.b)}" width="${W-L-R}" height="${Y(b.a)-Y(b.b)}" fill="${b.c}" opacity=".28"/>`).join('');
+  o+=[10,13,16,19].map(v=>`<text x="${L-6}" y="${Y(v)+4}" text-anchor="end" font-size="12" fill="currentColor" opacity=".7">${v}</text>`).join('');
+  o+=`<polyline fill="none" stroke="currentColor" stroke-width="2.5" points="${d.map((x,i)=>X(t[i])+','+Y(x.cc)).join(' ')}"/>`;
+  o+=d.map((x,i)=>`<circle cx="${X(t[i])}" cy="${Y(x.cc)}" r="5" fill="${band(x.cc).c}" stroke="currentColor" stroke-width="2"><title>${fd(x.fecha)} · ${ESC(x.etapa)} · CC ${ESC(x.cc)}</title></circle>`).join('');
+  const lab=[0,d.length-1].filter((v,i,a)=>a.indexOf(v)===i);
+  o+=lab.map(i=>`<text x="${X(t[i])}" y="${H-10}" text-anchor="${d.length===1?'middle':i?'end':'start'}" font-size="12" fill="currentColor" opacity=".7">${fd(d[i].fecha)}</text>`).join('');
+  s.innerHTML=o;
+}
+const ro=new ResizeObserver(draw);
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const v=document.getElementById('q').value.trim();if(v){location.hash=encodeURIComponent(v.toUpperCase())}});
+window.addEventListener('hashchange',()=>{load(getId());scrollTo(0,0)});
+fetch('muestras.json').then(r=>r.ok?r.json():[]).then(a=>{document.getElementById('mu').innerHTML=a.length?'<span class="k" style="width:100%">Cerdas de ejemplo:</span>'+a.map(x=>`<a class="m" href="#${encodeURIComponent(x)}" style="display:inline-grid;place-items:center;text-decoration:none">${ESC(x)}</a>`).join(''):'';if(!getId()&&a.length)load(a[0])}).catch(()=>{});
+load(getId());
+}
+</script>
+</body>
+</html>
