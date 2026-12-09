@@ -73,7 +73,7 @@ footer{font-size:13px;color:var(--mute)}
 {
 const ESC=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const BANDS=[{n:'Muy flaca',a:5,b:10,c:'#f08c8c'},{n:'Flaca',a:10,b:13,c:'#f7c873'},{n:'Ideal',a:13,b:16,c:'#8fd19e'},{n:'Gorda',a:16,b:19,c:'#f7c873'},{n:'Muy gorda',a:19,b:24,c:'#f08c8c'}];
-const SIG={'Parto':'Destete','Destete':'Servicio','Servicio':'30 Días','30 Días':'60 Días','60 Días':'Preparto','Preparto':'Parto'};
+const SIG={'Parto':'Destete','Preparto':'Destete','Destete':'35 días','35 días':'Preparto','Servicio':'Preparto','30 Días':'Preparto','60 Días':'Preparto'};
 const band=v=>BANDS.find(x=>v>=x.a&&v<x.b)||(v<5?BANDS[0]:BANDS[4]);
 const fd=s=>{if(!s)return '—';const [y,m,d]=s.split('-');return `${d}/${m}/${y.slice(2)}`};
 const num=v=>v==null||v===''?'—':ESC(v);
