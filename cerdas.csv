@@ -1,0 +1,3015 @@
+name,paridad,ultima_etapa,etapa_sig,paridad_sig,caliper_ant,fecha_ant,ubicacion
+AB-02,1,60 días,preparto,2,11.5,14/05/26,
+AB-100,2,Preparto,destete,2,14,06/08/26,V12-4
+AB-1000,1,Preparto,destete,1,14,23/08/26,N1-1-10
+AB-1003,1,Preparto,destete,1,15,25/08/26,N1-1-8
+AB-1007,1,Parto,destete,1,,,N2-1-1
+AB-1008,1,Parto,destete,1,,,N2-1-5
+AB-1009,1,Parto,destete,1,,,N2-1-7
+AB-1014,1,Parto,destete,1,,,N2-1-10
+AB-1016,1,Parto,destete,1,,,N2-1-8
+AB-1020,1,Parto,destete,1,,,N2-1-6
+AB-1023,1,Parto,destete,1,,,V1-6
+AB-1031,1,Parto,destete,1,,,V1-1
+AB-1033,1,Parto,destete,1,,,V1-17
+AB-1037,1,Parto,destete,1,,,V1-4
+AB-1039,1,Parto,destete,1,,,V1-8
+AB-1041,1,Parto,destete,1,,,V1-7
+AB-1042,1,Parto,destete,1,,,V1-9
+AB-1043,1,Parto,destete,1,,,V1-10
+AB-1044,1,Parto,destete,1,,,V1-5
+AB-1049,1,Parto,destete,1,,,V2-12
+AB-105,2,Preparto,destete,2,13,06/08/26,V12-3
+AB-1052,1,Parto,destete,1,,,V3-2
+AB-1056,1,Parto,destete,1,,,V7-2
+AB-1060,1,Parto,destete,1,,,V7-1
+AB-1061,1,Parto,destete,1,,,V7-6
+AB-1064,1,Parto,destete,1,,,V11-2
+AB-1066,1,Parto,destete,1,,,V11-1
+AB-1067,1,Parto,destete,1,,,V11-5
+AB-1069,1,Parto,destete,1,,,V12-7
+AB-1070,1,Parto,destete,1,,,V12-5
+AB-1072,1,Parto,destete,1,,,V12-6
+AB-1077,1,Parto,destete,1,,,V13-3
+AB-1078,1,Parto,destete,1,,,V13-1
+AB-1083,1,Parto,destete,1,,,V13-2
+AB-1085,1,Parto,destete,1,,,N3-1-8
+AB-1091,1,Parto,destete,1,,,N3-1-11
+AB-1093,1,Parto,destete,1,,,N3-1-4
+AB-1098,1,Parto,destete,1,,,N3-1-3
+AB-11,2,Preparto,destete,2,15,24/07/26,N1-1-5
+AB-1100,1,Parto,destete,1,,,N3-1-6
+AB-1101,1,Parto,destete,1,,,N3-1-10
+AB-1104,1,Parto,destete,1,,,N3-1-12
+AB-1105,1,Parto,destete,1,,,N3-1-5
+AB-1113,1,Parto,destete,1,,,N4-1-7
+AB-1116,1,Parto,destete,1,,,N4-1-8
+AB-1122,1,Parto,destete,1,,,N4-1-9
+AB-1123,1,Parto,destete,1,,,N4-1-6
+AB-1156,1,Parto,destete,1,,,N1-1-5
+AB-1159,1,Parto,destete,1,,,N1-1-4
+AB-1162,1,Parto,destete,1,,,N1-1-3
+AB-138,2,Preparto,destete,2,14,12/08/26,N3-1-9
+AB-139,2,Parto,destete,2,15.5,02/07/26,N2-1-12
+AB-141,2,Parto,destete,2,14.5,02/07/26,V7-3
+AB-151,2,Preparto,destete,2,15,12/08/26,N3-1-11
+AB-154,1,60 días,preparto,2,15,11/06/26,
+AB-156,2,Parto,destete,2,18,09/07/26,V10-8
+AB-165,2,Parto,destete,2,15,10/08/26,N4-1-8
+AB-166,2,Parto,destete,2,15,10/08/26,N4-1-2
+AB-167,2,Parto,destete,2,15,10/08/26,N4-1-5
+AB-168,2,Parto,destete,2,18,10/08/26,N4-1-1
+AB-181,2,Parto,destete,2,14.5,18/06/26,N5-1-4
+AB-183,2,Parto,destete,2,14.5,18/06/26,N5-1-8
+AB-185,1,60 días,preparto,2,15,16/07/26,
+AB-187,2,Parto,destete,2,17.5,16/07/26,N3-1-9
+AB-199,2,Preparto,destete,2,16,25/08/26,N1-1-2
+AB-200,2,Parto,destete,2,15,18/06/26,N5-1-10
+AB-210,2,Preparto,destete,2,14,22/08/26,N1-2-6
+AB-212,2,Preparto,destete,2,16,20/08/26,N1-1-4
+AB-213,2,Parto,destete,2,17,16/07/26,N3-2-5
+AB-214,2,Preparto,destete,2,15,24/08/26,N1-1-15
+AB-225,2,Parto,destete,2,15.5,25/06/26,N2-1-9
+AB-228,2,Parto,destete,2,13.5,25/06/26,N1-3-19
+AB-2345,1,Servicio,preparto,2,15,28/08/26,
+AB-237,2,Parto,destete,2,18,25/06/26,N2-1-4
+AB-249,2,Parto,destete,2,15.5,02/07/26,V1-3
+AB-254,1,60 días,preparto,2,16.5,23/07/26,
+AB-262,1,60 días,preparto,2,15.5,06/08/26,
+AB-264,2,Parto,destete,2,16.5,09/07/26,V12-3
+AB-28,2,Preparto,destete,2,17,26/07/26,N2-1-3
+AB-283,2,Parto,destete,2,17,23/07/26,N1-1-2
+AB-30,2,Preparto,destete,2,16,24/07/26,N2-1-4
+AB-300,2,Parto,destete,2,18,09/07/26,V12-4
+AB-303,2,Parto,destete,2,14.5,09/07/26,V10-1
+AB-322,2,Parto,destete,2,16,16/07/26,N3-1-2
+AB-326,1,Servicio,preparto,2,15,09/06/26,
+AB-329,2,Parto,destete,2,15,16/07/26,V14-24
+AB-331,1,60 días,preparto,2,14,16/07/26,
+AB-332,2,Parto,destete,2,14.5,16/07/26,N3-3-1
+AB-338,1,60 días,preparto,2,17,06/08/26,
+AB-339,1,60 días,preparto,2,17,06/08/26,
+AB-34,2,Preparto,destete,2,15,08/08/26,V13-4
+AB-342,2,Parto,destete,2,16,16/07/26,N3-4-7
+AB-352,1,60 días,preparto,2,16.5,16/07/26,
+AB-358,1,60 días,preparto,2,18,23/07/26,
+AB-364,1,60 días,preparto,2,15,23/07/26,
+AB-369,1,60 días,preparto,2,20,13/08/26,
+AB-38,2,Preparto,destete,2,14,27/07/26,N2-1-2
+AB-394,1,60 días,preparto,2,12.5,23/07/26,
+AB-397,1,60 días,preparto,2,15,20/08/26,
+AB-419,1,60 días,preparto,2,17,30/07/26,
+AB-424,1,60 días,preparto,2,14,30/07/26,
+AB-43,2,Parto,destete,2,14.5,18/06/26,N5-1-3
+AB-435,1,60 días,preparto,2,19,06/08/26,
+AB-436,1,60 días,preparto,2,14.5,30/07/26,
+AB-447,1,60 días,preparto,2,14.5,06/08/26,
+AB-4502,8,30 días,preparto,9,14,06/08/26,
+AB-4599,6,Preparto,destete,6,12,08/06/26,
+AB-467,1,60 días,preparto,2,16,06/08/26,
+AB-4687,8,Preparto,destete,8,14,06/07/26,V9-3
+AB-472,1,60 días,preparto,2,14,06/08/26,
+AB-475,1,60 días,preparto,2,14.5,06/08/26,
+AB-478,1,30 días,preparto,2,18,13/08/26,
+AB-479,1,60 días,preparto,2,15,06/08/26,
+AB-4885,8,Preparto,destete,8,15,05/08/26,V10-2
+AB-4899,7,60 días,preparto,8,17,25/06/26,
+AB-491,1,60 días,preparto,2,17,13/08/26,
+AB-500,1,60 días,preparto,2,17,13/08/26,
+AB-503,1,60 días,preparto,2,15.5,13/08/26,
+AB-507,1,60 días,preparto,2,15.5,13/08/26,
+AB-508,1,60 días,preparto,2,18,13/08/26,
+AB-516,1,60 días,preparto,2,17.5,20/08/26,
+AB-518,1,60 días,preparto,2,16.5,13/08/26,
+AB-525,1,60 días,preparto,2,17.5,20/08/26,
+AB-5256,7,60 días,preparto,8,16.5,27/08/26,
+AB-527,1,60 días,preparto,2,15,20/08/26,
+AB-532,1,30 días,preparto,2,16.5,20/08/26,
+AB-538,1,60 días,preparto,2,16,20/08/26,
+AB-5414,7,30 días,preparto,8,16,27/08/26,V14-18
+AB-5435,7,30 días,preparto,8,17.5,20/08/26,N2-1-14
+AB-545,1,60 días,preparto,2,17,20/08/26,
+AB-5462,7,30 días,preparto,8,16,20/08/26,N2-4-6
+AB-548,1,60 días,preparto,2,14,20/08/26,
+AB-549,0,Preparto,destete,0,18,26/05/26,
+AB-55,2,Preparto,destete,2,18,23/08/26,N1-1-16
+AB-557,1,60 días,preparto,2,15,27/08/26,
+AB-561,0,Preparto,destete,0,13,01/06/26,
+AB-564,1,60 días,preparto,2,16.5,27/08/26,
+AB-565,1,60 días,preparto,2,14.5,27/08/26,N1-2-2
+AB-568,1,Servicio,preparto,2,13,30/06/26,
+AB-571,1,60 días,preparto,2,14,27/08/26,
+AB-5774,7,Parto,destete,7,15,18/06/26,N5-3-9
+AB-578,1,60 días,preparto,2,11.5,27/08/26,
+AB-5806,7,Parto,destete,7,15,25/06/26,N2-1-11
+AB-584,0,Preparto,destete,0,17,04/06/26,
+AB-585,1,30 días,preparto,2,17,06/08/26,
+AB-590,0,Preparto,destete,0,15,04/06/26,
+AB-5961,6,60 días,preparto,7,17,23/07/26,
+AB-5968,7,Parto,destete,7,20,23/07/26,N1-1-10
+AB-597,1,30 días,preparto,2,16,06/08/26,
+AB-5989,6,60 días,preparto,7,18,06/08/26,
+AB-6031,6,60 días,preparto,7,14.5,30/07/26,
+AB-6056,6,60 días,preparto,7,18,13/08/26,
+AB-6062,5,Preparto,destete,5,18,04/06/26,
+AB-607,0,Preparto,destete,0,17,08/06/26,
+AB-6086,6,30 días,preparto,7,16,13/08/26,N1-4-11
+AB-610,1,30 días,preparto,2,17,27/08/26,
+AB-6100,6,60 días,preparto,7,18,27/08/26,
+AB-6109,6,60 días,preparto,7,16,13/08/26,
+AB-6125,6,60 días,preparto,7,10,27/08/26,
+AB-6132,6,60 días,preparto,7,17,20/08/26,
+AB-614,1,30 días,preparto,2,14,06/08/26,
+AB-615,1,30 días,preparto,2,15.5,06/08/26,
+AB-6166,6,30 días,preparto,7,14,27/08/26,V12-3
+AB-617,1,30 días,preparto,2,15.5,06/08/26,
+AB-6170,6,60 días,preparto,7,11,27/08/26,
+AB-6173,6,30 días,preparto,7,16,06/08/26,
+AB-6220,6,Servicio,preparto,7,14,10/07/26,
+AB-6268,6,30 días,preparto,7,16,27/08/26,V10-1
+AB-6275,6,30 días,preparto,7,15,20/08/26,V1-26
+AB-6286,6,30 días,preparto,7,14,20/08/26,V1-7
+AB-6330,6,30 días,preparto,7,15,27/08/26,V9-2
+AB-6342,6,Preparto,destete,6,14,07/07/26,
+AB-6358,6,Servicio,preparto,7,14,03/08/26,N3-2-13
+AB-6384,6,Preparto,destete,6,8,18/07/26,N5-2-4
+AB-639,1,30 días,preparto,2,15.5,06/08/26,N1-1-12
+AB-6397,5,60 días,preparto,6,16,11/06/26,
+AB-64,2,Preparto,destete,2,13,30/07/26,V1-6
+AB-640,1,30 días,preparto,2,17,13/08/26,N1-1-1
+AB-6405,5,60 días,preparto,6,18,04/06/26,
+AB-6408,6,Preparto,destete,6,13,19/07/26,N5-1-3
+AB-6410,6,Preparto,destete,6,7,24/07/26,N1-4-1
+AB-642,1,30 días,preparto,2,16,13/08/26,N1-1-2
+AB-6422,6,Preparto,destete,6,9,21/07/26,N1-2-18
+AB-6425,5,60 días,preparto,6,15,21/05/26,
+AB-6432,6,Preparto,destete,6,12,29/07/26,V1-30
+AB-6443,6,Preparto,destete,6,13,27/07/26,N2-2-19
+AB-6452,5,60 días,preparto,6,10,21/05/26,
+AB-646,1,30 días,preparto,2,16,13/08/26,N1-2-1
+AB-6463,6,Preparto,destete,6,13,02/08/26,V7-12
+AB-6484,6,Preparto,destete,6,12,31/07/26,V3-4
+AB-649,1,30 días,preparto,2,16,13/08/26,N1-1-3
+AB-6516,6,Preparto,destete,6,10,04/08/26,V9-11
+AB-6521,6,Preparto,destete,6,10,04/08/26,V12-6
+AB-6522,6,Preparto,destete,6,12,03/08/26,V10-11
+AB-6526,6,Preparto,destete,6,14,05/08/26,V12-19
+AB-656,1,30 días,preparto,2,14,13/08/26,
+AB-662,1,30 días,preparto,2,15,13/08/26,N2-3-11
+AB-6688,6,Parto,destete,6,14,25/06/26,N1-3-17
+AB-6693,5,60 días,preparto,6,14,23/07/26,
+AB-676,1,Servicio,preparto,2,6,20/07/26,V1-5
+AB-6775,4,Preparto,destete,4,14,08/06/26,
+AB-678,1,30 días,preparto,2,14.5,20/08/26,V1-3
+AB-6785,6,Parto,destete,6,16,16/07/26,N4-1-12
+AB-679,1,30 días,preparto,2,16,20/08/26,V1-1
+AB-68,1,60 días,preparto,2,13,28/05/26,
+AB-681,1,30 días,preparto,2,15.5,20/08/26,V1-23
+AB-688,1,30 días,preparto,2,12,20/08/26,V2-02
+AB-689,1,30 días,preparto,2,16,20/08/26,V2-03
+AB-690,1,30 días,preparto,2,16.5,20/08/26,V2-01
+AB-6937,6,Preparto,destete,6,13,12/08/26,V14-24
+AB-6953,5,60 días,preparto,6,16,20/08/26,
+AB-6957,4,Preparto,destete,4,14,01/06/26,
+AB-6975,5,30 días,preparto,6,17,06/08/26,
+AB-70,2,Preparto,destete,2,12,28/07/26,V1-7
+AB-7020,5,60 días,preparto,6,14,27/08/26,
+AB-7022,4,Preparto,destete,4,15,01/06/26,
+AB-703,1,30 días,preparto,2,14,20/08/26,V5-12
+AB-7037,5,30 días,preparto,6,16.5,06/08/26,
+AB-7039,5,60 días,preparto,6,14.5,27/08/26,
+AB-7065,5,30 días,preparto,6,17,06/08/26,
+AB-708,1,Servicio,preparto,2,14.5,22/07/26,V6-1
+AB-7083,5,60 días,preparto,6,15,27/08/26,
+AB-7111,4,Preparto,destete,4,12,08/06/26,
+AB-7117,5,30 días,preparto,6,16,13/08/26,N1-3-7
+AB-7123,5,Preparto,destete,5,17,19/06/26,N1-3-14
+AB-713,1,30 días,preparto,2,14,27/08/26,V8-1
+AB-7144,5,30 días,preparto,6,16.5,13/08/26,N1-4-14
+AB-7145,5,30 días,preparto,6,17.5,20/08/26,V3-05
+AB-7150,5,30 días,preparto,6,15,27/08/26,V6-9
+AB-7163,5,Preparto,destete,5,12,01/07/26,V9-4
+AB-7175,5,Preparto,destete,5,10,04/07/26,V9-12
+AB-721,1,Servicio,preparto,2,16,27/07/26,V11-1
+AB-7215,5,Preparto,destete,5,11,18/07/26,N4-3-6
+AB-7233,5,Servicio,preparto,6,14,07/08/26,N4-3-1
+AB-724,1,30 días,preparto,2,17.5,27/08/26,V11-7
+AB-7240,5,Preparto,destete,5,12,10/07/26,V14-22
+AB-727,1,30 días,preparto,2,16.5,27/08/26,V12-8
+AB-7271,5,Preparto,destete,5,11,21/07/26,N5-1-16
+AB-7274,5,Preparto,destete,5,12,09/08/26,V7-6
+AB-730,1,30 días,preparto,2,16.5,27/08/26,V12-7
+AB-7300,4,60 días,preparto,5,17,04/06/26,
+AB-7313,5,Preparto,destete,5,14,07/08/26,V9-7
+AB-7318,5,Preparto,destete,5,12,26/07/26,N2-1-15
+AB-732,1,Servicio,preparto,2,13.5,29/07/26,V12-10
+AB-734,1,30 días,preparto,2,16,27/08/26,V12-9
+AB-7347,4,60 días,preparto,5,17.5,23/07/26,
+AB-7376,4,60 días,preparto,5,17.5,23/07/26,
+AB-7382,5,Parto,destete,5,15,28/05/26,N2-2-1
+AB-7393,4,60 días,preparto,5,12,04/06/26,
+AB-741,1,Servicio,preparto,2,13,31/07/26,V13-12
+AB-7412,5,Preparto,destete,5,12,04/08/26,V9-2
+AB-7478,5,Parto,destete,5,14.5,16/07/26,V14-14
+AB-748,1,Servicio,preparto,2,17,30/07/26,V13-10
+AB-75,2,Preparto,destete,2,16,03/08/26,V5-4
+AB-754,1,Servicio,preparto,2,15,03/08/26,N3-1-11
+AB-7541,5,Parto,destete,5,16,02/07/26,V1-43
+AB-7569,5,Parto,destete,5,18,16/07/26,V14-22
+AB-76,2,Preparto,destete,2,16,30/07/26,V1-4
+AB-7606,5,Parto,destete,5,15,09/07/26,V9-9
+AB-763,1,Preparto,destete,1,14,07/07/26,
+AB-7655,5,Parto,destete,5,12,16/07/26,V14-23
+AB-7658,4,60 días,preparto,5,14,23/07/26,
+AB-766,1,Servicio,preparto,2,8,04/08/26,N3-1-10
+AB-7668,4,30 días,preparto,5,16,06/08/26,
+AB-7675,4,30 días,preparto,5,14,06/08/26,
+AB-7698,5,Parto,destete,5,16,23/07/26,N1-1-1
+AB-770,1,Preparto,destete,1,13,07/07/26,
+AB-771,1,Servicio,preparto,2,10,03/08/26,N3-1-9
+AB-7722,4,60 días,preparto,5,17,30/07/26,
+AB-7731,4,60 días,preparto,5,16,30/07/26,
+AB-7740,4,60 días,preparto,5,17,06/08/26,
+AB-7749,5,Parto,destete,5,14,23/07/26,N1-1-12
+AB-7761,4,60 días,preparto,5,14,06/08/26,
+AB-7770,4,60 días,preparto,5,14,06/08/26,
+AB-7774,4,60 días,preparto,5,16,13/08/26,
+AB-7779,4,60 días,preparto,5,14,13/08/26,
+AB-7781,4,60 días,preparto,5,16.5,13/08/26,
+AB-7785,4,30 días,preparto,5,12,06/08/26,
+AB-7789,4,60 días,preparto,5,14,06/08/26,
+AB-779,1,Preparto,destete,1,16,07/07/26,
+AB-7814,4,Servicio,preparto,5,12,31/07/26,V13-19
+AB-784,1,Servicio,preparto,2,10,06/08/26,N4-1-10
+AB-7841,4,60 días,preparto,5,14,20/08/26,
+AB-7854,3,Preparto,destete,3,13,01/06/26,
+AB-7856,4,30 días,preparto,5,11.5,13/08/26,N2-1-8
+AB-7866,4,60 días,preparto,5,14,27/08/26,
+AB-7874,4,60 días,preparto,5,16,27/08/26,
+AB-788,1,Preparto,destete,1,18,16/07/26,N4-1-9
+AB-7882,4,60 días,preparto,5,14,27/08/26,
+AB-7889,4,Servicio,preparto,5,15,31/07/26,V13-09
+AB-7892,4,30 días,preparto,5,14,06/08/26,
+AB-7896,3,Preparto,destete,3,14,02/06/26,
+AB-79,2,Preparto,destete,2,15,02/08/26,V5-2
+AB-7902,4,Preparto,destete,4,17,19/07/26,N5-2-12
+AB-7912,4,Preparto,destete,4,13,30/07/26,V4-11
+AB-7916,4,30 días,preparto,5,14,13/08/26,N1-1-5
+AB-7922,4,Preparto,destete,4,10,17/07/26,N4-4-2
+AB-7928,4,60 días,preparto,5,15,28/05/26,
+AB-7931,4,30 días,preparto,5,15.5,20/08/26,N2-1-6
+AB-7939,4,30 días,preparto,5,14.5,20/08/26,V4-04
+AB-7944,4,Servicio,preparto,5,14,31/07/26,V13-06
+AB-7945,4,30 días,preparto,5,16,27/08/26,V7-3
+AB-7958,4,30 días,preparto,5,18,27/08/26,V12-2
+AB-7959,4,Preparto,destete,4,14,27/06/26,V1-18
+AB-7965,4,30 días,preparto,5,14.5,20/08/26,V6-3
+AB-797,1,Preparto,destete,1,15,17/07/26,N5-1-10
+AB-7975,4,Servicio,preparto,5,13,29/07/26,V12-48
+AB-798,1,Preparto,destete,1,15,19/07/26,N5-1-8
+AB-7988,4,30 días,preparto,5,17,27/08/26,V10-12
+AB-8004,4,Servicio,preparto,5,10,31/07/26,V13-22
+AB-8005,3,60 días,preparto,4,16,07/05/26,
+AB-8009,4,Preparto,destete,4,14,25/07/26,N2-3-7
+AB-801,1,Preparto,destete,1,16,18/07/26,N5-1-9
+AB-8018,4,Servicio,preparto,5,14,04/08/26,N3-1-3
+AB-8042,4,Preparto,destete,4,17,17/07/26,N4-2-10
+AB-8048,4,Servicio,preparto,5,15.5,07/08/26,N4-2-2
+AB-8064,4,Parto,destete,4,16,02/07/26,N2-4-8
+AB-8066,3,60 días,preparto,4,15,11/06/26,
+AB-8069,4,Preparto,destete,4,12,19/07/26,N5-2-6
+AB-8073,4,Preparto,destete,4,11,23/07/26,N1-1-13
+AB-8074,4,Parto,destete,4,13,10/08/26,N4-1-7
+AB-8080,3,60 días,preparto,4,16,02/07/26,
+AB-809,1,Preparto,destete,1,15,20/07/26,N5-1-7
+AB-8093,4,Preparto,destete,4,10,17/07/26,N5-1-4
+AB-8099,4,Preparto,destete,4,14,25/07/26,N1-3-3
+AB-8121,4,Preparto,destete,4,16,02/08/26,V5-1
+AB-8124,4,Preparto,destete,4,16,31/07/26,V2-8
+AB-8125,4,Preparto,destete,4,16,31/07/26,V1-3
+AB-8130,4,Preparto,destete,4,12,29/07/26,V2-10
+AB-814,1,Preparto,destete,1,15,20/07/26,N5-1-6
+AB-8145,4,Preparto,destete,4,10,30/07/26,V5-3
+AB-8150,4,Preparto,destete,4,11,31/07/26,V1-2
+AB-8162,4,Preparto,destete,4,16,21/08/26,N1-1-1
+AB-823,1,Preparto,destete,1,17,21/07/26,N5-1-11
+AB-825,1,Preparto,destete,1,13,22/07/26,N1-1-3
+AB-826,1,Preparto,destete,1,11,22/07/26,N1-1-1
+AB-8294,4,Preparto,destete,4,15,14/08/26,N3-1-4
+AB-8302,4,Parto,destete,4,16,09/07/26,V9-4
+AB-832,1,Preparto,destete,1,17,26/07/26,N1-1-4
+AB-8320,4,Parto,destete,4,14,16/07/26,N4-1-1
+AB-8328,3,30 días,preparto,4,16,18/06/26,
+AB-833,1,Preparto,destete,1,16,03/08/26,V5-10
+AB-8337,4,Parto,destete,4,14.5,18/06/26,N5-3-12
+AB-8347,3,60 días,preparto,4,16.5,16/07/26,
+AB-835,1,Preparto,destete,1,14,20/07/26,N1-1-2
+AB-8353,4,Preparto,destete,4,14,23/08/26,N1-1-5
+AB-838,1,Preparto,destete,1,14,22/07/26,N1-1-18
+AB-8380,4,Parto,destete,4,15,02/07/26,V4-11
+AB-8386,4,Parto,destete,4,16,25/06/26,N2-3-11
+AB-8393,4,Parto,destete,4,17.5,02/07/26,N2-3-4
+AB-8401,4,Parto,destete,4,17.5,02/07/26,V5-11
+AB-8405,4,Parto,destete,4,15.5,02/07/26,N2-4-2
+AB-8420,3,60 días,preparto,4,14,23/07/26,
+AB-8426,4,Parto,destete,4,12,16/07/26,N4-1-5
+AB-8436,4,Parto,destete,4,16.5,02/07/26,V6-12
+AB-8458,4,Parto,destete,4,17,09/07/26,V12-16
+AB-8468,3,60 días,preparto,4,14.5,20/08/26,
+AB-847,1,Preparto,destete,1,16,24/07/26,N2-1-5
+AB-849,1,Preparto,destete,1,16,25/07/26,N2-1-6
+AB-8496,3,60 días,preparto,4,16,20/08/26,
+AB-8518,3,60 días,preparto,4,12,13/08/26,
+AB-8519,3,60 días,preparto,4,16,30/07/26,
+AB-8530,3,60 días,preparto,4,15,13/08/26,
+AB-8559,3,60 días,preparto,4,15,30/07/26,
+AB-856,1,Preparto,destete,1,15,25/07/26,N2-1-8
+AB-8581,3,60 días,preparto,4,14.5,06/08/26,
+AB-8599,3,60 días,preparto,4,17,06/08/26,
+AB-860,1,Preparto,destete,1,15,26/07/26,N2-1-1
+AB-8600,3,60 días,preparto,4,18,30/07/26,
+AB-8604,3,60 días,preparto,4,14.5,06/08/26,
+AB-8629,3,60 días,preparto,4,14,20/08/26,
+AB-863,1,Preparto,destete,1,16,28/07/26,N2-1-7
+AB-8658,3,30 días,preparto,4,12,13/08/26,N1-3-3
+AB-868,1,Preparto,destete,1,16,01/08/26,V1-9
+AB-8680,2,Preparto,destete,2,14,26/05/26,
+AB-8682,3,30 días,preparto,4,10.5,06/08/26,N1-2-15
+AB-869,1,Preparto,destete,1,16,30/07/26,V1-8
+AB-8690,3,60 días,preparto,4,14,20/08/26,
+AB-8691,3,30 días,preparto,4,16,27/08/26,V12-49
+AB-871,1,Preparto,destete,1,11,25/07/26,V1-10
+AB-872,1,Preparto,destete,1,14,30/07/26,V5-9
+AB-8723,2,Preparto,destete,2,10,04/06/26,
+AB-8724,2,Preparto,destete,2,10,01/06/26,
+AB-873,1,Preparto,destete,1,16,01/08/26,V5-7
+AB-8748,3,30 días,preparto,4,14,27/08/26,V12-1
+AB-8761,3,30 días,preparto,4,16,06/08/26,
+AB-8765,3,30 días,preparto,4,14.5,06/08/26,
+AB-8769,3,30 días,preparto,4,14.5,06/08/26,
+AB-8777,3,30 días,preparto,4,15,13/08/26,
+AB-8779,2,Preparto,destete,2,13,08/06/26,
+AB-8780,3,30 días,preparto,4,14,13/08/26,
+AB-8791,3,30 días,preparto,4,14,13/08/26,
+AB-8802,3,Preparto,destete,3,13,24/07/26,N1-1-7
+AB-881,1,Preparto,destete,1,16,31/07/26,V5-8
+AB-8810,3,30 días,preparto,4,18,13/08/26,N1-1-4
+AB-8812,3,30 días,preparto,4,16,13/08/26,N1-4-10
+AB-8824,3,30 días,preparto,4,15,13/08/26,N1-3-18
+AB-8833,3,Preparto,destete,3,14,25/06/26,N2-2-16
+AB-884,1,Preparto,destete,1,16,05/08/26,V8-1
+AB-8846,3,Preparto,destete,3,12,25/07/26,N1-4-10
+AB-8849,3,Preparto,destete,3,14,23/07/26,N1-1-8
+AB-8854,3,30 días,preparto,4,14.5,20/08/26,
+AB-8868,3,30 días,preparto,4,10.5,27/08/26,V6-8
+AB-888,1,Preparto,destete,1,18,05/08/26,V8-2
+AB-8884,3,30 días,preparto,4,14.5,27/08/26,V12-6
+AB-8892,3,Servicio,preparto,4,15,29/07/26,V12-40
+AB-8903,3,30 días,preparto,4,16.5,27/08/26,V12-45
+AB-8907,3,30 días,preparto,4,14,27/08/26,V12-51
+AB-8908,3,Preparto,destete,3,11,28/07/26,V1-1
+AB-8910,3,30 días,preparto,4,15.5,20/08/26,V10-7
+AB-8915,3,Servicio,preparto,4,13,04/08/26,V14-12
+AB-8917,3,Servicio,preparto,4,11,31/07/26,V13-02
+AB-8920,3,Servicio,preparto,4,12,30/07/26,V13-08
+AB-8922,3,Preparto,destete,3,10,26/07/26,N2-2-10
+AB-8924,3,Servicio,preparto,4,12,31/07/26,V13-04
+AB-8949,3,Servicio,preparto,4,13,04/08/26,N3-1-2
+AB-8955,3,Servicio,preparto,4,9,03/08/26,V14-09
+AB-896,1,Preparto,destete,1,18,08/08/26,V12-10
+AB-8961,3,Servicio,preparto,4,16,06/08/26,N4-2-9
+AB-8967,3,Preparto,destete,3,10,26/07/26,V1-39
+AB-8968,3,Servicio,preparto,4,8,04/08/26,N3-2-18
+AB-8970,3,Preparto,destete,3,12,11/08/26,V13-34
+AB-8974,2,60 días,preparto,3,13,14/05/26,
+AB-8979,3,Preparto,destete,3,14,09/07/26,N3-1-1
+AB-898,1,Preparto,destete,1,18,06/08/26,V12-11
+AB-8985,3,Preparto,destete,3,16,15/07/26,N4-1-8
+AB-8986,3,Servicio,preparto,4,14.5,06/08/26,N4-1-1
+AB-899,1,Preparto,destete,1,18,05/08/26,V12-9
+AB-8995,3,Preparto,destete,3,12,17/07/26,N4-4-4
+AB-90,2,Preparto,destete,2,14,31/07/26,V5-5
+AB-900,1,Preparto,destete,1,18,04/08/26,V12-13
+AB-9000,3,Preparto,destete,3,14,05/08/26,V9-3
+AB-9007,3,Preparto,destete,3,7,27/07/26,N2-2-6
+AB-901,1,Preparto,destete,1,18,06/08/26,V12-8
+AB-9026,3,Preparto,destete,3,14,20/07/26,N5-2-11
+AB-9029,3,Preparto,destete,3,13,09/08/26,N3-1-8
+AB-9030,3,30 días,preparto,4,14,23/07/26,N5-3-8
+AB-9035,3,Preparto,destete,3,13,23/07/26,N5-1-1
+AB-9036,2,60 días,preparto,3,12.5,21/05/26,
+AB-9038,3,Preparto,destete,3,12,07/08/26,V13-31
+AB-9039,3,Preparto,destete,3,15,09/08/26,V13-2
+AB-904,1,Preparto,destete,1,17,09/08/26,V12-7
+AB-9042,3,30 días,preparto,4,18,23/07/26,N5-3-19
+AB-9043,3,Preparto,destete,3,13,07/08/26,V12-41
+AB-9046,2,60 días,preparto,3,7,21/05/26,
+AB-9050,3,Preparto,destete,3,10,25/07/26,N1-1-6
+AB-906,1,Preparto,destete,1,18,07/08/26,V12-12
+AB-9064,3,Preparto,destete,3,13,27/07/26,N2-4-5
+AB-9086,3,Preparto,destete,3,15,24/08/26,N1-1-17
+AB-9093,3,Preparto,destete,3,16,25/07/26,N2-2-9
+AB-9097,3,Preparto,destete,3,12,25/07/26,N2-3-6
+AB-9099,3,Preparto,destete,3,13,25/07/26,N1-1-9
+AB-9100,3,Preparto,destete,3,10,29/07/26,V1-51
+AB-9111,3,Parto,destete,3,15.5,25/06/26,N5-1-6
+AB-9123,3,Preparto,destete,3,14,30/07/26,V1-40
+AB-9132,3,Preparto,destete,3,15,04/08/26,V7-7
+AB-9136,3,Parto,destete,3,16,25/06/26,N2-3-12
+AB-9138,3,Preparto,destete,3,16,09/08/26,V12-2
+AB-9146,3,Preparto,destete,3,13,03/08/26,V5-6
+AB-9147,3,Parto,destete,3,19,25/06/26,N2-1-3
+AB-9149,2,60 días,preparto,3,14,28/05/26,
+AB-9157,3,Parto,destete,3,18.5,02/07/26,V8-1
+AB-9158,3,Preparto,destete,3,13,03/08/26,V7-11
+AB-9168,3,Parto,destete,3,14,25/06/26,N1-3-15
+AB-9172,2,30 días,preparto,3,14.5,07/05/26,
+AB-9173,3,Preparto,destete,3,11,07/08/26,V13-1
+AB-918,1,Preparto,destete,1,16,10/08/26,V13-6
+AB-9181,2,60 días,preparto,3,16,25/06/26,
+AB-9182,3,Preparto,destete,3,13,07/08/26,V11-9
+AB-9183,2,60 días,preparto,3,17,11/06/26,
+AB-9185,3,Parto,destete,3,15,25/06/26,N2-3-18
+AB-9192,3,Preparto,destete,3,14,07/08/26,V10-5
+AB-9207,3,Preparto,destete,3,14,07/08/26,V13-3
+AB-9209,3,Preparto,destete,3,14,08/08/26,V12-5
+AB-9214,3,Parto,destete,3,14,11/06/26,V13-5
+AB-9228,3,Parto,destete,3,16,02/07/26,V1-35
+AB-9230,3,Preparto,destete,3,14,07/08/26,V12-1
+AB-9246,3,Parto,destete,3,15,10/08/26,N4-1-10
+AB-9253,2,60 días,preparto,3,12,09/07/26,
+AB-9256,3,Parto,destete,3,15,10/08/26,N4-1-13
+AB-9269,3,Parto,destete,3,15,10/08/26,N4-1-6
+AB-9281,3,Parto,destete,3,14.5,18/06/26,N5-1-1
+AB-9286,3,Parto,destete,3,14,18/06/26,N5-4-3
+AB-9289,3,Parto,destete,3,16.5,25/06/26,N2-2-18
+AB-9291,3,Parto,destete,3,15,16/07/26,N3-2-6
+AB-9301,2,60 días,preparto,3,15,16/07/26,
+AB-9302,3,Parto,destete,3,16,18/06/26,N5-1-2
+AB-9305,3,Parto,destete,3,15.5,25/06/26,N2-2-17
+AB-9309,2,30 días,preparto,3,12,18/06/26,
+AB-931,1,Preparto,destete,1,16,13/08/26,V14-3
+AB-9314,3,Preparto,destete,3,14,21/08/26,N1-1-12
+AB-9315,3,Preparto,destete,3,15,24/08/26,N1-1-9
+AB-9316,3,Preparto,destete,3,14,23/08/26,N1-1-11
+AB-9318,3,Preparto,destete,3,17,22/08/26,N1-1-3
+AB-9332,3,Parto,destete,3,16,25/06/26,N2-1-2
+AB-9336,3,Parto,destete,3,14.5,02/07/26,V1-2
+AB-934,1,Preparto,destete,1,14,10/08/26,V14-2
+AB-9351,2,60 días,preparto,3,14.5,30/07/26,
+AB-9356,3,Parto,destete,3,16.5,23/07/26,N1-2-18
+AB-9358,3,Parto,destete,3,16,09/07/26,V11-3
+AB-9361,2,60 días,preparto,3,19,23/07/26,
+AB-9362,3,Parto,destete,3,,,V3-1
+AB-9364,3,Parto,destete,3,16,02/07/26,V4-9
+AB-9389,3,Parto,destete,3,20,02/07/26,V7-10
+AB-939,1,Preparto,destete,1,17,13/08/26,N3-1-10
+AB-9393,3,Parto,destete,3,17,09/07/26,V12-1
+AB-9397,2,60 días,preparto,3,15.5,30/07/26,
+AB-9398,2,60 días,preparto,3,14.5,23/07/26,
+AB-940,1,Preparto,destete,1,14,11/08/26,N3-1-2
+AB-9406,3,Parto,destete,3,15,09/07/26,V10-5
+AB-9411,2,60 días,preparto,3,10,09/07/26,
+AB-9414,3,Parto,destete,3,16,09/07/26,V12-2
+AB-9415,2,60 días,preparto,3,14,30/07/26,
+AB-9416,2,60 días,preparto,3,12.5,30/07/26,
+AB-9423,3,Parto,destete,3,13.5,09/07/26,V12-48
+AB-9424,2,60 días,preparto,3,18,30/07/26,
+AB-9433,3,Parto,destete,3,15.5,09/07/26,V13-4
+AB-9434,2,60 días,preparto,3,16.5,30/07/26,
+AB-9442,3,Parto,destete,3,14,16/07/26,N3-4-18
+AB-9444,3,Parto,destete,3,15,16/07/26,N3-4-9
+AB-9450,3,Parto,destete,3,16,16/07/26,N4-1-13
+AB-9454,3,Parto,destete,3,14.5,16/07/26,N3-3-5
+AB-9456,2,60 días,preparto,3,15,13/08/26,
+AB-9459,2,60 días,preparto,3,15,13/08/26,
+AB-9461,3,Parto,destete,3,15,16/07/26,N3-1-1
+AB-9465,3,Parto,destete,3,15.5,16/07/26,N3-4-5
+AB-9466,3,Parto,destete,3,12,23/07/26,N4-1-2
+AB-9469,2,60 días,preparto,3,15,30/07/26,
+AB-947,1,Preparto,destete,1,16,13/08/26,N3-1-3
+AB-9470,2,60 días,preparto,3,14,13/08/26,
+AB-9481,2,60 días,preparto,3,17,20/08/26,
+AB-949,1,Preparto,destete,1,17,10/08/26,N3-1-7
+AB-9494,3,Parto,destete,3,15,16/07/26,N4-1-3
+AB-9497,3,Parto,destete,3,14,16/07/26,N4-1-4
+AB-9502,2,60 días,preparto,3,15,06/08/26,
+AB-951,1,Preparto,destete,1,18,15/08/26,N3-1-1
+AB-9510,2,60 días,preparto,3,14,23/07/26,
+AB-9519,2,60 días,preparto,3,16.5,20/08/26,
+AB-9520,3,Parto,destete,3,14,23/07/26,N1-1-6
+AB-9521,2,60 días,preparto,3,15.5,30/07/26,
+AB-9522,2,60 días,preparto,3,15,23/07/26,
+AB-9524,2,30 días,preparto,3,15.5,06/08/26,
+AB-9534,2,60 días,preparto,3,15.5,30/07/26,
+AB-9538,2,60 días,preparto,3,14.5,23/07/26,
+AB-954,1,Parto,destete,1,,,N4-1-14
+AB-955,1,Parto,destete,1,16,10/08/26,N4-1-9
+AB-9554,2,60 días,preparto,3,18,27/08/26,
+AB-9557,2,60 días,preparto,3,16,30/07/26,
+AB-9560,2,60 días,preparto,3,17,20/08/26,
+AB-9561,2,60 días,preparto,3,17.5,30/07/26,
+AB-9597,2,Servicio,preparto,3,12,12/06/26,
+AB-960,1,Parto,destete,1,18,10/08/26,N4-1-12
+AB-9604,2,30 días,preparto,3,19,06/08/26,
+AB-9616,2,60 días,preparto,3,14,06/08/26,
+AB-962,1,Parto,destete,1,15,10/08/26,N4-1-4
+AB-9622,2,60 días,preparto,3,15.5,06/08/26,
+AB-9626,2,30 días,preparto,3,14,13/08/26,N1-1-6
+AB-9632,2,60 días,preparto,3,16.5,02/07/26,
+AB-9636,2,60 días,preparto,3,18,27/08/26,
+AB-9637,2,30 días,preparto,3,16,06/08/26,
+AB-9642,2,60 días,preparto,3,15.5,13/08/26,
+AB-965,1,Parto,destete,1,17,10/08/26,N4-1-3
+AB-967,1,Parto,destete,1,18,10/08/26,N4-1-11
+AB-9677,2,60 días,preparto,3,11.5,27/08/26,
+AB-9681,2,60 días,preparto,3,14,20/08/26,
+AB-9689,2,30 días,preparto,3,14.5,27/08/26,V13-44
+AB-9704,2,60 días,preparto,3,16,27/08/26,
+AB-9705,2,Servicio,preparto,3,13,23/07/26,V5-01
+AB-9707,2,30 días,preparto,3,16,20/08/26,V6-2
+AB-9710,2,60 días,preparto,3,18,20/08/26,
+AB-9712,2,Servicio,preparto,3,12,04/08/26,N3-1-7
+AB-9717,2,60 días,preparto,3,14.5,27/08/26,
+AB-9720,2,60 días,preparto,3,14.5,27/08/26,
+AB-9724,2,Servicio,preparto,3,10,27/07/26,V10-6
+AB-9725,2,60 días,preparto,3,14.5,20/08/26,
+AB-9728,2,60 días,preparto,3,15,27/08/26,
+AB-9730,1,Preparto,destete,1,10,04/06/26,
+AB-9739,1,Preparto,destete,1,13,04/06/26,
+AB-9741,2,Servicio,preparto,3,13,06/08/26,N4-1-2
+AB-9747,2,30 días,preparto,3,15,06/08/26,
+AB-9754,2,Servicio,preparto,3,12,27/07/26,V12-5
+AB-9758,2,30 días,preparto,3,16,06/08/26,
+AB-9762,2,60 días,preparto,3,15.5,27/08/26,
+AB-977,1,Parto,destete,1,,,N5-1-9
+AB-9784,2,30 días,preparto,3,12,06/08/26,
+AB-9786,2,30 días,preparto,3,14,06/08/26,
+AB-9788,2,Preparto,destete,2,14,05/07/26,V13-13
+AB-979,1,Parto,destete,1,,,N5-1-5
+AB-9791,2,30 días,preparto,3,14,06/08/26,
+AB-9800,2,30 días,preparto,3,16,13/08/26,
+AB-9802,1,Preparto,destete,1,14,08/06/26,
+AB-9821,2,30 días,preparto,3,18.5,20/08/26,N2-1-3
+AB-9824,2,30 días,preparto,3,16.5,20/08/26,N2-1-2
+AB-9828,2,30 días,preparto,3,14,20/08/26,N2-1-5
+AB-9833,2,Preparto,destete,2,16,30/07/26,V4-4
+AB-984,1,Parto,destete,1,,,N5-1-7
+AB-9841,2,Servicio,preparto,3,13,16/07/26,N2-1-1
+AB-9850,2,30 días,preparto,3,15.5,20/08/26,V1-2
+AB-9857,2,30 días,preparto,3,14.5,20/08/26,
+AB-987,2,Preparto,destete,2,14,23/06/26,V1-4
+AB-9887,2,30 días,preparto,3,15.5,27/08/26,V12-4
+AB-9895,2,30 días,preparto,3,14.5,20/08/26,V8-4
+AB-9901,2,Servicio,preparto,3,14,31/07/26,V13-03
+AB-9911,2,Preparto,destete,2,13,30/07/26,V1-5
+AB-9918,2,Servicio,preparto,3,10,30/07/26,V13-07
+AB-9919,1,60 días,preparto,2,14.5,07/05/26,
+AB-992,1,Preparto,destete,1,16,22/08/26,N1-1-13
+AB-9921,2,Servicio,preparto,3,14.5,31/07/26,V13-11
+AB-9926,2,Servicio,preparto,3,12.5,31/07/26,V13-05
+AB-9936,2,Servicio,preparto,3,12,04/08/26,N3-1-4
+AB-994,1,Preparto,destete,1,14,23/08/26,N1-1-14
+AB-9942,2,Preparto,destete,2,15,07/07/26,
+AB-9945,2,Preparto,destete,2,16,07/07/26,
+AB-9956,2,Servicio,preparto,3,6.5,07/08/26,N4-1-3
+AB-9961,2,Servicio,preparto,3,15,04/08/26,N3-1-6
+AB-997,1,Preparto,destete,1,15,25/08/26,N1-1-6
+AB-9972,2,Servicio,preparto,3,14,07/08/26,N4-1-4
+AB-9976,2,Servicio,preparto,3,13,07/08/26,N4-1-6
+AB-9977,2,Preparto,destete,2,15,21/07/26,N5-1-2
+AB-9982,2,Preparto,destete,2,18,18/07/26,N4-3-13
+AB-9985,2,Servicio,preparto,3,13,07/08/26,N4-1-5
+AB-999,1,Preparto,destete,1,19,27/08/26,N1-1-7
+AB-9990,2,Preparto,destete,2,11,19/07/26,N5-1-5
+AB-9991,2,Preparto,destete,2,9,22/07/26,N1-1-10
+AB-9992,2,Preparto,destete,2,15,17/07/26,N4-1-7
+AB-9996,2,Preparto,destete,2,14,07/08/26,V14-1
+AB_1245,1,Preparto,destete,1,20,01/09/26,
+AB_2345,2,Preparto,destete,2,9,01/09/26,
+AV-7169,5,Preparto,destete,5,16,25/06/26,V1-31
+AV-7972,4,Preparto,destete,4,12,24/06/26,V1-35
+AV-8854,3,Preparto,destete,3,11,27/06/26,V1-28
+X6533,6,Parto,destete,6,19,10/08/26,N4-3-11
+Y01,2,Preparto,destete,2,14,21/07/26,N5-4-10
+Y04,2,Preparto,destete,2,14,17/07/26,N4-3-8
+Y05,2,Preparto,destete,2,13,19/07/26,N5-1-19
+Y06,2,Preparto,destete,2,16,20/07/26,N5-1-15
+Y07,2,Preparto,destete,2,16,07/08/26,V13-36
+Y09,1,60 días,preparto,2,14,21/05/26,
+Y10,2,Preparto,destete,2,15,24/07/26,N1-1-12
+Y1001,1,Parto,destete,1,,,N1-3-13
+Y1002,1,Parto,destete,1,,,N1-3-5
+Y1004,1,Parto,destete,1,,,N1-3-12
+Y1006,1,Parto,destete,1,,,N2-2-16
+Y101,2,Preparto,destete,2,16,06/08/26,V12-38
+Y1010,1,Parto,destete,1,,,N2-2-05
+Y1011,1,Parto,destete,1,,,N2-2-09
+Y1013,1,Parto,destete,1,,,N2-1-16
+Y1015,1,Parto,destete,1,,,N2-1-19
+Y1017,1,Parto,destete,1,,,N2-2-06
+Y1018,1,Parto,destete,1,,,N2-2-03
+Y1019,1,Parto,destete,1,,,N2-1-18
+Y102,2,Preparto,destete,2,12,04/08/26,V12-49
+Y1021,1,Parto,destete,1,,,N2-2-08
+Y1022,1,Parto,destete,1,,,V1-22
+Y1024,1,Parto,destete,1,,,V1-20
+Y1025,1,Parto,destete,1,,,V1-26
+Y1026,1,Parto,destete,1,,,V1-25
+Y1027,1,Parto,destete,1,,,V1-19
+Y1028,1,Parto,destete,1,,,V1-12
+Y103,2,Preparto,destete,2,17,06/08/26,V11-1
+Y1030,1,Parto,destete,1,,,V1-23
+Y1032,1,Parto,destete,1,,,V1-16
+Y1034,1,Parto,destete,1,,,V1-13
+Y1035,1,Parto,destete,1,,,V1-40
+Y1036,1,Parto,destete,1,,,V2-3
+Y1038,1,Parto,destete,1,,,V1-11
+Y1040,1,Parto,destete,1,,,V2-1
+Y1045,1,Parto,destete,1,,,V1-39
+Y1047,1,Parto,destete,1,,,V2-6
+Y1048,1,Parto,destete,1,,,V2-4
+Y1050,1,Parto,destete,1,,,V2-9
+Y1055,1,Parto,destete,1,,,V7-8
+Y1057,1,Parto,destete,1,,,V7-4
+Y1058,1,Parto,destete,1,,,V7-9
+Y1059,1,Parto,destete,1,,,V7-11
+Y106,2,Parto,destete,2,18,02/07/26,V1-50
+Y1062,1,Parto,destete,1,,,V9-2
+Y1063,1,Parto,destete,1,,,V11-9
+Y1065,1,Parto,destete,1,,,V11-4
+Y107,2,Preparto,destete,2,14,07/08/26,V12-43
+Y1071,1,Parto,destete,1,,,V12-33
+Y1073,1,Parto,destete,1,,,V13-6
+Y1074,1,Parto,destete,1,,,V13-15
+Y1076,1,Parto,destete,1,,,V13-18
+Y1079,1,Parto,destete,1,,,V13-16
+Y108,2,Preparto,destete,2,14,07/08/26,V12-36
+Y1080,1,Parto,destete,1,,,V13-24
+Y1081,1,Parto,destete,1,,,V13-10
+Y1082,1,Parto,destete,1,,,V13-12
+Y1084,1,Parto,destete,1,,,V13-13
+Y1087,1,Parto,destete,1,,,N3-4-17
+Y1088,1,Parto,destete,1,,,N3-4-6
+Y1089,1,Parto,destete,1,,,N3-1-15
+Y1090,1,Parto,destete,1,,,N3-1-17
+Y1091,1,Parto,destete,1,,,V13-22
+Y1092,1,Parto,destete,1,,,N3-1-13
+Y1094,1,Parto,destete,1,,,N3-2-10
+Y1095,1,Parto,destete,1,,,N3-2-18
+Y1096,1,Parto,destete,1,,,N3-2-8
+Y1099,1,Parto,destete,1,,,N3-2-13
+Y110,2,Parto,destete,2,16,02/07/26,V1-49
+Y1103,1,Parto,destete,1,,,N3-2-15
+Y1106,1,Parto,destete,1,,,N3-2-11
+Y1107,1,Parto,destete,1,,,N3-4-8
+Y1108,1,Parto,destete,1,,,N3-1-14
+Y111,2,Preparto,destete,2,16,05/08/26,V12-29
+Y1110,1,Parto,destete,1,,,N3-3-8
+Y1111,1,Parto,destete,1,,,N3-2-19
+Y112,2,Preparto,destete,2,16,05/08/26,V12-16
+Y113,2,Preparto,destete,2,14,06/08/26,V12-27
+Y114,2,Preparto,destete,2,16,05/08/26,V12-15
+Y115,2,Preparto,destete,2,18,04/08/26,V12-32
+Y117,2,Parto,destete,2,17.5,02/07/26,V1-38
+Y118,2,Preparto,destete,2,16,07/08/26,V12-42
+Y120,1,60 días,preparto,2,16,04/06/26,
+Y121,2,Preparto,destete,2,14,06/08/26,V12-12
+Y124,0,Preparto,destete,0,19,08/06/26,
+Y125,2,Preparto,destete,2,16,09/08/26,V12-47
+Y126,2,Preparto,destete,2,16,09/08/26,V13-35
+Y127,2,Parto,destete,2,15,09/07/26,V12-25
+Y128,2,Preparto,destete,2,14,10/08/26,V13-51
+Y129,2,Parto,destete,2,18,09/07/26,V10-12
+Y130,2,Preparto,destete,2,21,11/08/26,V14-19
+Y131,2,Preparto,destete,2,16,13/08/26,N3-3-2
+Y133,2,Parto,destete,2,18,02/07/26,V5-5
+Y134,2,Preparto,destete,2,15,11/08/26,V14-5
+Y135,2,Preparto,destete,2,14,12/08/26,N3-3-10
+Y137,2,Parto,destete,2,18,09/07/26,V13-36
+Y14,1,60 días,preparto,2,14.5,21/05/26,
+Y142,1,60 días,preparto,2,12,11/06/26,
+Y143,2,Preparto,destete,2,15,12/08/26,N3-4-19
+Y144,2,Parto,destete,2,18,10/08/26,N4-2-8
+Y145,1,60 días,preparto,2,14.5,18/06/26,
+Y146,2,Preparto,destete,2,17,12/08/26,N3-4-8
+Y147,2,Preparto,destete,2,14,14/08/26,N3-4-9
+Y149,2,Preparto,destete,2,14,12/08/26,N3-3-9
+Y150,2,Preparto,destete,2,16,13/08/26,N3-4-11
+Y152,2,Parto,destete,2,14,02/07/26,V3-12
+Y153,2,Preparto,destete,2,18,12/08/26,N3-2-19
+Y155,2,Preparto,destete,2,14,14/08/26,N3-3-11
+Y159,2,Preparto,destete,2,16,15/08/26,N3-2-16
+Y16,2,Preparto,destete,2,16,23/07/26,N1-3-13
+Y160,1,30 días,preparto,2,13,14/05/26,
+Y161,2,Preparto,destete,2,15,13/08/26,N3-1-18
+Y162,2,Preparto,destete,2,18,11/08/26,N3-4-15
+Y163,2,Parto,destete,2,18,02/07/26,V1-45
+Y164,1,60 días,preparto,2,16.5,18/06/26,
+Y170,2,Parto,destete,2,20,10/08/26,N4-2-5
+Y171,2,Parto,destete,2,21,10/08/26,N4-3-5
+Y172,2,Preparto,destete,2,18,13/08/26,N3-4-4
+Y173,2,Parto,destete,2,16,10/08/26,N4-2-6
+Y174,2,Parto,destete,2,20,10/08/26,N4-2-7
+Y176,2,Parto,destete,2,16,10/08/26,N4-2-19
+Y177,1,30 días,preparto,2,14.5,21/05/26,
+Y178,2,Parto,destete,2,16,10/08/26,N4-2-17
+Y179,1,30 días,preparto,2,14,21/05/26,
+Y180,2,Parto,destete,2,14,10/08/26,N4-2-16
+Y182,2,Parto,destete,2,14,10/08/26,N4-2-3
+Y184,2,Parto,destete,2,20,10/08/26,N4-3-18
+Y186,2,Parto,destete,2,16,10/08/26,N4-4-11
+Y188,2,Parto,destete,2,16.5,18/06/26,N5-4-18
+Y189,2,Parto,destete,2,16,10/08/26,N4-3-19
+Y19,2,Preparto,destete,2,19,24/07/26,N1-3-7
+Y191,2,Parto,destete,2,14.5,18/06/26,N5-2-9
+Y192,2,Parto,destete,2,16.5,18/06/26,N5-4-16
+Y195,2,Parto,destete,2,20,18/06/26,N5-3-18
+Y196,2,Parto,destete,2,16.5,18/06/26,N5-4-13
+Y197,2,Parto,destete,2,17,10/08/26,N4-4-9
+Y202,2,Parto,destete,2,16,18/06/26,N5-4-2
+Y203,2,Preparto,destete,2,17,18/08/26,N1-2-3
+Y204,2,Parto,destete,2,14.5,16/07/26,N3-4-10
+Y207,2,Preparto,destete,2,16,21/08/26,N1-2-17
+Y208,2,Parto,destete,2,13.5,18/06/26,N5-2-8
+Y21,2,Preparto,destete,2,16,23/07/26,N5-3-1
+Y218,2,Parto,destete,2,14,25/06/26,N1-4-8
+Y219,2,Preparto,destete,2,19,23/08/26,N1-2-16
+Y220,2,Parto,destete,2,14.5,25/06/26,N1-3-7
+Y221,2,Parto,destete,2,16,25/06/26,V1-15
+Y223,2,Preparto,destete,2,10,23/08/26,N1-2-18
+Y224,2,Parto,destete,2,15,25/06/26,N2-2-04
+Y226,2,Parto,destete,2,14,25/06/26,N1-3-8
+Y227,2,Parto,destete,2,14.5,25/06/26,V1-28
+Y229,2,Parto,destete,2,17,16/07/26,N4-1-15
+Y23,2,Parto,destete,2,17,18/06/26,N5-3-15
+Y230,2,Parto,destete,2,15,25/06/26,N1-3-10
+Y231,1,60 días,preparto,2,15,25/06/26,
+Y232,2,Parto,destete,2,,,N2-2-01
+Y235,2,Parto,destete,2,18,02/07/26,V1-14
+Y238,2,Parto,destete,2,16,25/06/26,V1-42
+Y239,2,Parto,destete,2,16,02/07/26,V1-24
+Y240,2,Parto,destete,2,14,25/06/26,N2-2-11
+Y242,1,60 días,preparto,2,15,23/07/26,
+Y244,2,Parto,destete,2,15,25/06/26,N2-2-15
+Y245,2,Parto,destete,2,17,02/07/26,N2-3-2
+Y247,2,Parto,destete,2,14.5,02/07/26,V6-4
+Y248,1,60 días,preparto,2,15,25/06/26,
+Y25,1,60 días,preparto,2,14,18/06/26,
+Y250,1,60 días,preparto,2,17,23/07/26,
+Y252,2,Parto,destete,2,15,02/07/26,V1-36
+Y253,2,Parto,destete,2,14.5,02/07/26,V2-8
+Y255,2,Parto,destete,2,16,25/06/26,V1-52
+Y256,2,Parto,destete,2,17.5,02/07/26,V1-32
+Y257,2,Parto,destete,2,14.5,02/07/26,N2-1-13
+Y259,2,Parto,destete,2,14,02/07/26,V1-30
+Y26,2,Parto,destete,2,18,10/08/26,N4-3-17
+Y260,2,Parto,destete,2,15,02/07/26,V2-7
+Y261,2,Parto,destete,2,18,02/07/26,V1-21
+Y263,1,60 días,preparto,2,14.5,23/07/26,
+Y265,2,Parto,destete,2,18,09/07/26,V12-26
+Y266,2,Parto,destete,2,18,02/07/26,V6-8
+Y267,2,Parto,destete,2,14.5,02/07/26,V8-10
+Y269,2,Parto,destete,2,16,02/07/26,V6-3
+Y27,2,Preparto,destete,2,13,18/07/26,N5-2-16
+Y271,2,Parto,destete,2,17,02/07/26,V8-9
+Y272,2,Parto,destete,2,14,02/07/26,V2-10
+Y273,2,Parto,destete,2,14,02/07/26,V8-4
+Y274,2,Parto,destete,2,15,02/07/26,V2-11
+Y275,2,Parto,destete,2,14.5,02/07/26,V8-12
+Y276,2,Parto,destete,2,14.5,02/07/26,V8-5
+Y281,2,Parto,destete,2,19,09/07/26,V12-14
+Y282,2,Parto,destete,2,15,09/07/26,V12-50
+Y284,2,Parto,destete,2,15,09/07/26,V9-12
+Y285,2,Parto,destete,2,17,02/07/26,V7-12
+Y286,2,Parto,destete,2,16,02/07/26,V8-7
+Y287,1,60 días,preparto,2,14.5,09/07/26,
+Y288,2,Parto,destete,2,16,09/07/26,V12-12
+Y289,2,Parto,destete,2,16.5,02/07/26,V8-11
+Y29,2,Preparto,destete,2,19,18/07/26,N2-2-12
+Y290,2,Parto,destete,2,16.5,09/07/26,V12-34
+Y291,2,Parto,destete,2,16,02/07/26,V7-7
+Y292,2,Parto,destete,2,18,09/07/26,V12-10
+Y293,2,Parto,destete,2,16,09/07/26,V12-47
+Y294,2,Parto,destete,2,15,09/07/26,V6-7
+Y296,2,Parto,destete,2,18,09/07/26,V12-17
+Y299,1,60 días,preparto,2,17.5,06/08/26,
+Y301,2,Parto,destete,2,19,09/07/26,V12-32
+Y302,2,Parto,destete,2,18,09/07/26,V12-31
+Y306,2,Parto,destete,2,18,09/07/26,V12-46
+Y307,2,Parto,destete,2,15.5,09/07/26,V12-36
+Y308,2,Parto,destete,2,18.5,09/07/26,V13-8
+Y309,2,Parto,destete,2,16,09/07/26,V13-14
+Y31,2,Preparto,destete,2,22,27/07/26,N2-4-6
+Y310,2,Parto,destete,2,14,09/07/26,V13-19
+Y311,2,Parto,destete,2,16.5,09/07/26,V12-37
+Y312,2,Parto,destete,2,17,09/07/26,N3-4-4
+Y313,2,Parto,destete,2,16,09/07/26,V12-8
+Y315,1,60 días,preparto,2,17,30/07/26,
+Y316,1,60 días,preparto,2,17.5,30/07/26,
+Y317,2,Parto,destete,2,16,09/07/26,V12-45
+Y318,1,60 días,preparto,2,17,09/07/26,
+Y32,2,Parto,destete,2,16,18/06/26,N5-4-10
+Y320,2,Parto,destete,2,18.5,09/07/26,V13-26
+Y323,2,Parto,destete,2,18,09/07/26,V13-7
+Y324,2,Parto,destete,2,20.5,09/07/26,V14-4
+Y325,2,Parto,destete,2,16.5,09/07/26,V13-17
+Y33,2,Parto,destete,2,16,10/08/26,N4-4-2
+Y330,2,Parto,destete,2,17,09/07/26,V13-9
+Y333,2,Parto,destete,2,15.5,09/07/26,V14-19
+Y335,2,Parto,destete,2,15,16/07/26,N3-3-19
+Y336,2,Parto,destete,2,16,16/07/26,N3-1-19
+Y337,2,Parto,destete,2,15,16/07/26,N3-3-18
+Y340,2,Parto,destete,2,17,16/07/26,N3-3-13
+Y341,2,Parto,destete,2,15.5,16/07/26,N3-4-2
+Y343,2,Parto,destete,2,14,16/07/26,N3-2-9
+Y344,2,Parto,destete,2,15,16/07/26,N4-1-19
+Y347,1,60 días,preparto,2,16,13/08/26,
+Y348,1,60 días,preparto,2,18,13/08/26,
+Y349,2,Parto,destete,2,14,16/07/26,N3-2-4
+Y351,2,Parto,destete,2,14,16/07/26,N3-2-14
+Y353,2,Parto,destete,2,16,16/07/26,N1-2-5
+Y354,2,Parto,destete,2,14,16/07/26,N4-1-16
+Y357,1,60 días,preparto,2,15.5,16/07/26,
+Y359,1,60 días,preparto,2,16,23/07/26,
+Y36,2,Preparto,destete,2,16,24/07/26,N1-3-8
+Y360,1,60 días,preparto,2,14.5,23/07/26,
+Y361,1,60 días,preparto,2,14.5,23/07/26,
+Y363,1,60 días,preparto,2,16,23/07/26,
+Y366,1,60 días,preparto,2,15,13/08/26,
+Y367,1,60 días,preparto,2,16.5,13/08/26,
+Y368,1,60 días,preparto,2,14.5,23/07/26,
+Y371,1,60 días,preparto,2,14.5,23/07/26,
+Y372,1,60 días,preparto,2,14.5,16/07/26,
+Y373,1,60 días,preparto,2,16,23/07/26,
+Y374,1,60 días,preparto,2,15.5,23/07/26,
+Y376,1,60 días,preparto,2,14,23/07/26,
+Y378,1,60 días,preparto,2,17,23/07/26,
+Y379,1,60 días,preparto,2,17,20/08/26,
+Y381,1,60 días,preparto,2,15.5,23/07/26,
+Y383,1,60 días,preparto,2,19,23/07/26,
+Y385,1,60 días,preparto,2,15,23/07/26,
+Y386,2,Parto,destete,2,15.5,23/07/26,N1-1-14
+Y387,1,60 días,preparto,2,12.5,23/07/26,
+Y388,2,Parto,destete,2,17,23/07/26,N1-2-4
+Y389,2,Parto,destete,2,14,23/07/26,N1-1-13
+Y39,2,Preparto,destete,2,13,25/07/26,N2-1-18
+Y390,2,Parto,destete,2,18,23/07/26,N1-2-1
+Y391,1,60 días,preparto,2,14,23/07/26,
+Y392,1,60 días,preparto,2,12.5,23/07/26,
+Y393,2,Parto,destete,2,14.5,23/07/26,N1-2-12
+Y396,2,Parto,destete,2,19,23/07/26,N1-1-19
+Y398,1,60 días,preparto,2,14.5,23/07/26,
+Y399,2,Parto,destete,2,18,23/07/26,N1-1-17
+Y401,1,60 días,preparto,2,18,23/07/26,
+Y403,1,60 días,preparto,2,17.5,23/07/26,
+Y404,1,60 días,preparto,2,18,30/07/26,
+Y406,1,60 días,preparto,2,18.5,30/07/26,
+Y407,1,60 días,preparto,2,20,30/07/26,
+Y408,1,60 días,preparto,2,14.5,30/07/26,
+Y409,1,60 días,preparto,2,18.5,30/07/26,
+Y410,1,60 días,preparto,2,18,30/07/26,
+Y411,1,60 días,preparto,2,19,20/08/26,
+Y412,1,60 días,preparto,2,14,23/07/26,
+Y413,1,60 días,preparto,2,19,30/07/26,
+Y414,1,60 días,preparto,2,16,30/07/26,
+Y416,1,60 días,preparto,2,18,30/07/26,
+Y417,1,60 días,preparto,2,15.5,30/07/26,
+Y418,1,60 días,preparto,2,15,30/07/26,
+Y421,1,60 días,preparto,2,16,30/07/26,
+Y422,1,60 días,preparto,2,14.5,30/07/26,
+Y426,1,60 días,preparto,2,14,30/07/26,
+Y427,1,60 días,preparto,2,17.5,30/07/26,
+Y428,1,60 días,preparto,2,16.5,06/08/26,
+Y429,1,60 días,preparto,2,17,30/07/26,
+Y431,1,60 días,preparto,2,14.5,30/07/26,
+Y432,1,60 días,preparto,2,19,30/07/26,
+Y433,1,60 días,preparto,2,14.5,30/07/26,
+Y434,1,60 días,preparto,2,16,30/07/26,
+Y437,1,60 días,preparto,2,14,13/08/26,
+Y44,2,Preparto,destete,2,19,25/07/26,N2-4-14
+Y440,1,60 días,preparto,2,15,30/07/26,
+Y441,1,60 días,preparto,2,17,30/07/26,
+Y443,1,60 días,preparto,2,16,06/08/26,
+Y444,1,60 días,preparto,2,14.5,06/08/26,
+Y445,1,60 días,preparto,2,12.5,30/07/26,
+Y446,1,60 días,preparto,2,16.5,30/07/26,
+Y448,1,60 días,preparto,2,15,30/07/26,
+Y449,1,60 días,preparto,2,15,06/08/26,
+Y450,1,60 días,preparto,2,15.5,06/08/26,
+Y452,1,60 días,preparto,2,14,06/08/26,
+Y454,1,60 días,preparto,2,16,06/08/26,
+Y455,1,60 días,preparto,2,18,06/08/26,
+Y457,1,60 días,preparto,2,13,06/08/26,
+Y458,1,60 días,preparto,2,16,06/08/26,
+Y459,1,60 días,preparto,2,14.5,06/08/26,
+Y46,2,Preparto,destete,2,16,26/07/26,N2-2-5
+Y460,1,60 días,preparto,2,14.5,06/08/26,
+Y461,1,60 días,preparto,2,16.5,06/08/26,
+Y462,1,60 días,preparto,2,14,06/08/26,
+Y463,1,60 días,preparto,2,15,06/08/26,
+Y464,1,60 días,preparto,2,15,06/08/26,
+Y466,1,60 días,preparto,2,16.5,06/08/26,
+Y468,1,60 días,preparto,2,17,06/08/26,
+Y469,1,60 días,preparto,2,16,06/08/26,
+Y47,1,60 días,preparto,2,14.5,21/05/26,
+Y470,1,60 días,preparto,2,16,13/08/26,
+Y471,1,60 días,preparto,2,14.5,06/08/26,
+Y473,1,60 días,preparto,2,16,06/08/26,
+Y474,1,60 días,preparto,2,15.5,06/08/26,
+Y476,1,60 días,preparto,2,13,13/08/26,
+Y477,1,Servicio,preparto,2,13,15/06/26,
+Y481,1,60 días,preparto,2,17,13/08/26,
+Y482,1,30 días,preparto,2,18,06/08/26,
+Y483,1,60 días,preparto,2,14.5,13/08/26,
+Y484,1,30 días,preparto,2,15,06/08/26,
+Y485,1,60 días,preparto,2,16.5,13/08/26,
+Y486,1,60 días,preparto,2,15.5,06/08/26,
+Y487,1,Servicio,preparto,2,16,15/06/26,
+Y488,1,60 días,preparto,2,17,13/08/26,
+Y490,1,60 días,preparto,2,16,13/08/26,
+Y492,1,60 días,preparto,2,17,13/08/26,
+Y493,1,60 días,preparto,2,16,13/08/26,
+Y494,1,60 días,preparto,2,15,13/08/26,
+Y495,1,30 días,preparto,2,15,06/08/26,
+Y496,1,60 días,preparto,2,17,13/08/26,
+Y497,1,60 días,preparto,2,16,13/08/26,
+Y499,1,60 días,preparto,2,16,13/08/26,
+Y502,1,60 días,preparto,2,17,13/08/26,
+Y504,1,60 días,preparto,2,15,13/08/26,
+Y505,1,60 días,preparto,2,14.5,13/08/26,
+Y506,1,30 días,preparto,2,18.5,20/08/26,
+Y509,1,60 días,preparto,2,16,13/08/26,
+Y51,2,Preparto,destete,2,16,30/07/26,V1-43
+Y510,1,60 días,preparto,2,15,13/08/26,
+Y511,1,60 días,preparto,2,14,13/08/26,
+Y512,1,60 días,preparto,2,15,13/08/26,
+Y514,1,30 días,preparto,2,19,06/08/26,
+Y515,1,60 días,preparto,2,16,13/08/26,
+Y517,1,60 días,preparto,2,14,13/08/26,
+Y519,1,60 días,preparto,2,14,13/08/26,
+Y52,2,Preparto,destete,2,14,30/07/26,V1-29
+Y520,1,60 días,preparto,2,16,13/08/26,
+Y522,1,60 días,preparto,2,18,20/08/26,
+Y523,1,60 días,preparto,2,14.5,13/08/26,
+Y524,1,60 días,preparto,2,17,20/08/26,
+Y526,1,60 días,preparto,2,19.5,20/08/26,
+Y528,1,60 días,preparto,2,14,13/08/26,
+Y529,1,60 días,preparto,2,20,20/08/26,
+Y530,1,60 días,preparto,2,20,20/08/26,
+Y531,1,60 días,preparto,2,18.5,20/08/26,
+Y533,1,60 días,preparto,2,14.5,13/08/26,
+Y534,1,60 días,preparto,2,16,20/08/26,
+Y535,1,30 días,preparto,2,18,13/08/26,
+Y536,1,30 días,preparto,2,18,06/08/26,
+Y537,0,Preparto,destete,0,15,26/05/26,
+Y539,0,Preparto,destete,0,16,26/05/26,
+Y54,1,60 días,preparto,2,14,28/05/26,
+Y540,1,60 días,preparto,2,12.5,20/08/26,
+Y541,1,30 días,preparto,2,15,20/08/26,
+Y542,1,60 días,preparto,2,18,20/08/26,
+Y543,1,60 días,preparto,2,20.5,20/08/26,
+Y544,1,60 días,preparto,2,15,20/08/26,
+Y546,0,Preparto,destete,0,18,26/05/26,
+Y547,1,Servicio,preparto,2,12.5,26/06/26,
+Y550,1,60 días,preparto,2,16,20/08/26,
+Y551,0,Preparto,destete,0,14,01/06/26,
+Y552,1,60 días,preparto,2,14.5,20/08/26,
+Y553,1,60 días,preparto,2,18,20/08/26,
+Y554,1,60 días,preparto,2,16,20/08/26,
+Y555,1,30 días,preparto,2,17,20/08/26,
+Y556,0,Preparto,destete,0,16,01/06/26,
+Y558,0,Preparto,destete,0,18,01/06/26,
+Y559,1,60 días,preparto,2,15.5,20/08/26,
+Y56,2,Preparto,destete,2,18,31/07/26,V1-23
+Y560,1,60 días,preparto,2,14.5,27/08/26,
+Y562,1,30 días,preparto,2,16,13/08/26,
+Y563,1,60 días,preparto,2,16,20/08/26,
+Y566,1,60 días,preparto,2,16,27/08/26,
+Y567,1,30 días,preparto,2,17,06/08/26,
+Y568,1,60 días,preparto,2,14,27/08/26,
+Y569,1,60 días,preparto,2,14,27/08/26,
+Y570,1,60 días,preparto,2,17,27/08/26,
+Y572,1,60 días,preparto,2,14.5,27/08/26,
+Y574,1,60 días,preparto,2,16.5,27/08/26,
+Y576,1,60 días,preparto,2,14.5,27/08/26,
+Y577,1,60 días,preparto,2,16,27/08/26,
+Y579,0,Preparto,destete,0,16,04/06/26,
+Y58,2,Preparto,destete,2,12,29/07/26,V1-50
+Y580,1,60 días,preparto,2,14,27/08/26,
+Y582,1,60 días,preparto,2,14.5,27/08/26,
+Y583,1,60 días,preparto,2,16.5,27/08/26,
+Y586,1,30 días,preparto,2,17,06/08/26,
+Y587,0,Preparto,destete,0,15,04/06/26,
+Y588,1,60 días,preparto,2,16,27/08/26,
+Y589,1,60 días,preparto,2,16.5,27/08/26,
+Y59,2,Preparto,destete,2,14,28/07/26,V1-41
+Y591,0,Preparto,destete,0,15,04/06/26,
+Y592,1,60 días,preparto,2,17,27/08/26,
+Y593,1,60 días,preparto,2,14,27/08/26,
+Y594,1,30 días,preparto,2,17,06/08/26,
+Y595,1,60 días,preparto,2,16,27/08/26,
+Y596,1,60 días,preparto,2,15,27/08/26,
+Y598,1,30 días,preparto,2,15,06/08/26,
+Y599,1,60 días,preparto,2,14,27/08/26,
+Y60,2,Preparto,destete,2,13,02/08/26,V2-6
+Y601,1,30 días,preparto,2,14,06/08/26,
+Y602,1,30 días,preparto,2,17,06/08/26,
+Y605,1,30 días,preparto,2,15,06/08/26,
+Y608,1,30 días,preparto,2,15.5,06/08/26,
+Y609,1,30 días,preparto,2,16.5,06/08/26,
+Y61,2,Preparto,destete,2,20,31/07/26,V1-26
+Y611,1,30 días,preparto,2,12.5,06/08/26,
+Y613,1,30 días,preparto,2,17.5,06/08/26,
+Y615,0,Preparto,destete,0,19,08/06/26,
+Y616,1,30 días,preparto,2,12,06/08/26,
+Y618,1,Servicio,preparto,2,10,10/07/26,
+Y619,1,30 días,preparto,2,16,06/08/26,
+Y62,2,Parto,destete,2,16,10/08/26,N4-4-3
+Y620,1,Servicio,preparto,2,11,11/07/26,
+Y621,1,30 días,preparto,2,16,06/08/26,
+Y623,1,30 días,preparto,2,16,06/08/26,
+Y624,1,30 días,preparto,2,17,06/08/26,
+Y625,1,30 días,preparto,2,15,06/08/26,
+Y626,1,30 días,preparto,2,18,06/08/26,
+Y627,1,30 días,preparto,2,14.5,06/08/26,
+Y628,1,30 días,preparto,2,19,06/08/26,
+Y63,2,Preparto,destete,2,15,30/07/26,V1-25
+Y632,1,30 días,preparto,2,15,27/08/26,
+Y633,1,30 días,preparto,2,16,13/08/26,N2-4-12
+Y634,1,30 días,preparto,2,15,06/08/26,
+Y635,1,Servicio,preparto,2,14.5,13/07/26,
+Y636,1,30 días,preparto,2,15,13/08/26,
+Y637,1,30 días,preparto,2,14,27/08/26,
+Y638,0,Preparto,destete,0,16,08/06/26,
+Y641,1,30 días,preparto,2,14,13/08/26,N1-3-1
+Y644,1,30 días,preparto,2,16.5,13/08/26,N2-4-13
+Y645,1,30 días,preparto,2,15,13/08/26,N1-2-3
+Y647,1,30 días,preparto,2,16,13/08/26,N1-2-10
+Y648,1,30 días,preparto,2,16,13/08/26,N1-4-1
+Y650,1,30 días,preparto,2,17,13/08/26,N1-4-2
+Y651,1,30 días,preparto,2,17,13/08/26,N1-1-8
+Y652,1,30 días,preparto,2,16,13/08/26,N1-2-9
+Y653,1,30 días,preparto,2,16,13/08/26,N1-1-13
+Y654,1,30 días,preparto,2,17,13/08/26,N1-2-18
+Y658,1,Preparto,destete,1,17,22/06/26,N1-2-11
+Y659,1,30 días,preparto,2,16,13/08/26,N1-2-12
+Y660,1,Servicio,preparto,2,17,15/07/26,N1-1-15
+Y661,1,30 días,preparto,2,17,13/08/26,N2-3-15
+Y663,1,30 días,preparto,2,17.5,13/08/26,
+Y664,1,30 días,preparto,2,18,13/08/26,
+Y665,1,30 días,preparto,2,17,13/08/26,N2-3-16
+Y666,1,30 días,preparto,2,14,13/08/26,N2-3-10
+Y667,1,30 días,preparto,2,15,13/08/26,N2-3-12
+Y668,1,30 días,preparto,2,14,13/08/26,N2-4-17
+Y669,1,30 días,preparto,2,16,13/08/26,N2-3-14
+Y67,2,Parto,destete,2,16.5,25/06/26,N1-4-6
+Y670,1,Servicio,preparto,2,14.5,15/07/26,N2-3-17
+Y671,1,Preparto,destete,1,15,26/06/26,N2-4-14
+Y672,1,30 días,preparto,2,17,13/08/26,N2-4-19
+Y673,1,30 días,preparto,2,13,13/08/26,N2-4-18
+Y677,1,30 días,preparto,2,15,20/08/26,V1-21
+Y680,1,Preparto,destete,1,16,29/06/26,V1-25
+Y684,1,30 días,preparto,2,17.5,20/08/26,V1-48
+Y685,1,30 días,preparto,2,14,13/08/26,V1-47
+Y686,1,Servicio,preparto,2,14,21/07/26,V2-11
+Y687,1,Preparto,destete,1,16,28/06/26,V2-08
+Y691,1,30 días,preparto,2,15,20/08/26,V2-05
+Y692,1,30 días,preparto,2,15,20/08/26,V2-04
+Y693,1,Servicio,preparto,2,17,20/07/26,V2-06
+Y694,1,30 días,preparto,2,15,20/08/26,V2-07
+Y695,1,30 días,preparto,2,15.5,20/08/26,V3-04
+Y696,1,30 días,preparto,2,15.5,20/08/26,V3-03
+Y698,1,30 días,preparto,2,15,20/08/26,V2-10
+Y699,1,30 días,preparto,2,15.5,27/08/26,V3-12
+Y700,1,Preparto,destete,1,18,30/06/26,V3-11
+Y701,1,Preparto,destete,1,18,01/07/26,V3-07
+Y702,1,30 días,preparto,2,16,20/08/26,V3-08
+Y704,1,30 días,preparto,2,15.5,20/08/26,V3-06
+Y706,1,Preparto,destete,1,18,03/07/26,V6-6
+Y707,1,30 días,preparto,2,14,27/08/26,V6-11
+Y709,1,30 días,preparto,2,15,27/08/26,V6-12
+Y71,2,Preparto,destete,2,9,29/07/26,N2-4-2
+Y710,1,30 días,preparto,2,14,20/08/26,V6-10
+Y711,1,30 días,preparto,2,18,27/08/26,V8-3
+Y712,1,Preparto,destete,1,16,04/07/26,V8-10
+Y714,1,30 días,preparto,2,14.5,27/08/26,V8-6
+Y715,1,Preparto,destete,1,16,03/07/26,V9-8
+Y716,1,Servicio,preparto,2,11,21/07/26,V9-11
+Y717,1,Preparto,destete,1,18,01/07/26,V11-2
+Y718,1,30 días,preparto,2,18,27/08/26,V11-8
+Y720,1,30 días,preparto,2,14.5,27/08/26,V11-6
+Y722,1,30 días,preparto,2,15.5,27/08/26,V11-11
+Y723,1,Preparto,destete,1,14,04/07/26,V11-4
+Y725,1,30 días,preparto,2,15,27/08/26,V12-36
+Y726,1,30 días,preparto,2,15.5,27/08/26,V12-41
+Y728,1,Preparto,destete,1,15,03/07/26,V12-47
+Y729,1,30 días,preparto,2,17,27/08/26,V12-42
+Y731,1,30 días,preparto,2,15,27/08/26,V12-35
+Y733,1,Servicio,preparto,2,16,27/07/26,V12-31
+Y735,1,Preparto,destete,1,17,05/07/26,V12-37
+Y736,1,Preparto,destete,1,17,06/07/26,V13-43
+Y737,1,30 días,preparto,2,14.5,27/08/26,V13-52
+Y738,1,Servicio,preparto,2,17,29/07/26,V13-48
+Y739,1,30 días,preparto,2,13.5,27/08/26,V13-50
+Y740,1,Servicio,preparto,2,11.5,29/07/26,V13-51
+Y742,1,Servicio,preparto,2,13,30/07/26,V13-40
+Y743,1,30 días,preparto,2,16,27/08/26,V13-49
+Y744,1,Servicio,preparto,2,15,30/07/26,V13-27
+Y745,1,Servicio,preparto,2,10,30/07/26,V13-47
+Y746,1,Servicio,preparto,2,7,30/07/26,V13-42
+Y747,1,Servicio,preparto,2,13.5,30/07/26,V13-01
+Y749,1,Servicio,preparto,2,13,30/07/26,V13-28
+Y750,1,Servicio,preparto,2,16,31/07/26,V13-35
+Y752,1,Servicio,preparto,2,12,03/08/26,N3-4-16
+Y753,1,Servicio,preparto,2,9,03/08/26,N3-3-9
+Y756,1,Servicio,preparto,2,10,03/08/26,N3-3-8
+Y757,1,Servicio,preparto,2,9,04/08/26,N3-3-14
+Y759,1,Servicio,preparto,2,14,04/08/26,N3-3-17
+Y760,1,Servicio,preparto,2,12,04/08/26,N3-4-17
+Y762,1,Servicio,preparto,2,11,04/08/26,N3-3-10
+Y764,1,Servicio,preparto,2,8,04/08/26,N3-4-10
+Y767,1,Preparto,destete,1,17,07/07/26,
+Y768,1,Preparto,destete,1,17,07/07/26,
+Y769,1,Preparto,destete,1,19,07/07/26,
+Y77,2,Preparto,destete,2,16,30/07/26,V1-19
+Y772,1,Preparto,destete,1,18,07/07/26,
+Y773,1,Preparto,destete,1,13,07/07/26,
+Y775,1,Preparto,destete,1,18,07/07/26,
+Y776,1,Preparto,destete,1,18,07/07/26,
+Y777,1,Preparto,destete,1,16,07/07/26,
+Y778,1,Preparto,destete,1,18,07/07/26,
+Y78,2,Preparto,destete,2,16,29/07/26,V1-13
+Y780,1,Parto,destete,1,,,N4-4-16
+Y781,1,Preparto,destete,1,16,15/07/26,N4-3-16
+Y782,1,Preparto,destete,1,15,15/07/26,N4-3-15
+Y783,1,Servicio,preparto,2,10,06/08/26,N4-4-18
+Y785,1,Servicio,preparto,2,13,06/08/26,N4-3-14
+Y786,1,Preparto,destete,1,17,16/07/26,N4-4-1
+Y787,1,Servicio,preparto,2,14,06/08/26,N4-3-18
+Y789,1,Servicio,preparto,2,13,06/08/26,N4-4-17
+Y790,1,Servicio,preparto,2,13,06/08/26,N4-4-12
+Y791,1,Preparto,destete,1,16,16/07/26,N4-2-7
+Y792,1,Preparto,destete,1,16,17/07/26,N5-4-2
+Y793,1,Servicio,preparto,2,10,06/08/26,N4-4-13
+Y794,1,Preparto,destete,1,17,18/07/26,N5-4-7
+Y795,1,30 días,preparto,2,16,23/07/26,N5-3-18
+Y796,1,Servicio,preparto,2,12,04/08/26,N3-3-13
+Y799,1,Preparto,destete,1,17,16/07/26,N5-4-8
+Y80,2,Preparto,destete,2,17,31/07/26,V1-16
+Y800,1,Preparto,destete,1,19,19/07/26,N5-4-3
+Y802,1,Preparto,destete,1,18,18/07/26,N5-4-5
+Y803,1,30 días,preparto,2,17.5,23/07/26,N5-3-16
+Y804,1,Preparto,destete,1,19,18/07/26,N5-4-12
+Y805,1,30 días,preparto,2,16,23/07/26,N5-3-17
+Y806,1,30 días,preparto,2,18.5,23/07/26,N5-3-3
+Y808,1,Preparto,destete,1,19,20/07/26,N5-4-9
+Y810,1,30 días,preparto,2,15.5,23/07/26,N5-3-11
+Y811,1,30 días,preparto,2,18,23/07/26,N5-3-15
+Y812,1,Preparto,destete,1,17,22/07/26,N5-4-14
+Y813,1,30 días,preparto,2,16.5,23/07/26,N5-3-9
+Y815,1,Preparto,destete,1,14,19/07/26,N5-4-16
+Y816,1,30 días,preparto,2,18,23/07/26,N5-3-10
+Y817,1,30 días,preparto,2,17.5,23/07/26,N5-3-12
+Y818,1,30 días,preparto,2,15,23/07/26,N5-3-13
+Y82,1,60 días,preparto,2,12,28/05/26,
+Y820,1,Preparto,destete,1,21,21/07/26,N5-4-17
+Y821,1,Preparto,destete,1,18,21/07/26,N5-4-15
+Y822,1,Preparto,destete,1,15,20/07/26,N5-4-18
+Y824,1,Preparto,destete,1,16,22/07/26,N1-2-3
+Y827,1,Preparto,destete,1,17,22/07/26,N1-2-4
+Y828,1,Preparto,destete,1,15,19/07/26,N5-1-12
+Y829,1,Preparto,destete,1,16,23/07/26,N1-2-7
+Y830,1,Preparto,destete,1,17,25/07/26,N1-2-11
+Y831,1,Preparto,destete,1,18,24/07/26,N1-1-17
+Y833,1,Preparto,destete,1,17,21/07/26,N1-2-19
+Y834,1,Preparto,destete,1,19,22/07/26,N1-2-5
+Y836,1,Preparto,destete,1,16,24/07/26,N1-1-19
+Y837,1,Preparto,destete,1,15,21/07/26,N1-3-2
+Y839,1,Preparto,destete,1,18,24/07/26,N1-2-12
+Y841,1,Preparto,destete,1,18,24/07/26,N2-3-10
+Y842,1,Preparto,destete,1,17,25/07/26,N2-4-10
+Y843,1,Preparto,destete,1,17,24/07/26,N2-4-7
+Y844,1,Preparto,destete,1,16,23/07/26,N2-3-8
+Y845,1,Preparto,destete,1,16,25/07/26,N2-3-12
+Y846,1,Preparto,destete,1,16,23/07/26,N2-3-14
+Y848,1,Preparto,destete,1,17,25/07/26,N2-3-16
+Y85,2,Preparto,destete,2,20,31/07/26,V1-21
+Y850,1,Preparto,destete,1,14,24/07/26,N2-4-9
+Y851,1,Preparto,destete,1,16,24/07/26,N2-3-18
+Y852,1,Preparto,destete,1,17,24/07/26,N2-3-13
+Y853,1,Preparto,destete,1,18,25/07/26,N2-4-18
+Y854,1,Preparto,destete,1,18,24/07/26,N2-4-17
+Y855,1,Preparto,destete,1,16,24/07/26,N2-3-17
+Y857,1,Preparto,destete,1,15,24/07/26,N2-3-15
+Y858,1,Preparto,destete,1,16,23/07/26,N2-4-9
+Y859,1,Preparto,destete,1,18,25/07/26,N2-3-11
+Y86,2,Parto,destete,2,19,25/06/26,N1-4-9
+Y861,1,Preparto,destete,1,16,26/07/26,N2-3-9
+Y862,1,Preparto,destete,1,17,25/07/26,N2-4-3
+Y864,1,Preparto,destete,1,14,27/07/26,N2-4-19
+Y865,1,Preparto,destete,1,15,26/07/26,N2-4-13
+Y866,1,Preparto,destete,1,18,27/07/26,V1-18
+Y867,1,Preparto,destete,1,20,31/07/26,V1-17
+Y870,1,Preparto,destete,1,18,03/08/26,V7-1
+Y871,1,Preparto,destete,1,18,01/08/26,V5-12
+Y874,1,Preparto,destete,1,18,01/08/26,V5-11
+Y875,1,Preparto,destete,1,18,31/07/26,V6-9
+Y876,1,Preparto,destete,1,16,02/08/26,V6-12
+Y877,1,Preparto,destete,1,21,01/08/26,V6-11
+Y878,1,Preparto,destete,1,20,02/08/26,V6-2
+Y879,1,Preparto,destete,1,16,02/08/26,V6-1
+Y88,2,Preparto,destete,2,15,03/08/26,V6-8
+Y882,1,Preparto,destete,1,18,04/08/26,V6-5
+Y885,1,Preparto,destete,1,16,02/08/26,V8-4
+Y886,1,Preparto,destete,1,16,03/08/26,V8-6
+Y887,1,Preparto,destete,1,18,01/08/26,V8-9
+Y889,1,Preparto,destete,1,16,03/08/26,V8-7
+Y89,2,Preparto,destete,2,17,04/08/26,V6-4
+Y890,1,Preparto,destete,1,16,04/08/26,V8-12
+Y891,1,Preparto,destete,1,18,05/08/26,V8-10
+Y892,1,Preparto,destete,1,15,06/08/26,V8-8
+Y893,1,Preparto,destete,1,16,06/08/26,V8-3
+Y894,1,Preparto,destete,1,18,05/08/26,V8-5
+Y895,1,Preparto,destete,1,16,06/08/26,V8-11
+Y897,1,Preparto,destete,1,16,07/08/26,V12-52
+Y902,1,Preparto,destete,1,16,06/08/26,V12-30
+Y903,1,Preparto,destete,1,16,06/08/26,V12-39
+Y905,1,Preparto,destete,1,17,11/08/26,V12-33
+Y91,2,Preparto,destete,2,15,04/08/26,V6-6
+Y910,1,Preparto,destete,1,18,10/08/26,V13-38
+Y911,1,Preparto,destete,1,18,08/08/26,V13-37
+Y913,1,Preparto,destete,1,18,10/08/26,V13-42
+Y914,1,Preparto,destete,1,16,06/08/26,V13-41
+Y915,1,Preparto,destete,1,18,08/08/26,V13-45
+Y916,1,Preparto,destete,1,16,10/08/26,V13-43
+Y917,1,Preparto,destete,1,18,06/08/26,V13-50
+Y919,1,30 días,preparto,2,17,23/07/26,N5-3-14
+Y920,1,Preparto,destete,1,19,10/08/26,V14-20
+Y921,1,Preparto,destete,1,16,13/08/26,V14-10
+Y922,1,Preparto,destete,1,16,10/08/26,V14-21
+Y923,1,Preparto,destete,1,19,10/08/26,V14-7
+Y924,1,Preparto,destete,1,16,11/08/26,V14-6
+Y925,1,Preparto,destete,1,18,12/08/26,V14-23
+Y927,1,Preparto,destete,1,20,13/08/26,V14-16
+Y928,1,Preparto,destete,1,18,12/08/26,V14-4
+Y929,1,Preparto,destete,1,16,14/08/26,V14-11
+Y93,2,Preparto,destete,2,18,01/08/26,V6-10
+Y930,1,Preparto,destete,1,18,09/08/26,V14-14
+Y932,1,Preparto,destete,1,16,09/08/26,V14-9
+Y933,1,Preparto,destete,1,18,11/08/26,V14-18
+Y935,1,Preparto,destete,1,18,10/08/26,V14-8
+Y936,1,Preparto,destete,1,18,10/08/26,V14-17
+Y937,1,Preparto,destete,1,20,11/08/26,V14-15
+Y938,1,Preparto,destete,1,16,12/08/26,V14-12
+Y941,1,Preparto,destete,1,19,14/08/26,N3-3-4
+Y943,1,Preparto,destete,1,18,11/08/26,N3-3-16
+Y944,1,Preparto,destete,1,18,13/08/26,N3-3-5
+Y945,1,Preparto,destete,1,18,14/08/26,N3-3-15
+Y946,1,Preparto,destete,1,18,13/08/26,N3-4-17
+Y95,2,Parto,destete,2,17,02/07/26,N2-1-14
+Y950,1,Preparto,destete,1,16,12/08/26,N3-4-3
+Y952,1,Preparto,destete,1,19,12/08/26,N3-4-2
+Y953,1,Preparto,destete,1,15,15/08/26,N3-4-16
+Y956,1,Parto,destete,1,,,N4-2-1
+Y957,1,Parto,destete,1,13,10/08/26,N4-2-14
+Y958,1,Parto,destete,1,18,10/08/26,N4-1-18
+Y959,1,Parto,destete,1,15,10/08/26,N4-2-10
+Y96,1,60 días,preparto,2,14,04/06/26,
+Y961,1,Parto,destete,1,16,10/08/26,N4-2-15
+Y963,1,Parto,destete,1,19,10/08/26,N4-1-19
+Y964,1,Parto,destete,1,18,10/08/26,N4-2-11
+Y966,1,Parto,destete,1,17,10/08/26,N4-2-2
+Y969,1,Parto,destete,1,18,10/08/26,N4-2-4
+Y970,1,Parto,destete,1,,,N5-1-14
+Y971,1,Parto,destete,1,,,N5-2-19
+Y972,1,Parto,destete,1,,,N5-3-19
+Y973,1,Parto,destete,1,,,N5-4-14
+Y974,1,Parto,destete,1,,,N5-1-15
+Y975,1,Parto,destete,1,,,N5-1-18
+Y978,1,Parto,destete,1,,,N5-3-1
+Y980,1,Parto,destete,1,,,N5-2-17
+Y981,1,Parto,destete,1,,,N5-3-8
+Y982,1,Parto,destete,1,,,N5-2-6
+Y983,1,Parto,destete,1,,,N5-2-4
+Y985,1,Preparto,destete,1,18,20/08/26,N1-2-4
+Y986,1,Preparto,destete,1,16,23/08/26,N1-2-19
+Y987,1,Parto,destete,1,,,N1-1-18
+Y988,1,Parto,destete,1,,,N1-3-2
+Y989,1,Parto,destete,1,,,N1-3-3
+Y99,2,Preparto,destete,2,17,02/08/26,V6-7
+Y990,1,Parto,destete,1,,,N1-3-6
+Y991,1,Parto,destete,1,,,N1-3-11
+Y993,1,Parto,destete,1,,,N1-3-4
+Y995,1,Preparto,destete,1,16,22/08/26,N1-2-15
+Y998,1,Parto,destete,1,,,N1-4-2
+Z1005,1,Parto,destete,1,,,N1-3-9
+Z112,1,60 días,preparto,2,17,04/06/26,
+Z2348,1,Preparto,destete,1,17,01/09/26,
+Z2567,2,Servicio,preparto,3,15,28/08/26,
+Z2943,11,Preparto,destete,11,14,02/07/26,V5-02
+Z3391,9,Preparto,destete,9,11,01/06/26,
+Z3395,10,Preparto,destete,10,15,08/07/26,V13-29
+Z3430,4,Preparto,destete,4,12,02/06/26,
+Z3456,2,Preparto,destete,2,9,01/09/26,
+Z3540,10,Preparto,destete,10,18,25/07/26,N1-2-15
+Z3557,10,Preparto,destete,10,14,03/07/26,V12-13
+Z3751,9,60 días,preparto,10,14,16/07/26,
+Z3765,9,60 días,preparto,10,15.5,06/08/26,
+Z3856,8,Preparto,destete,8,14,26/05/26,
+Z3919,8,Preparto,destete,8,15,02/06/26,
+Z3971,9,Preparto,destete,9,11,15/07/26,N4-3-11
+Z3973,9,30 días,preparto,10,19,13/08/26,N2-2-6
+Z3998,9,Preparto,destete,9,19,03/07/26,V11-5
+Z4004,9,Preparto,destete,9,11,26/07/26,N2-1-14
+Z4010,9,30 días,preparto,10,17,27/08/26,V7-8
+Z4012,9,Parto,destete,9,16,10/08/26,N4-1-15
+Z4020,8,60 días,preparto,9,12,07/05/26,
+Z4037,9,Preparto,destete,9,13,23/06/26,N2-2-18
+Z4039,9,30 días,preparto,10,17,23/07/26,N5-3-2
+Z4059,9,Preparto,destete,9,16,22/07/26,N1-1-15
+Z4063,9,Preparto,destete,9,15,26/07/26,N2-2-11
+Z4084,9,Preparto,destete,9,16,01/08/26,V3-10
+Z4089,9,Preparto,destete,9,14,01/08/26,V7-2
+Z4099,9,Preparto,destete,9,12,30/07/26,V1-44
+Z4100,9,Preparto,destete,9,10,06/08/26,V12-23
+Z4116,9,Preparto,destete,9,15,15/07/26,N4-3-7
+Z4119,9,Preparto,destete,9,18,18/08/26,N3-3-18
+Z4123,9,Parto,destete,9,16,10/08/26,N4-4-16
+Z4138,9,Preparto,destete,9,16,13/08/26,V11-7
+Z4142,9,Preparto,destete,9,14,06/08/26,N3-3-10
+Z4167,9,Parto,destete,9,17,18/06/26,N5-3-4
+Z4188,9,Preparto,destete,9,14,13/08/26,N3-1-13
+Z4204,8,60 días,preparto,9,15.5,30/07/26,
+Z4220,8,60 días,preparto,9,14.5,20/08/26,
+Z4232,9,Parto,destete,9,20,25/06/26,N5-1-19
+Z4247,9,Parto,destete,9,16,25/06/26,N5-1-12
+Z4253,9,Parto,destete,9,17.5,25/06/26,N2-4-9
+Z4275,8,60 días,preparto,9,19,06/08/26,
+Z4276,8,60 días,preparto,9,17,25/06/26,
+Z4295,9,Parto,destete,9,12.5,02/07/26,V4-10
+Z4310,8,60 días,preparto,9,18,16/07/26,
+Z4337,8,60 días,preparto,9,14,06/08/26,
+Z4348,8,60 días,preparto,9,14,06/08/26,
+Z4351,9,Parto,destete,9,14.5,09/07/26,V13-34
+Z4355,8,60 días,preparto,9,17.5,23/07/26,
+Z4368,8,60 días,preparto,9,15.5,23/07/26,
+Z4411,7,Preparto,destete,7,14,01/06/26,
+Z4412,9,Parto,destete,9,18.5,09/07/26,V14-1
+Z4417,8,60 días,preparto,9,17,20/08/26,
+Z4419,8,30 días,preparto,9,14,16/07/26,
+Z4436,8,60 días,preparto,9,11.5,30/07/26,
+Z4440,8,60 días,preparto,9,16,20/08/26,
+Z4477,8,60 días,preparto,9,16,06/08/26,
+Z4479,8,60 días,preparto,9,15,06/08/26,
+Z4481,8,60 días,preparto,9,14.5,06/08/26,
+Z4487,8,60 días,preparto,9,15.5,06/08/26,
+Z4492,8,60 días,preparto,9,17,06/08/26,
+Z4496,7,Preparto,destete,7,11,01/06/26,
+Z4504,8,60 días,preparto,9,17.5,06/08/26,
+Z4517,7,Preparto,destete,7,13,08/06/26,
+Z4524,8,60 días,preparto,9,14.5,27/08/26,
+Z4527,8,60 días,preparto,9,17.5,20/08/26,
+Z4543,8,60 días,preparto,9,17.5,20/08/26,
+Z4547,7,Preparto,destete,7,16,01/06/26,
+Z4561,8,60 días,preparto,9,14,20/08/26,
+Z4576,8,60 días,preparto,9,17.5,27/08/26,
+Z4578,8,60 días,preparto,9,16.5,20/08/26,
+Z4591,8,30 días,preparto,9,15.5,27/08/26,V4-06
+Z4606,8,30 días,preparto,9,11,13/08/26,N1-3-10
+Z4607,7,Preparto,destete,7,13,04/06/26,
+Z4613,8,30 días,preparto,9,18.5,27/08/26,V12-26
+Z4616,7,Preparto,destete,7,13,04/06/26,
+Z4619,8,Preparto,destete,8,18,17/06/26,N1-2-19
+Z4628,8,30 días,preparto,9,17,13/08/26,N1-2-17
+Z4636,8,Servicio,preparto,9,15,07/08/26,N4-4-9
+Z4648,8,Preparto,destete,8,17,29/06/26,V1-32
+Z4650,8,30 días,preparto,9,14,27/08/26,V4-01
+Z4655,8,30 días,preparto,9,15,20/08/26,V2-12
+Z4662,8,30 días,preparto,9,18,20/08/26,V1-17
+Z4666,8,30 días,preparto,9,16,13/08/26,N1-3-2
+Z4673,8,Preparto,destete,8,18,25/06/26,N2-4-9
+Z4678,8,30 días,preparto,9,16.5,23/07/26,N5-3-6
+Z4700,8,Preparto,destete,8,13,17/06/26,N1-1-10
+Z4707,8,30 días,preparto,9,18.5,27/08/26,V1-29
+Z4720,8,Preparto,destete,8,13,04/07/26,V9-1
+Z4725,8,Preparto,destete,8,14,19/07/26,N5-2-10
+Z4740,7,60 días,preparto,8,14.5,14/05/26,
+Z4746,8,30 días,preparto,9,18.5,27/08/26,V12-22
+Z4754,8,Preparto,destete,8,12,31/07/26,V2-1
+Z4757,8,Servicio,preparto,9,17,03/08/26,N3-2-3
+Z4758,8,Preparto,destete,8,13,17/07/26,N4-4-7
+Z4762,8,Preparto,destete,8,11,05/08/26,V9-1
+Z4768,8,30 días,preparto,9,16,27/08/26,V14-19
+Z4773,8,Preparto,destete,8,16,23/08/26,N1-2-9
+Z4798,8,Preparto,destete,8,11,17/07/26,N4-2-19
+Z4805,8,Parto,destete,8,11,10/07/26,N5-4-4
+Z4810,8,Preparto,destete,8,15,01/08/26,V3-2
+Z4821,8,Preparto,destete,8,14,18/07/26,N5-2-19
+Z4834,8,Preparto,destete,8,15,27/07/26,N2-4-1
+Z4850,8,Preparto,destete,8,13,01/08/26,V4-7
+Z4857,8,Preparto,destete,8,14,06/08/26,V10-4
+Z4858,8,Preparto,destete,8,12,30/07/26,V3-1
+Z4866,8,Preparto,destete,8,10,30/07/26,V1-34
+Z4871,8,Preparto,destete,8,11,28/07/26,N2-1-17
+Z4875,8,Preparto,destete,8,12,09/08/26,V13-8
+Z4876,8,Preparto,destete,8,14,07/08/26,V12-50
+Z4886,8,Preparto,destete,8,11,31/07/26,V4-5
+Z4915,8,Preparto,destete,8,10,02/08/26,V9-10
+Z4926,8,Preparto,destete,8,15,08/08/26,V13-24
+Z4927,7,60 días,preparto,8,14.5,04/06/26,
+Z4934,8,Parto,destete,8,14,02/07/26,V1-18
+Z4936,8,Preparto,destete,8,16,07/08/26,V12-31
+Z4938,8,Parto,destete,8,13.5,25/06/26,N1-4-17
+Z4941,8,Parto,destete,8,18.5,02/07/26,V5-12
+Z4942,8,Parto,destete,8,8,10/08/26,N4-4-1
+Z4950,8,Parto,destete,8,14,10/08/26,N4-2-12
+Z4952,8,Preparto,destete,8,13,12/08/26,N3-1-12
+Z4955,8,Preparto,destete,8,14,04/08/26,V10-8
+Z4959,8,Preparto,destete,8,13,06/08/26,V13-20
+Z4962,7,60 días,preparto,8,18,11/06/26,
+Z4971,8,Preparto,destete,8,15,14/08/26,N3-2-8
+Z4973,8,Parto,destete,8,0,02/07/26,V6-11
+Z4981,8,Parto,destete,8,16,25/06/26,N2-4-15
+Z4982,8,Parto,destete,8,14,10/08/26,N4-3-13
+Z4996,8,Parto,destete,8,15.5,02/07/26,N2-3-1
+Z4997,8,Parto,destete,8,14,18/06/26,N5-3-5
+Z5003,8,Parto,destete,8,14.5,25/06/26,N2-2-14
+Z5004,8,Preparto,destete,8,16,20/08/26,N1-2-1
+Z5005,7,30 días,preparto,8,10,14/05/26,
+Z5013,8,Parto,destete,8,14.5,02/07/26,V1-51
+Z5017,8,Parto,destete,8,18,25/06/26,N1-4-13
+Z5020,8,Parto,destete,8,17,09/07/26,V12-9
+Z5050,8,Parto,destete,8,18,02/07/26,V6-6
+Z5057,7,60 días,preparto,8,15.5,30/07/26,
+Z5066,8,Parto,destete,8,10,16/07/26,N3-3-3
+Z5068,8,Parto,destete,8,19.5,09/07/26,V12-42
+Z5069,8,Parto,destete,8,14,09/07/26,V12-52
+Z5072,8,Parto,destete,8,14,25/06/26,N2-3-9
+Z5073,8,Parto,destete,8,15.5,23/07/26,N1-2-15
+Z5099,7,60 días,preparto,8,15,13/08/26,
+Z5100,8,Parto,destete,8,16,16/07/26,N4-2-17
+Z5111,8,Parto,destete,8,15.5,16/07/26,N1-2-13
+Z5113,7,60 días,preparto,8,17,23/07/26,
+Z5120,8,Parto,destete,8,20,23/07/26,N1-1-15
+Z5123,7,60 días,preparto,8,19,06/08/26,
+Z5128,7,30 días,preparto,8,14.5,11/06/26,
+Z5131,8,Parto,destete,8,14,09/07/26,V13-38
+Z5138,7,60 días,preparto,8,18,06/08/26,
+Z5143,7,60 días,preparto,8,18,30/07/26,
+Z5145,7,60 días,preparto,8,17.5,13/08/26,
+Z5151,7,60 días,preparto,8,16.5,06/08/26,
+Z5156,7,60 días,preparto,8,18.5,30/07/26,
+Z5160,8,Parto,destete,8,15,16/07/26,N3-4-16
+Z5164,7,60 días,preparto,8,16.5,23/07/26,
+Z5210,7,60 días,preparto,8,20,30/07/26,
+Z5212,7,60 días,preparto,8,19,06/08/26,
+Z5223,8,Parto,destete,8,15,23/07/26,N1-1-8
+Z5226,7,60 días,preparto,8,18,06/08/26,
+Z5232,7,30 días,preparto,8,14.5,06/08/26,
+Z5240,7,60 días,preparto,8,18,06/08/26,
+Z5241,7,60 días,preparto,8,17,06/08/26,
+Z5251,7,60 días,preparto,8,16,30/07/26,
+Z5254,7,60 días,preparto,8,19.5,30/07/26,
+Z5255,7,60 días,preparto,8,17,13/08/26,
+Z5277,7,60 días,preparto,8,18,06/08/26,
+Z5280,7,60 días,preparto,8,16.5,20/08/26,
+Z5284,6,Preparto,destete,6,16,01/06/26,
+Z5294,7,60 días,preparto,8,19,13/08/26,
+Z5297,7,30 días,preparto,8,14,20/08/26,V4-07
+Z5299,7,60 días,preparto,8,14.5,20/08/26,
+Z5301,7,60 días,preparto,8,16,13/08/26,
+Z5303,7,60 días,preparto,8,16,20/08/26,
+Z5309,6,Preparto,destete,6,14,01/06/26,
+Z5312,7,60 días,preparto,8,14,20/08/26,
+Z5317,7,60 días,preparto,8,15,20/08/26,
+Z5320,7,30 días,preparto,8,17,06/08/26,
+Z5328,5,Preparto,destete,5,15,08/06/26,
+Z5348,7,60 días,preparto,8,14,27/08/26,
+Z5355,7,30 días,preparto,8,17,13/08/26,N1-4-17
+Z5364,7,30 días,preparto,8,15,20/08/26,N2-3-9
+Z5365,7,30 días,preparto,8,15,13/08/26,
+Z5367,7,60 días,preparto,8,17.5,27/08/26,
+Z5373,7,30 días,preparto,8,15.5,13/08/26,N1-3-15
+Z5374,7,60 días,preparto,8,16,20/08/26,
+Z5379,7,30 días,preparto,8,16,13/08/26,N1-4-5
+Z5392,7,30 días,preparto,8,19,06/08/26,
+Z5422,5,Preparto,destete,5,13,08/06/26,
+Z5425,7,30 días,preparto,8,15,06/08/26,
+Z5427,7,30 días,preparto,8,16.5,13/08/26,
+Z5428,7,30 días,preparto,8,14,13/08/26,
+Z5440,7,30 días,preparto,8,17.5,27/08/26,V13-37
+Z5443,7,30 días,preparto,8,15,13/08/26,
+Z5445,7,30 días,preparto,8,20,27/08/26,V6-7
+Z5456,7,Preparto,destete,7,15,10/07/26,N3-4-13
+Z5457,7,Servicio,preparto,8,11,22/07/26,V3-09
+Z5461,7,30 días,preparto,8,14.5,13/08/26,N2-2-1
+Z5474,7,30 días,preparto,8,18.5,13/08/26,
+Z5479,7,30 días,preparto,8,16.5,20/08/26,N2-2-2
+Z5488,7,30 días,preparto,8,18,27/08/26,V11-9
+Z5495,7,30 días,preparto,8,15.5,27/08/26,V5-06
+Z5496,7,Preparto,destete,7,16,02/07/26,V5-03
+Z5498,7,30 días,preparto,8,16,27/08/26,
+Z5499,7,30 días,preparto,8,17,13/08/26,N1-4-19
+Z5504,7,Preparto,destete,7,14,22/07/26,N1-3-6
+Z5510,7,30 días,preparto,8,15.5,27/08/26,V5-10
+Z5521,7,30 días,preparto,8,17,27/08/26,V10-5
+Z5530,7,Preparto,destete,7,10,12/07/26,N3-4-19
+Z5540,7,Preparto,destete,7,13,06/08/26,V11-4
+Z5541,7,Servicio,preparto,8,15,30/07/26,V13-30
+Z5545,7,30 días,preparto,8,14.5,27/08/26,V12-17
+Z5552,7,30 días,preparto,8,18,27/08/26,V12-11
+Z5556,7,Preparto,destete,7,13,07/07/26,
+Z5564,7,30 días,preparto,8,18.5,27/08/26,V12-33
+Z5569,7,Preparto,destete,7,12,20/07/26,N5-2-9
+Z5570,7,Servicio,preparto,8,14,30/07/26,V13-26
+Z5572,7,30 días,preparto,8,16,27/08/26,V8-5
+Z5573,7,Preparto,destete,7,16,25/07/26,N2-1-9
+Z5574,7,Preparto,destete,7,14,23/07/26,N1-2-1
+Z5575,7,Servicio,preparto,8,14,06/08/26,N3-2-17
+Z5589,7,Servicio,preparto,8,12,06/08/26,N4-1-11
+Z5596,7,Preparto,destete,7,13,27/07/26,V1-11
+Z5615,7,Servicio,preparto,8,19,06/08/26,N4-1-17
+Z5618,6,60 días,preparto,7,13.5,14/05/26,
+Z5636,7,Parto,destete,7,12,25/06/26,N5-2-12
+Z5637,7,30 días,preparto,8,17,27/08/26,V14-11
+Z5639,7,Parto,destete,7,16,25/06/26,N2-2-13
+Z5640,6,60 días,preparto,7,14,04/06/26,
+Z5641,6,60 días,preparto,7,12,04/06/26,
+Z5642,7,Preparto,destete,7,13,15/07/26,N4-3-19
+Z5643,7,Preparto,destete,7,14,01/08/26,V2-2
+Z5646,7,Preparto,destete,7,6,29/07/26,V2-12
+Z5664,6,60 días,preparto,7,19,02/07/26,
+Z5666,6,60 días,preparto,7,15,28/05/26,
+Z5667,7,Parto,destete,7,13,10/08/26,N4-4-13
+Z5669,7,Preparto,destete,7,11,05/08/26,V12-25
+Z5676,7,Preparto,destete,7,15,31/07/26,V1-15
+Z5677,7,Preparto,destete,7,16,10/08/26,V13-39
+Z5684,7,Preparto,destete,7,14,26/07/26,V1-49
+Z5687,7,Preparto,destete,7,10,01/08/26,V4-10
+Z5716,7,Parto,destete,7,15,09/07/26,V13-5
+Z5726,7,Parto,destete,7,19.5,09/07/26,V13-37
+Z5734,7,Preparto,destete,7,12,14/08/26,N3-1-16
+Z5737,7,Preparto,destete,7,15,07/08/26,V13-10
+Z5741,7,Preparto,destete,7,18,08/08/26,V13-46
+Z5748,7,Preparto,destete,7,12,05/08/26,V12-46
+Z5761,7,Parto,destete,7,15,09/07/26,V10-6
+Z5762,7,Parto,destete,7,12,25/06/26,V1-48
+Z5768,7,Parto,destete,7,14,10/08/26,N4-3-7
+Z5771,7,Parto,destete,7,16,25/06/26,N1-3-14
+Z5773,6,60 días,preparto,7,14,11/06/26,
+Z5780,7,Parto,destete,7,14,18/06/26,N5-4-7
+Z5781,7,Parto,destete,7,17,18/06/26,N5-4-17
+Z5786,7,Parto,destete,7,17,25/06/26,N5-2-13
+Z5796,7,Preparto,destete,7,16,23/08/26,N1-2-2
+Z5802,7,Parto,destete,7,15.5,25/06/26,N1-4-1
+Z5807,7,Parto,destete,7,15,02/07/26,V1-44
+Z5837,7,Parto,destete,7,16,02/07/26,V1-27
+Z5851,6,60 días,preparto,7,16,23/07/26,
+Z5853,7,Parto,destete,7,16,02/07/26,V11-7
+Z5854,6,60 días,preparto,7,15,09/07/26,
+Z5855,6,60 días,preparto,7,17.5,06/08/26,
+Z5856,7,Parto,destete,7,20,02/07/26,V11-6
+Z5860,7,Parto,destete,7,15,02/07/26,N2-4-4
+Z5864,7,Parto,destete,7,12,16/07/26,V14-18
+Z5870,7,Parto,destete,7,19.5,09/07/26,V10-4
+Z5879,7,Parto,destete,7,16,23/07/26,N1-1-11
+Z5881,7,Parto,destete,7,18,16/07/26,N3-3-4
+Z5886,7,Parto,destete,7,20,09/07/26,V13-33
+Z5888,6,60 días,preparto,7,18,30/07/26,
+Z5901,7,Parto,destete,7,14,02/07/26,V4-5
+Z5912,7,Parto,destete,7,18,09/07/26,V13-45
+Z5914,7,Parto,destete,7,17,16/07/26,N4-2-9
+Z5919,7,Parto,destete,7,17,09/07/26,V12-35
+Z592,0,Preparto,destete,0,17,04/06/26,
+Z5922,7,Parto,destete,7,16.5,16/07/26,N4-1-11
+Z5924,6,60 días,preparto,7,20,30/07/26,
+Z5926,7,Parto,destete,7,14,09/07/26,V12-41
+Z5938,6,60 días,preparto,7,15,13/08/26,
+Z5942,6,60 días,preparto,7,14,13/08/26,
+Z5944,6,60 días,preparto,7,14,16/07/26,
+Z595,0,Preparto,destete,0,18,04/06/26,
+Z5953,6,60 días,preparto,7,15,16/07/26,
+Z5965,6,60 días,preparto,7,14.5,23/07/26,
+Z5967,7,Parto,destete,7,15,23/07/26,N1-1-18
+Z5969,6,60 días,preparto,7,16,30/07/26,
+Z5972,6,60 días,preparto,7,18,23/07/26,
+Z5973,6,60 días,preparto,7,16.5,30/07/26,
+Z5987,6,60 días,preparto,7,17,30/07/26,
+Z5997,6,60 días,preparto,7,14,30/07/26,
+Z6002,6,60 días,preparto,7,14.5,23/07/26,
+Z6004,7,Parto,destete,7,16.5,09/07/26,V14-12
+Z6006,6,60 días,preparto,7,14,30/07/26,
+Z6008,6,30 días,preparto,7,14,25/06/26,
+Z6012,6,60 días,preparto,7,15,13/08/26,
+Z6017,6,60 días,preparto,7,16,23/07/26,
+Z6018,6,60 días,preparto,7,14.5,16/07/26,
+Z6019,6,60 días,preparto,7,17.5,13/08/26,
+Z6032,6,60 días,preparto,7,13,06/08/26,
+Z6033,6,60 días,preparto,7,14.5,06/08/26,
+Z6043,6,60 días,preparto,7,16,20/08/26,
+Z6049,6,60 días,preparto,7,15,06/08/26,
+Z6053,6,60 días,preparto,7,18,06/08/26,
+Z6054,6,60 días,preparto,7,14,30/07/26,
+Z6055,6,60 días,preparto,7,15,06/08/26,
+Z6065,6,30 días,preparto,7,15.5,06/08/26,
+Z6069,6,60 días,preparto,7,16,13/08/26,
+Z6072,6,60 días,preparto,7,15.5,06/08/26,
+Z6074,6,60 días,preparto,7,15,06/08/26,
+Z6077,6,60 días,preparto,7,19.5,13/08/26,
+Z6087,6,60 días,preparto,7,14,20/08/26,
+Z6088,6,60 días,preparto,7,18,30/07/26,
+Z6089,6,60 días,preparto,7,15,13/08/26,
+Z6093,6,60 días,preparto,7,15,13/08/26,
+Z6097,6,60 días,preparto,7,18,13/08/26,
+Z6104,6,60 días,preparto,7,15,20/08/26,
+Z6110,6,60 días,preparto,7,15.5,06/08/26,
+Z6127,6,30 días,preparto,7,14.5,27/08/26,V12-25
+Z6128,5,Preparto,destete,5,14,04/06/26,
+Z6133,6,Servicio,preparto,7,12.5,20/06/26,
+Z6138,6,60 días,preparto,7,14,20/08/26,
+Z6143,6,60 días,preparto,7,15,27/08/26,
+Z6155,6,60 días,preparto,7,18,20/08/26,
+Z6158,6,60 días,preparto,7,17,20/08/26,
+Z6163,6,60 días,preparto,7,18,20/08/26,
+Z6164,6,60 días,preparto,7,15,27/08/26,
+Z6165,6,60 días,preparto,7,17,27/08/26,
+Z6169,6,60 días,preparto,7,14,27/08/26,
+Z6172,6,60 días,preparto,7,17,27/08/26,
+Z6175,5,Preparto,destete,5,15,02/06/26,
+Z6179,6,Preparto,destete,6,12,19/06/26,N1-4-9
+Z6183,6,60 días,preparto,7,17.5,20/08/26,
+Z6188,6,60 días,preparto,7,14,27/08/26,
+Z6189,6,Preparto,destete,6,12,25/06/26,N2-4-8
+Z6193,5,Preparto,destete,5,18,04/06/26,
+Z6194,6,60 días,preparto,7,16.5,27/08/26,
+Z6198,6,60 días,preparto,7,18,20/08/26,
+Z6199,6,60 días,preparto,7,12,27/08/26,
+Z6203,6,60 días,preparto,7,15.5,27/08/26,
+Z6204,6,30 días,preparto,7,19.5,13/08/26,
+Z6205,6,60 días,preparto,7,15.5,27/08/26,
+Z6208,6,60 días,preparto,7,17.5,20/08/26,
+Z6211,5,Preparto,destete,5,11,08/06/26,
+Z6214,6,30 días,preparto,7,18,06/08/26,
+Z6217,6,Servicio,preparto,7,15.5,30/07/26,V13-17
+Z6219,6,60 días,preparto,7,18.5,27/08/26,
+Z6222,6,30 días,preparto,7,16,06/08/26,
+Z6223,6,60 días,preparto,7,15.5,27/08/26,
+Z6226,6,30 días,preparto,7,16,06/08/26,
+Z6228,6,30 días,preparto,7,17,20/08/26,N2-4-7
+Z6229,6,60 días,preparto,7,19,20/08/26,
+Z6230,6,30 días,preparto,7,19,06/08/26,
+Z6234,6,30 días,preparto,7,18,27/08/26,V12-14
+Z6236,6,30 días,preparto,7,15,13/08/26,N1-2-16
+Z6238,6,30 días,preparto,7,17.5,13/08/26,N1-2-7
+Z6241,6,Servicio,preparto,7,15,15/07/26,N2-2-5
+Z6242,6,30 días,preparto,7,14.5,20/08/26,N2-2-8
+Z6244,6,30 días,preparto,7,19,13/08/26,N2-3-8
+Z6246,6,30 días,preparto,7,14.5,13/08/26,
+Z6250,5,Preparto,destete,5,10,01/06/26,
+Z6254,6,30 días,preparto,7,15.5,06/08/26,
+Z6256,6,30 días,preparto,7,15,20/08/26,N2-2-10
+Z6260,6,30 días,preparto,7,16,06/08/26,
+Z6266,6,30 días,preparto,7,17,13/08/26,N2-1-11
+Z6273,6,30 días,preparto,7,18,27/08/26,V13-45
+Z6274,6,30 días,preparto,7,17,13/08/26,N1-3-8
+Z6279,6,30 días,preparto,7,17,13/08/26,N1-3-12
+Z6281,6,30 días,preparto,7,17,20/08/26,V3-02
+Z6283,6,30 días,preparto,7,16,27/08/26,V4-09
+Z6291,6,30 días,preparto,7,15.5,20/08/26,V1-30
+Z6294,6,30 días,preparto,7,14.5,20/08/26,V1-14
+Z6295,6,30 días,preparto,7,16,27/08/26,V7-2
+Z6296,6,30 días,preparto,7,17,13/08/26,N2-4-2
+Z6302,6,Servicio,preparto,7,15,23/07/26,V7-1
+Z6307,6,30 días,preparto,7,20,27/08/26,V12-34
+Z6313,6,30 días,preparto,7,16,27/08/26,V12-24
+Z6314,6,30 días,preparto,7,17,13/08/26,N2-1-10
+Z6335,6,Servicio,preparto,7,16,03/08/26,N3-2-1
+Z6350,6,30 días,preparto,7,15.5,27/08/26,V13-25
+Z6351,6,30 días,preparto,7,12.5,20/08/26,V10-4
+Z6352,6,30 días,preparto,7,20,20/08/26,V9-9
+Z6367,6,Preparto,destete,6,9,14/07/26,N4-2-1
+Z6374,6,Preparto,destete,6,15,17/07/26,N4-1-18
+Z6376,6,Preparto,destete,6,15,20/07/26,N5-2-17
+Z6377,6,30 días,preparto,7,15,20/08/26,V9-5
+Z6395,6,Preparto,destete,6,12,18/07/26,N4-3-5
+Z6396,6,Parto,destete,6,12,25/06/26,N5-2-2
+Z6399,5,60 días,preparto,6,13,14/05/26,
+Z6403,6,Preparto,destete,6,14,25/07/26,N1-4-11
+Z6404,6,Preparto,destete,6,13,23/07/26,N1-2-9
+Z6420,6,Preparto,destete,6,16,03/08/26,V4-12
+Z6433,5,60 días,preparto,6,16,04/06/26,
+Z6436,6,Servicio,preparto,7,10,07/08/26,N4-3-3
+Z6437,6,Preparto,destete,6,15,25/07/26,N2-1-13
+Z6438,6,Parto,destete,6,13,28/05/26,N2-2-3
+Z6451,6,Preparto,destete,6,17,23/07/26,N1-2-14
+Z6456,6,Preparto,destete,6,12,26/07/26,V1-32
+Z6460,6,Preparto,destete,6,11,29/07/26,V1-33
+Z6472,6,Preparto,destete,6,10,02/08/26,V3-12
+Z6476,6,Preparto,destete,6,12,28/07/26,V1-31
+Z6477,6,Preparto,destete,6,13,10/08/26,V13-27
+Z6483,6,Preparto,destete,6,16,10/08/26,V13-48
+Z6493,6,Parto,destete,6,17,11/06/26,N5-2-3
+Z6498,6,Preparto,destete,6,13,01/08/26,V7-9
+Z6502,6,Preparto,destete,6,12,06/08/26,V12-35
+Z6503,6,Preparto,destete,6,14,01/08/26,V7-8
+Z6508,6,Preparto,destete,6,15,09/08/26,V13-26
+Z6510,6,Preparto,destete,6,13,06/08/26,V11-8
+Z6512,6,Parto,destete,6,14,18/06/26,N5-3-17
+Z6515,6,Preparto,destete,6,14,11/08/26,V13-28
+Z6519,6,Preparto,destete,6,12,04/08/26,V9-9
+Z6520,6,Parto,destete,6,15.5,02/07/26,N2-3-5
+Z6532,6,Parto,destete,6,17,10/08/26,N4-2-13
+Z6533,5,60 días,preparto,6,20,18/06/26,
+Z6538,6,Parto,destete,6,18,09/07/26,V11-10
+Z6548,6,Preparto,destete,6,16,03/08/26,V11-12
+Z6549,6,Parto,destete,6,14,10/08/26,N4-1-16
+Z6551,6,Preparto,destete,6,13,30/07/26,V4-6
+Z6554,6,Preparto,destete,6,14,14/08/26,N3-2-12
+Z6555,6,Preparto,destete,6,14,06/08/26,V13-22
+Z6559,6,Parto,destete,6,18,10/08/26,N4-4-19
+Z6562,6,Parto,destete,6,15,02/07/26,V6-5
+Z6563,5,60 días,preparto,6,15.5,11/06/26,
+Z6573,6,Parto,destete,6,17.5,25/06/26,N5-4-12
+Z6580,6,Parto,destete,6,12,10/08/26,N4-2-9
+Z6582,6,Preparto,destete,6,16,12/08/26,N3-3-7
+Z6598,5,30 días,preparto,6,15,14/05/26,
+Z6600,6,Parto,destete,6,14,10/08/26,N4-4-15
+Z6608,6,Parto,destete,6,16.5,18/06/26,N5-4-6
+Z6609,6,Parto,destete,6,16,09/07/26,V1-34
+Z6610,6,Parto,destete,6,19,02/07/26,V7-5
+Z6631,6,Parto,destete,6,14.5,16/07/26,N4-2-3
+Z6637,6,Parto,destete,6,14,25/06/26,N2-3-13
+Z6638,6,Parto,destete,6,17,02/07/26,V4-2
+Z6639,6,Preparto,destete,6,17,21/08/26,N1-2-10
+Z6642,6,Parto,destete,6,15,02/07/26,V6-10
+Z6653,5,60 días,preparto,6,14,18/06/26,
+Z6655,5,60 días,preparto,6,18.5,18/06/26,
+Z6656,6,Parto,destete,6,11.5,18/06/26,N5-3-6
+Z6661,6,Parto,destete,6,14.5,18/06/26,N5-4-19
+Z6665,6,Parto,destete,6,13,10/08/26,N4-2-18
+Z6667,6,Parto,destete,6,17,02/07/26,V3-11
+Z6669,6,Parto,destete,6,14,25/06/26,N1-4-11
+Z6675,6,Parto,destete,6,15.5,25/06/26,N2-4-17
+Z6684,6,Parto,destete,6,18,25/06/26,N1-4-16
+Z6690,6,Parto,destete,6,15,09/07/26,V11-11
+Z6698,6,Parto,destete,6,14,02/07/26,V4-12
+Z6706,6,Parto,destete,6,19,09/07/26,V13-52
+Z6710,6,Parto,destete,6,15,25/06/26,N1-4-7
+Z6715,6,Parto,destete,6,14,09/07/26,V12-27
+Z6716,6,Parto,destete,6,14,02/07/26,V4-6
+Z6718,5,60 días,preparto,6,18,02/07/26,
+Z6723,6,Parto,destete,6,15,25/06/26,N2-4-10
+Z6725,5,60 días,preparto,6,14,30/07/26,
+Z6726,6,Parto,destete,6,16,02/07/26,V6-1
+Z6728,6,Parto,destete,6,19,09/07/26,V13-42
+Z6732,5,60 días,preparto,6,14,06/08/26,
+Z6733,6,Parto,destete,6,15.5,02/07/26,V4-8
+Z6735,6,Parto,destete,6,17,09/07/26,V9-10
+Z6739,6,Parto,destete,6,14,09/07/26,V13-47
+Z6742,6,Parto,destete,6,14,16/07/26,N3-1-18
+Z6761,6,Parto,destete,6,17,16/07/26,N4-2-7
+Z6765,5,60 días,preparto,6,14.5,16/07/26,
+Z6766,6,Parto,destete,6,17,09/07/26,V13-30
+Z6768,6,Parto,destete,6,17,16/07/26,N3-4-3
+Z6769,6,Parto,destete,6,14.5,16/07/26,V14-13
+Z6773,6,Parto,destete,6,15,09/07/26,V12-19
+Z6774,6,Parto,destete,6,14.5,16/07/26,N3-4-15
+Z6779,6,Parto,destete,6,16.5,09/07/26,V12-23
+Z6780,5,60 días,preparto,6,14.5,16/07/26,
+Z6786,5,60 días,preparto,6,16.5,23/07/26,
+Z6791,5,60 días,preparto,6,15.5,30/07/26,
+Z6792,5,60 días,preparto,6,14,23/07/26,
+Z6794,5,60 días,preparto,6,14.5,23/07/26,
+Z6801,5,60 días,preparto,6,12.5,30/07/26,
+Z6802,6,30 días,preparto,7,15,27/08/26,
+Z6803,5,60 días,preparto,6,17,23/07/26,
+Z6804,6,Parto,destete,6,14,09/07/26,V14-7
+Z6809,5,60 días,preparto,6,15,30/07/26,
+Z6810,5,60 días,preparto,6,14.5,30/07/26,
+Z6812,5,60 días,preparto,6,14.5,20/08/26,
+Z6821,6,Parto,destete,6,17.5,23/07/26,N1-2-3
+Z6825,5,60 días,preparto,6,17.5,30/07/26,
+Z6842,5,60 días,preparto,6,14.5,16/07/26,
+Z6843,5,60 días,preparto,6,14.5,23/07/26,
+Z6848,6,Parto,destete,6,18,23/07/26,N1-2-9
+Z6849,5,60 días,preparto,6,16,23/07/26,
+Z6852,5,60 días,preparto,6,17,06/08/26,
+Z6855,5,60 días,preparto,6,16,16/07/26,
+Z6865,5,60 días,preparto,6,18,30/07/26,
+Z6866,5,60 días,preparto,6,16,23/07/26,
+Z6874,4,Preparto,destete,4,9,26/05/26,
+Z6882,5,60 días,preparto,6,18,30/07/26,
+Z6884,5,60 días,preparto,6,17,30/07/26,
+Z6886,5,60 días,preparto,6,14,06/08/26,
+Z6889,5,60 días,preparto,6,14.5,20/08/26,
+Z6893,5,60 días,preparto,6,18,06/08/26,
+Z6894,5,60 días,preparto,6,11,30/07/26,
+Z6898,5,60 días,preparto,6,16,30/07/26,
+Z6900,5,60 días,preparto,6,18,30/07/26,
+Z6903,5,60 días,preparto,6,16,27/08/26,
+Z6908,5,60 días,preparto,6,15,30/07/26,
+Z6909,5,60 días,preparto,6,17,06/08/26,
+Z6913,5,60 días,preparto,6,16,30/07/26,
+Z6924,5,60 días,preparto,6,17,30/07/26,
+Z6925,5,60 días,preparto,6,19,13/08/26,
+Z6929,5,60 días,preparto,6,17,06/08/26,
+Z6931,5,60 días,preparto,6,14.5,20/08/26,
+Z6936,5,Servicio,preparto,6,11.5,13/06/26,
+Z6948,5,60 días,preparto,6,18,13/08/26,
+Z6963,5,60 días,preparto,6,14.5,13/08/26,
+Z6966,5,60 días,preparto,6,17,13/08/26,
+Z6968,5,60 días,preparto,6,19,13/08/26,
+Z6969,5,60 días,preparto,6,14,06/08/26,
+Z6974,5,60 días,preparto,6,14,06/08/26,
+Z6982,5,60 días,preparto,6,16.5,13/08/26,
+Z6983,5,60 días,preparto,6,20,20/08/26,
+Z6990,4,Preparto,destete,4,16,26/05/26,
+Z6996,5,60 días,preparto,6,14,20/08/26,
+Z7006,5,60 días,preparto,6,15.5,20/08/26,
+Z7008,5,60 días,preparto,6,15.5,20/08/26,
+Z7011,5,60 días,preparto,6,16,20/08/26,
+Z7017,4,Preparto,destete,4,13,26/05/26,
+Z7029,4,Preparto,destete,4,18,01/06/26,
+Z7031,5,60 días,preparto,6,15.5,20/08/26,
+Z7034,5,60 días,preparto,6,12.5,27/08/26,
+Z7040,5,Preparto,destete,5,13,19/06/26,N1-3-6
+Z7042,5,60 días,preparto,6,14,27/08/26,
+Z7045,4,Preparto,destete,4,10,02/06/26,
+Z7054,5,60 días,preparto,6,16,27/08/26,
+Z7055,5,60 días,preparto,6,17,27/08/26,
+Z7057,5,60 días,preparto,6,17,27/08/26,
+Z7059,5,60 días,preparto,6,16,27/08/26,
+Z7060,5,60 días,preparto,6,14,27/08/26,
+Z7061,5,30 días,preparto,6,17.5,20/08/26,V5-09
+Z7062,5,60 días,preparto,6,15.5,27/08/26,
+Z7066,5,30 días,preparto,6,16,06/08/26,
+Z7068,5,30 días,preparto,6,16,06/08/26,
+Z7073,5,30 días,preparto,6,16,06/08/26,
+Z7077,4,Preparto,destete,4,22,04/06/26,
+Z7078,5,30 días,preparto,6,14,06/08/26,
+Z7084,5,30 días,preparto,6,15,06/08/26,N1-4-12
+Z7085,5,30 días,preparto,6,17.5,06/08/26,
+Z7087,5,30 días,preparto,6,15.5,13/08/26,N2-3-7
+Z7090,5,30 días,preparto,6,16,06/08/26,
+Z7091,5,30 días,preparto,6,15,13/08/26,N1-3-9
+Z7094,5,30 días,preparto,6,14,06/08/26,
+Z7096,5,30 días,preparto,6,17.5,27/08/26,V12-38
+Z7104,5,30 días,preparto,6,15,13/08/26,N1-3-5
+Z7105,4,Preparto,destete,4,19,08/06/26,
+Z7112,5,30 días,preparto,6,14,13/08/26,N1-4-3
+Z7116,5,30 días,preparto,6,18.5,27/08/26,V12-30
+Z7119,5,30 días,preparto,6,15,13/08/26,N1-4-13
+Z7120,5,30 días,preparto,6,14,13/08/26,N1-4-7
+Z7125,5,30 días,preparto,6,15,13/08/26,N1-2-13
+Z7128,5,30 días,preparto,6,18.5,20/08/26,N2-4-3
+Z7131,5,Servicio,preparto,6,14.5,31/07/26,V13-20
+Z7134,5,30 días,preparto,6,18,20/08/26,N2-1-19
+Z7135,5,Preparto,destete,5,10,03/07/26,V6-5
+Z7139,5,30 días,preparto,6,17.5,27/08/26,V4-05
+Z7149,5,30 días,preparto,6,18.5,20/08/26,V1-39
+Z7151,5,30 días,preparto,6,15.5,20/08/26,V1-15
+Z7156,5,Servicio,preparto,6,13,14/07/26,N2-3-4
+Z7159,5,Servicio,preparto,6,10,08/07/26,N1-3-11
+Z7162,5,30 días,preparto,6,18.5,13/08/26,N1-3-16
+Z7164,5,30 días,preparto,6,17.5,20/08/26,V1-50
+Z7166,5,Preparto,destete,5,15,10/08/26,V13-30
+Z7167,5,30 días,preparto,6,15.5,27/08/26,V12-15
+Z7171,5,Servicio,preparto,6,13,15/07/26,V1-51
+Z7180,5,30 días,preparto,6,15.5,20/08/26,V1-8
+Z7188,5,30 días,preparto,6,14,27/08/26,V13-24
+Z7190,5,30 días,preparto,6,12.5,27/08/26,V10-11
+Z7191,5,Preparto,destete,5,14,28/07/26,N2-1-16
+Z7194,5,30 días,preparto,6,15,20/08/26,V7-7
+Z7196,5,Preparto,destete,5,18,07/07/26,
+Z7200,5,30 días,preparto,6,14.5,20/08/26,V4-08
+Z7201,5,30 días,preparto,6,14.5,27/08/26,V12-39
+Z7203,4,60 días,preparto,5,12,07/05/26,
+Z7207,5,Servicio,preparto,6,10,03/08/26,V14-13
+Z7208,5,Servicio,preparto,6,12.5,28/07/26,V10-3
+Z7212,5,Servicio,preparto,6,15,03/08/26,V14-02
+Z7218,5,Servicio,preparto,6,11,03/08/26,N3-2-19
+Z7226,5,Preparto,destete,5,12,07/07/26,
+Z7227,3,Preparto,destete,3,16.5,01/06/26,
+Z7229,5,30 días,preparto,6,14,27/08/26,V12-12
+Z7231,5,Preparto,destete,5,13,09/08/26,V12-14
+Z7234,5,Servicio,preparto,6,9.5,31/07/26,V14-16
+Z7236,5,30 días,preparto,6,15,27/08/26,V12-20
+Z7239,4,60 días,preparto,5,17,14/05/26,
+Z7242,5,Servicio,preparto,6,15,31/07/26,V13-41
+Z7243,5,Preparto,destete,5,17,07/07/26,
+Z7244,5,Preparto,destete,5,8,07/07/26,
+Z7252,5,Preparto,destete,5,15,20/07/26,N5-2-2
+Z7254,5,Servicio,preparto,6,15,07/08/26,N4-2-13
+Z7263,5,Servicio,preparto,6,15,06/08/26,N4-1-14
+Z7264,4,60 días,preparto,5,16,07/05/26,
+Z7265,5,Servicio,preparto,6,9,05/08/26,N4-2-6
+Z7277,5,Preparto,destete,5,11,22/07/26,N1-2-14
+Z7278,5,Preparto,destete,5,14,07/07/26,
+Z7283,5,Preparto,destete,5,16,20/07/26,N5-2-5
+Z7285,4,30 días,preparto,5,14.5,21/05/26,
+Z7286,5,Preparto,destete,5,12,22/07/26,N1-2-10
+Z7291,4,60 días,preparto,5,14,14/05/26,
+Z7308,4,60 días,preparto,5,16,21/05/26,
+Z7317,4,60 días,preparto,5,14,18/06/26,
+Z7320,5,Preparto,destete,5,15,28/07/26,N2-4-16
+Z7323,5,Preparto,destete,5,15,22/07/26,N1-4-12
+Z7324,5,Preparto,destete,5,10,17/07/26,N5-1-13
+Z7329,5,Preparto,destete,5,14,23/07/26,N1-4-14
+Z7332,5,Preparto,destete,5,11,28/07/26,V1-38
+Z7338,5,Preparto,destete,5,13,23/07/26,N2-2-13
+Z7342,5,Preparto,destete,5,13,23/07/26,N1-4-6
+Z7356,5,Preparto,destete,5,17,07/08/26,V7-10
+Z7357,5,Preparto,destete,5,15,25/07/26,N2-2-15
+Z7358,5,Parto,destete,5,16.5,02/07/26,V5-4
+Z7360,5,Preparto,destete,5,15,05/08/26,V11-3
+Z7363,5,Preparto,destete,5,16,28/07/26,V1-27
+Z7365,5,Preparto,destete,5,19,30/07/26,V2-11
+Z7370,4,30 días,preparto,5,14.5,07/05/26,
+Z7371,5,Parto,destete,5,13,28/05/26,N2-2-2
+Z7373,5,Preparto,destete,5,16,27/07/26,V2-7
+Z7374,5,Preparto,destete,5,12,29/07/26,V3-7
+Z7377,5,Preparto,destete,5,12,28/07/26,N2-3-4
+Z7380,5,Parto,destete,5,20,25/06/26,N1-3-1
+Z7386,5,Preparto,destete,5,16,29/07/26,V2-5
+Z7389,5,Preparto,destete,5,14,04/08/26,V9-5
+Z7395,5,Preparto,destete,5,14,04/08/26,V9-4
+Z7401,5,Preparto,destete,5,10,06/08/26,V12-24
+Z7405,5,Preparto,destete,5,14,10/08/26,V13-7
+Z7410,5,Preparto,destete,5,14,13/08/26,N3-1-17
+Z7411,5,Preparto,destete,5,16,13/08/26,N3-2-13
+Z7414,5,Preparto,destete,5,13,09/08/26,V13-47
+Z7415,5,Preparto,destete,5,11,10/08/26,N3-3-13
+Z7417,5,Preparto,destete,5,12,02/08/26,V9-12
+Z7420,4,60 días,preparto,5,14,28/05/26,
+Z7429,5,Preparto,destete,5,16,04/08/26,V10-3
+Z7433,5,Preparto,destete,5,13,07/08/26,V12-51
+Z7434,5,Preparto,destete,5,10,09/08/26,V13-25
+Z7443,5,Preparto,destete,5,15,10/08/26,N3-4-5
+Z7447,5,Preparto,destete,5,18,12/08/26,N3-2-4
+Z7449,5,Preparto,destete,5,11,12/08/26,N3-1-19
+Z7452,5,Parto,destete,5,13,10/08/26,N4-4-7
+Z7454,5,Preparto,destete,5,13,08/08/26,V13-21
+Z7461,5,Parto,destete,5,16,10/08/26,N4-3-15
+Z7462,5,Parto,destete,5,16,02/07/26,V6-2
+Z7480,5,Parto,destete,5,13,10/08/26,N4-3-4
+Z7484,5,Preparto,destete,5,15,12/08/26,N3-1-14
+Z7486,5,Parto,destete,5,14,10/08/26,N4-3-8
+Z7487,5,Preparto,destete,5,14,14/08/26,N3-2-1
+Z7490,5,Parto,destete,5,12,11/06/26,N3-3-8
+Z7492,5,Parto,destete,5,18,25/06/26,N5-2-1
+Z7494,5,Parto,destete,5,13,10/08/26,N4-3-2
+Z7495,5,Parto,destete,5,15,09/07/26,V11-12
+Z7496,5,Preparto,destete,5,16,23/08/26,N1-2-12
+Z7500,5,Parto,destete,5,14,10/08/26,N4-3-12
+Z7503,5,Preparto,destete,5,16,22/08/26,N1-2-7
+Z7507,5,Parto,destete,5,18,25/06/26,N5-2-15
+Z7508,5,Parto,destete,5,11,09/07/26,V13-29
+Z7511,5,Parto,destete,5,19.5,25/06/26,N2-2-12
+Z7512,5,Parto,destete,5,14.5,18/06/26,N5-3-14
+Z7516,5,Parto,destete,5,18.5,16/07/26,N3-2-17
+Z7519,5,Parto,destete,5,14,25/06/26,N1-4-14
+Z7523,5,Parto,destete,5,14,25/06/26,N2-3-19
+Z7530,5,Parto,destete,5,18,25/06/26,N1-4-12
+Z7532,5,Parto,destete,5,16.5,18/06/26,N5-1-16
+Z7535,5,Parto,destete,5,14,16/07/26,N3-3-10
+Z7536,4,30 días,preparto,5,10,21/05/26,
+Z7537,5,Parto,destete,5,14,25/06/26,N5-1-11
+Z7539,5,Parto,destete,5,17,25/06/26,N1-4-3
+Z7540,5,Parto,destete,5,13,25/06/26,N5-2-11
+Z7542,5,Parto,destete,5,14,02/07/26,N2-3-3
+Z7544,5,Parto,destete,5,16.5,02/07/26,N2-4-3
+Z7554,5,Parto,destete,5,18,02/07/26,V3-6
+Z7558,5,Parto,destete,5,15.5,02/07/26,V1-31
+Z7572,5,Parto,destete,5,16,25/06/26,N2-4-18
+Z7574,5,Parto,destete,5,15.5,09/07/26,V12-51
+Z7576,5,Parto,destete,5,14,02/07/26,N2-3-6
+Z7581,5,Parto,destete,5,14,02/07/26,V3-3
+Z7583,5,Parto,destete,5,15.5,02/07/26,V8-3
+Z7587,5,Parto,destete,5,15.5,02/07/26,N2-4-5
+Z7588,5,Parto,destete,5,15.5,09/07/26,V13-20
+Z7590,4,30 días,preparto,5,9,11/06/26,
+Z7591,5,Parto,destete,5,17.5,09/07/26,V9-5
+Z7599,5,Parto,destete,5,19.5,09/07/26,V12-13
+Z7601,5,Parto,destete,5,16,09/07/26,V14-10
+Z7602,5,Parto,destete,5,16,09/07/26,V12-30
+Z7604,5,Parto,destete,5,15,09/07/26,V12-11
+Z7607,4,60 días,preparto,5,16,30/07/26,
+Z7609,5,Parto,destete,5,5,09/07/26,V12-20
+Z7610,5,Parto,destete,5,16,02/07/26,V5-8
+Z7612,4,60 días,preparto,5,17,30/07/26,
+Z7618,6,Parto,destete,6,,,N2-3-7
+Z7623,5,Parto,destete,5,15.5,09/07/26,V13-44
+Z7624,5,Parto,destete,5,15.5,09/07/26,V13-35
+Z7626,5,Parto,destete,5,15.5,09/07/26,V14-11
+Z7628,4,60 días,preparto,5,16,30/07/26,
+Z7631,5,Parto,destete,5,14,09/07/26,V12-39
+Z7637,5,Parto,destete,5,16.5,09/07/26,V13-32
+Z7639,5,Parto,destete,5,14.5,16/07/26,N3-3-7
+Z7645,4,60 días,preparto,5,18,20/08/26,
+Z7647,4,30 días,preparto,5,17,06/08/26,
+Z7650,5,Parto,destete,5,16,16/07/26,N3-3-6
+Z7661,4,60 días,preparto,5,15,16/07/26,
+Z7666,5,Parto,destete,5,12,09/07/26,V14-3
+Z7669,3,Preparto,destete,3,13,04/06/26,
+Z7670,4,60 días,preparto,5,14,16/07/26,
+Z7672,5,Parto,destete,5,17,23/07/26,N1-2-10
+Z7674,5,Parto,destete,5,15,16/07/26,N4-2-18
+Z7679,5,Parto,destete,5,18,16/07/26,N4-2-4
+Z7681,5,Parto,destete,5,16,16/07/26,N4-2-10
+Z7682,4,60 días,preparto,5,17.5,13/08/26,
+Z7685,5,Parto,destete,5,14,16/07/26,N3-3-14
+Z7687,5,Parto,destete,5,14,23/07/26,N1-2-7
+Z7688,4,60 días,preparto,5,14,16/07/26,
+Z7689,4,60 días,preparto,5,23,23/07/26,
+Z7691,4,60 días,preparto,5,14,23/07/26,
+Z7693,5,Parto,destete,5,21,23/07/26,N1-2-11
+Z7696,4,60 días,preparto,5,14,30/07/26,
+Z7702,4,60 días,preparto,5,14,23/07/26,
+Z7719,5,Parto,destete,5,15,16/07/26,N4-2-16
+Z7725,5,Parto,destete,5,18.5,23/07/26,N1-2-8
+Z7737,4,60 días,preparto,5,14,23/07/26,
+Z7738,4,60 días,preparto,5,16.5,30/07/26,
+Z7744,4,60 días,preparto,5,19,30/07/26,
+Z7745,4,60 días,preparto,5,14,13/08/26,
+Z7748,4,60 días,preparto,5,14,06/08/26,
+Z7750,4,60 días,preparto,5,18,30/07/26,
+Z7751,4,30 días,preparto,5,15.5,20/08/26,V5-08
+Z7764,4,60 días,preparto,5,14.5,13/08/26,
+Z7772,4,60 días,preparto,5,19,20/08/26,
+Z7773,4,60 días,preparto,5,16,06/08/26,
+Z7775,4,60 días,preparto,5,15.5,13/08/26,
+Z7780,4,60 días,preparto,5,16.5,13/08/26,
+Z7790,3,Preparto,destete,3,10,08/06/26,
+Z7796,4,60 días,preparto,5,15,06/08/26,
+Z7798,4,60 días,preparto,5,10,13/08/26,
+Z7802,4,60 días,preparto,5,14,13/08/26,
+Z7807,4,60 días,preparto,5,15.5,20/08/26,
+Z7811,4,60 días,preparto,5,18,27/08/26,
+Z7813,4,60 días,preparto,5,14,27/08/26,
+Z7816,4,60 días,preparto,5,15.5,27/08/26,
+Z7821,4,60 días,preparto,5,12,20/08/26,
+Z7825,4,60 días,preparto,5,16.5,27/08/26,
+Z7827,4,60 días,preparto,5,15.5,27/08/26,
+Z7828,4,Preparto,destete,4,11,24/06/26,N2-1-12
+Z7829,4,60 días,preparto,5,16,13/08/26,
+Z7836,4,30 días,preparto,5,11,20/08/26,V7-10
+Z7839,4,60 días,preparto,5,16,20/08/26,
+Z7840,3,Preparto,destete,3,10,01/06/26,
+Z7842,4,60 días,preparto,5,18,27/08/26,
+Z7852,4,60 días,preparto,5,14,27/08/26,
+Z7857,4,30 días,preparto,5,16,06/08/26,
+Z7868,4,60 días,preparto,5,15,27/08/26,
+Z7869,4,60 días,preparto,5,14.5,27/08/26,
+Z7871,4,60 días,preparto,5,17.5,27/08/26,
+Z7872,3,Preparto,destete,3,15,01/06/26,
+Z7875,4,60 días,preparto,5,18,27/08/26,
+Z7876,4,30 días,preparto,5,16.5,13/08/26,N1-2-8
+Z7884,4,30 días,preparto,5,12.5,06/08/26,
+Z7886,3,Preparto,destete,3,14,08/06/26,
+Z7887,4,30 días,preparto,5,17,13/08/26,
+Z7890,4,30 días,preparto,5,16,13/08/26,
+Z7894,4,30 días,preparto,5,16,13/08/26,
+Z7899,4,30 días,preparto,5,18,13/08/26,
+Z7918,4,30 días,preparto,5,14,13/08/26,N2-2-7
+Z7920,4,30 días,preparto,5,15,06/08/26,N1-1-14
+Z7926,4,30 días,preparto,5,17,13/08/26,N1-1-18
+Z7927,4,30 días,preparto,5,14,20/08/26,V1-42
+Z7930,4,30 días,preparto,5,18,20/08/26,N2-4-5
+Z7937,4,30 días,preparto,5,14,13/08/26,N1-4-6
+Z7941,4,30 días,preparto,5,17.5,20/08/26,V3-10
+Z7942,3,60 días,preparto,4,16,11/06/26,
+Z7943,4,Servicio,preparto,5,17,04/08/26,N3-3-1
+Z7948,4,Preparto,destete,4,19,04/07/26,V7-5
+Z7951,4,30 días,preparto,5,16.5,13/08/26,N2-2-13
+Z7956,4,30 días,preparto,5,12,20/08/26,V1-6
+Z7957,4,30 días,preparto,5,14.5,27/08/26,V11-10
+Z7962,4,30 días,preparto,5,14.5,20/08/26,V4-11
+Z7966,4,Preparto,destete,4,13,05/08/26,V11-6
+Z7971,4,30 días,preparto,5,18.5,20/08/26,V5-04
+Z7974,4,30 días,preparto,5,12,27/08/26,V12-19
+Z7978,4,Preparto,destete,4,14,06/07/26,V12-27
+Z7980,4,30 días,preparto,5,17,20/08/26,V6-4
+Z7984,4,30 días,preparto,5,11.5,20/08/26,V1-20
+Z7990,4,30 días,preparto,5,15,20/08/26,V8-7
+Z7995,4,Servicio,preparto,5,16,29/07/26,V12-32
+Z7996,4,30 días,preparto,5,14,27/08/26,V11-12
+Z7997,4,30 días,preparto,5,14.5,20/08/26,N2-4-4
+Z7999,4,30 días,preparto,5,14,27/08/26,V9-10
+Z8001,4,Servicio,preparto,5,12,30/07/26,V13-15
+Z8006,3,60 días,preparto,4,14,04/06/26,
+Z8007,4,Preparto,destete,4,10,08/07/26,V13-32
+Z8008,4,Servicio,preparto,5,13,03/08/26,V14-04
+Z8010,4,Preparto,destete,4,14,26/07/26,N2-1-12
+Z8011,4,Servicio,preparto,5,13,31/07/26,V14-23
+Z8013,3,60 días,preparto,4,11.5,21/05/26,
+Z8015,4,Preparto,destete,4,18,31/07/26,V3-9
+Z8020,3,60 días,preparto,4,14.5,11/06/26,
+Z8021,3,60 días,preparto,4,17.5,14/05/26,
+Z8022,3,60 días,preparto,4,13,07/05/26,
+Z8024,4,30 días,preparto,5,15.5,27/08/26,V13-23
+Z8028,4,Preparto,destete,4,17,28/07/26,V1-14
+Z8037,4,Servicio,preparto,5,14,05/08/26,N3-3-19
+Z8038,3,60 días,preparto,4,12,14/05/26,
+Z8039,4,Preparto,destete,4,15,07/07/26,
+Z8040,4,Servicio,preparto,5,13,03/08/26,N3-1-17
+Z8043,4,Preparto,destete,4,17,07/07/26,
+Z8044,4,Preparto,destete,4,13,18/07/26,N4-2-18
+Z8047,4,Preparto,destete,4,14,12/07/26,N3-2-9
+Z8051,4,Preparto,destete,4,13,07/07/26,
+Z8052,4,Servicio,preparto,5,12,05/08/26,N3-4-4
+Z8054,4,Preparto,destete,4,12,07/08/26,V11-2
+Z8055,4,Preparto,destete,4,14,17/07/26,N4-4-11
+Z8056,4,Servicio,preparto,5,11,03/08/26,N3-2-10
+Z8060,4,Preparto,destete,4,14,23/07/26,N1-4-15
+Z8061,3,60 días,preparto,4,9,11/06/26,
+Z8065,4,Parto,destete,4,17.5,14/05/26,N4-2-12
+Z8071,4,Preparto,destete,4,11,31/07/26,V3-6
+Z8076,4,Parto,destete,4,16,25/06/26,N1-4-4
+Z8078,4,Preparto,destete,4,14,17/07/26,N5-2-3
+Z8079,4,Preparto,destete,4,16,08/08/26,V13-32
+Z8083,4,Preparto,destete,4,13,31/07/26,V1-28
+Z8084,4,Parto,destete,4,2,10/07/26,N5-4-6
+Z8085,4,Parto,destete,4,13,10/08/26,N4-4-6
+Z8087,4,Parto,destete,4,16,18/06/26,N5-4-11
+Z8091,4,Preparto,destete,4,12,27/07/26,N2-1-19
+Z8092,4,Preparto,destete,4,11,20/07/26,N5-2-13
+Z8096,4,Preparto,destete,4,10,14/08/26,N3-3-3
+Z8101,4,Preparto,destete,4,11,25/07/26,N1-4-13
+Z8102,4,Preparto,destete,4,17,12/08/26,N3-1-15
+Z8104,4,Preparto,destete,4,13,22/07/26,N1-1-16
+Z8110,4,Parto,destete,4,12,18/06/26,N5-3-10
+Z8111,4,Preparto,destete,4,18,25/07/26,N1-3-4
+Z8112,4,Parto,destete,4,18,18/06/26,N5-3-7
+Z8115,4,Preparto,destete,4,18,26/07/26,N2-1-11
+Z8116,4,Preparto,destete,4,14,22/07/26,N1-3-19
+Z8117,4,Parto,destete,4,15,16/07/26,N4-2-14
+Z8122,3,60 días,preparto,4,13,28/05/26,
+Z8123,4,Preparto,destete,4,16,01/08/26,V3-3
+Z8129,4,Preparto,destete,4,17,28/07/26,V1-46
+Z8134,4,Preparto,destete,4,16,01/08/26,V4-2
+Z8135,3,60 días,preparto,4,17,09/07/26,
+Z8136,3,60 días,preparto,4,16,18/06/26,
+Z8137,4,Preparto,destete,4,14,30/07/26,V2-4
+Z8139,4,Parto,destete,4,15.5,16/07/26,V14-15
+Z8141,4,Preparto,destete,4,15,21/07/26,N1-3-12
+Z8146,4,Preparto,destete,4,14,30/07/26,V1-48
+Z8149,4,Preparto,destete,4,16,20/07/26,N1-3-15
+Z8151,4,Parto,destete,4,15,28/05/26,N2-3-2
+Z8158,4,Preparto,destete,4,10,01/08/26,V6-3
+Z8159,4,Preparto,destete,4,16,31/07/26,V4-9
+Z8161,4,Preparto,destete,4,16,28/07/26,V1-35
+Z8163,4,Preparto,destete,4,14,28/07/26,V1-42
+Z8165,4,Parto,destete,4,16,02/07/26,V5-10
+Z8166,4,Preparto,destete,4,11,30/07/26,V3-8
+Z8168,3,60 días,preparto,4,14,28/05/26,
+Z8170,4,Preparto,destete,4,14,09/08/26,V13-11
+Z8172,4,Parto,destete,4,15.5,09/07/26,V11-8
+Z8178,3,60 días,preparto,4,16,11/06/26,
+Z8179,4,Preparto,destete,4,12,29/07/26,V1-47
+Z8184,4,Parto,destete,4,19,16/07/26,N4-2-15
+Z8185,4,Preparto,destete,4,12,06/08/26,V12-28
+Z8189,4,Preparto,destete,4,15,09/08/26,V13-15
+Z8190,4,Preparto,destete,4,16,08/08/26,V12-34
+Z8192,4,Parto,destete,4,17,25/06/26,N2-4-14
+Z8195,4,Parto,destete,4,16.5,02/07/26,N2-4-6
+Z8200,3,60 días,preparto,4,14,04/06/26,
+Z8202,4,Parto,destete,4,21,09/07/26,V12-18
+Z8203,3,30 días,preparto,4,14,28/05/26,
+Z8287,4,Preparto,destete,4,15,06/08/26,V12-37
+Z8290,4,Parto,destete,4,14,25/06/26,N2-4-7
+Z8293,4,Preparto,destete,4,10,08/08/26,V13-33
+Z8295,4,Parto,destete,4,15,02/07/26,N2-4-1
+Z8296,4,Parto,destete,4,11,02/07/26,V1-41
+Z8297,4,Preparto,destete,4,15,05/08/26,V12-40
+Z8299,4,Preparto,destete,4,15,11/08/26,N3-4-10
+Z8303,4,Parto,destete,4,18.5,02/07/26,V6-9
+Z8305,4,Parto,destete,4,17,10/08/26,N4-3-1
+Z8309,4,Preparto,destete,4,9,11/08/26,V13-29
+Z8315,4,Parto,destete,4,16,10/08/26,N4-3-10
+Z8316,4,Parto,destete,4,11,10/08/26,N4-4-8
+Z8317,4,Parto,destete,4,18,09/07/26,V12-44
+Z8318,4,Preparto,destete,4,13,12/08/26,N3-2-17
+Z8324,4,Preparto,destete,4,17,15/08/26,N3-2-7
+Z8325,4,Preparto,destete,4,14,14/08/26,N3-2-15
+Z8330,3,60 días,preparto,4,16,18/06/26,
+Z8332,4,Parto,destete,4,14.5,09/07/26,V14-9
+Z8333,4,Parto,destete,4,14,16/07/26,N4-2-12
+Z8336,4,Parto,destete,4,16,10/08/26,N4-4-12
+Z8338,4,Parto,destete,4,18,25/06/26,N2-2-19
+Z8339,4,Parto,destete,4,14.5,18/06/26,N5-4-8
+Z8341,4,Preparto,destete,4,12,22/08/26,N1-2-5
+Z8343,4,Parto,destete,4,16,16/07/26,N3-1-16
+Z8344,3,60 días,preparto,4,16.5,23/07/26,
+Z8345,4,Parto,destete,4,15,18/06/26,N5-3-13
+Z8346,3,60 días,preparto,4,18,16/07/26,
+Z8348,4,Parto,destete,4,16,16/07/26,N4-2-8
+Z8349,4,Parto,destete,4,16,25/06/26,N5-2-10
+Z8351,3,30 días,preparto,4,16,25/06/26,
+Z8352,4,Parto,destete,4,19,18/06/26,N5-3-11
+Z8354,4,Preparto,destete,4,12,13/08/26,N3-2-3
+Z8355,4,Parto,destete,4,16,18/06/26,N5-4-9
+Z8358,4,Parto,destete,4,16.5,25/06/26,N5-4-15
+Z8359,4,Parto,destete,4,20,02/07/26,N2-3-8
+Z8360,4,Preparto,destete,4,15,23/08/26,N1-1-19
+Z8361,4,Parto,destete,4,16.5,23/07/26,N1-1-7
+Z8366,3,60 días,preparto,4,14.5,06/08/26,
+Z8368,3,60 días,preparto,4,19,23/07/26,
+Z8369,4,Preparto,destete,4,16,23/08/26,N1-2-14
+Z8372,3,60 días,preparto,4,15,23/07/26,
+Z8373,3,60 días,preparto,4,21.5,25/06/26,
+Z8374,3,60 días,preparto,4,19,30/07/26,
+Z8375,3,30 días,preparto,4,14,02/07/26,
+Z8376,4,Parto,destete,4,18,02/07/26,N2-1-17
+Z8379,4,Parto,destete,4,16.5,18/06/26,N5-3-2
+Z8383,4,Parto,destete,4,16,25/06/26,N1-4-19
+Z8385,4,Parto,destete,4,14.5,23/07/26,N1-2-14
+Z8387,4,Parto,destete,4,16,25/06/26,N5-2-14
+Z8388,4,Parto,destete,4,14,25/06/26,N2-4-12
+Z8389,4,Parto,destete,4,16,25/06/26,N1-4-18
+Z8391,3,60 días,preparto,4,14.5,23/07/26,
+Z8402,4,Parto,destete,4,14,09/07/26,V10-10
+Z8408,4,Parto,destete,4,17,02/07/26,V4-1
+Z8411,3,60 días,preparto,4,12,30/07/26,
+Z8413,3,60 días,preparto,4,17,27/08/26,
+Z8415,4,Parto,destete,4,16,25/06/26,N2-3-17
+Z8416,4,Parto,destete,4,18,09/07/26,V9-1
+Z8417,3,60 días,preparto,4,14,23/07/26,
+Z8422,4,Parto,destete,4,15.5,02/07/26,V1-37
+Z8423,3,60 días,preparto,4,15,02/07/26,
+Z8427,4,Parto,destete,4,14.5,09/07/26,V10-2
+Z8428,4,Parto,destete,4,19,09/07/26,V12-15
+Z8429,4,Parto,destete,4,14,25/06/26,N2-4-13
+Z8435,3,60 días,preparto,4,18,02/07/26,
+Z8438,4,Parto,destete,4,17,02/07/26,V5-7
+Z8439,4,Parto,destete,4,15.5,02/07/26,V5-2
+Z8443,4,Parto,destete,4,17,02/07/26,V8-8
+Z8445,4,Parto,destete,4,16.5,09/07/26,V13-50
+Z8446,4,Parto,destete,4,16,09/07/26,V13-46
+Z8448,4,Parto,destete,4,17,09/07/26,V13-40
+Z8450,3,60 días,preparto,4,14,13/08/26,
+Z8451,4,Parto,destete,4,14,02/07/26,V5-9
+Z8454,3,60 días,preparto,4,16,30/07/26,
+Z8461,3,60 días,preparto,4,16.5,30/07/26,
+Z8462,4,Parto,destete,4,16,02/07/26,V9-8
+Z8466,4,Parto,destete,4,18.5,23/07/26,N1-2-6
+Z8472,4,Parto,destete,4,15,09/07/26,V13-23
+Z8473,3,60 días,preparto,4,15.5,30/07/26,
+Z8475,4,Parto,destete,4,17,09/07/26,V12-24
+Z8476,4,Parto,destete,4,15,09/07/26,V13-51
+Z8477,3,60 días,preparto,4,17,06/08/26,
+Z8478,3,60 días,preparto,4,16,06/08/26,
+Z8479,4,Parto,destete,4,16,09/07/26,V12-40
+Z8480,4,Parto,destete,4,15.5,16/07/26,N4-2-19
+Z8483,4,Parto,destete,4,16,09/07/26,V12-22
+Z8486,4,Parto,destete,4,19,09/07/26,V13-43
+Z8488,4,Parto,destete,4,16,16/07/26,N3-4-13
+Z8498,4,Parto,destete,4,17,16/07/26,N3-3-2
+Z8501,4,Parto,destete,4,16,16/07/26,N4-2-5
+Z8502,4,Parto,destete,4,14.5,16/07/26,N3-3-16
+Z8503,4,Parto,destete,4,15.5,16/07/26,N3-4-19
+Z8505,4,Parto,destete,4,17,09/07/26,V13-49
+Z8507,3,60 días,preparto,4,17,16/07/26,
+Z8508,3,60 días,preparto,4,15,13/08/26,
+Z8509,4,Parto,destete,4,18,16/07/26,N4-2-1
+Z8511,4,Parto,destete,4,14.5,09/07/26,V2-2
+Z8516,4,Parto,destete,4,15,16/07/26,N4-2-11
+Z8517,3,60 días,preparto,4,14,20/08/26,
+Z8523,3,30 días,preparto,4,15,18/06/26,
+Z8524,4,Parto,destete,4,17,16/07/26,N4-2-6
+Z8527,3,60 días,preparto,4,14.5,23/07/26,
+Z8531,3,30 días,preparto,4,19,25/06/26,
+Z8533,3,60 días,preparto,4,15,23/07/26,
+Z8534,3,60 días,preparto,4,17.5,23/07/26,
+Z8536,3,60 días,preparto,4,17,23/07/26,
+Z8549,3,60 días,preparto,4,14.5,16/07/26,
+Z8550,3,60 días,preparto,4,17,27/08/26,
+Z8553,3,60 días,preparto,4,16.5,30/07/26,
+Z8554,3,60 días,preparto,4,14,23/07/26,
+Z8555,4,Parto,destete,4,16,23/07/26,N1-2-17
+Z8558,3,60 días,preparto,4,19,30/07/26,
+Z8564,4,Parto,destete,4,20,23/07/26,N1-1-9
+Z8565,3,60 días,preparto,4,15,30/07/26,
+Z8566,3,60 días,preparto,4,12,23/07/26,
+Z8567,4,Parto,destete,4,18,23/07/26,N1-2-19
+Z8568,3,60 días,preparto,4,17,30/07/26,
+Z8569,4,Parto,destete,4,12.5,23/07/26,N1-1-16
+Z8570,3,60 días,preparto,4,12.5,30/07/26,
+Z8573,3,60 días,preparto,4,20,30/07/26,
+Z8575,3,60 días,preparto,4,18,23/07/26,
+Z8576,3,60 días,preparto,4,16,30/07/26,
+Z8578,3,60 días,preparto,4,18,13/08/26,
+Z8580,3,60 días,preparto,4,20,06/08/26,
+Z8583,3,60 días,preparto,4,17,06/08/26,
+Z8584,3,60 días,preparto,4,15.5,06/08/26,
+Z8585,3,60 días,preparto,4,14,20/08/26,
+Z8587,3,60 días,preparto,4,14.5,30/07/26,
+Z8588,3,60 días,preparto,4,15.5,20/08/26,
+Z8589,3,Servicio,preparto,4,14,30/05/26,
+Z8592,3,60 días,preparto,4,18.5,30/07/26,
+Z8594,3,60 días,preparto,4,15,20/08/26,
+Z8596,3,60 días,preparto,4,20,30/07/26,
+Z8597,3,60 días,preparto,4,16.5,06/08/26,
+Z8610,3,60 días,preparto,4,14.5,27/08/26,
+Z8617,3,60 días,preparto,4,16,06/08/26,
+Z8618,3,60 días,preparto,4,15.5,30/07/26,
+Z8619,3,60 días,preparto,4,15,13/08/26,
+Z8622,3,60 días,preparto,4,14,06/08/26,
+Z8623,3,60 días,preparto,4,17,30/07/26,
+Z8625,3,60 días,preparto,4,12,06/08/26,
+Z8626,3,60 días,preparto,4,18.5,06/08/26,
+Z8628,3,60 días,preparto,4,15.5,06/08/26,
+Z8630,3,60 días,preparto,4,20,06/08/26,
+Z8632,3,60 días,preparto,4,14,13/08/26,
+Z8633,3,60 días,preparto,4,14,30/07/26,
+Z8638,3,60 días,preparto,4,18,13/08/26,
+Z8639,3,60 días,preparto,4,15,06/08/26,
+Z8641,3,60 días,preparto,4,17.5,06/08/26,
+Z8645,3,60 días,preparto,4,17,06/08/26,
+Z8646,3,60 días,preparto,4,15,06/08/26,
+Z8648,3,30 días,preparto,4,17,13/08/26,N2-4-1
+Z8649,2,Preparto,destete,2,14,08/06/26,
+Z8652,3,30 días,preparto,4,15,13/08/26,N2-3-3
+Z8653,3,60 días,preparto,4,18,20/08/26,
+Z8654,3,60 días,preparto,4,14.5,20/08/26,
+Z8655,3,30 días,preparto,4,18.5,06/08/26,
+Z8659,3,60 días,preparto,4,18,13/08/26,
+Z8661,3,60 días,preparto,4,16.5,13/08/26,
+Z8662,3,60 días,preparto,4,14,06/08/26,
+Z8664,3,60 días,preparto,4,14.5,06/08/26,
+Z8665,3,60 días,preparto,4,15.5,13/08/26,
+Z8666,3,60 días,preparto,4,14,13/08/26,
+Z8669,3,60 días,preparto,4,16,20/08/26,
+Z8674,2,Preparto,destete,2,13,26/05/26,
+Z8675,3,30 días,preparto,4,12,06/08/26,
+Z8678,3,Preparto,destete,3,16,23/06/26,N2-2-3
+Z8687,3,60 días,preparto,4,15,20/08/26,
+Z8692,3,60 días,preparto,4,16,13/08/26,
+Z8693,3,60 días,preparto,4,15,20/08/26,
+Z8696,3,30 días,preparto,4,16.5,20/08/26,V1-45
+Z8697,3,60 días,preparto,4,14.5,20/08/26,
+Z8698,3,60 días,preparto,4,14,27/08/26,
+Z8700,3,60 días,preparto,4,19,27/08/26,
+Z8711,3,60 días,preparto,4,18,27/08/26,
+Z8714,3,60 días,preparto,4,15.5,20/08/26,
+Z8716,3,60 días,preparto,4,17,27/08/26,
+Z8717,3,60 días,preparto,4,14.5,27/08/26,
+Z8719,3,60 días,preparto,4,17,20/08/26,
+Z8729,2,Preparto,destete,2,14,01/06/26,
+Z8730,3,30 días,preparto,4,17,06/08/26,
+Z8733,3,60 días,preparto,4,18.5,20/08/26,
+Z8734,3,60 días,preparto,4,18,27/08/26,
+Z8735,2,Preparto,destete,2,16,01/06/26,
+Z8737,3,60 días,preparto,4,18,27/08/26,
+Z8740,2,Preparto,destete,2,16,08/06/26,
+Z8741,3,60 días,preparto,4,16.5,27/08/26,
+Z8742,2,Preparto,destete,2,14,04/06/26,
+Z8744,3,60 días,preparto,4,14,27/08/26,
+Z8745,3,60 días,preparto,4,14.5,27/08/26,
+Z8750,3,30 días,preparto,4,15.5,06/08/26,
+Z8752,3,60 días,preparto,4,17,27/08/26,
+Z8755,2,Preparto,destete,2,13,04/06/26,
+Z8757,3,60 días,preparto,4,17,27/08/26,
+Z8758,3,30 días,preparto,4,14.5,20/08/26,V5-05
+Z8759,3,30 días,preparto,4,14.5,06/08/26,
+Z8760,3,30 días,preparto,4,16,06/08/26,
+Z8762,3,30 días,preparto,4,14.5,06/08/26,
+Z8768,2,Preparto,destete,2,14,08/06/26,
+Z8770,3,30 días,preparto,4,18.5,06/08/26,
+Z8771,3,Preparto,destete,3,15,24/07/26,N1-4-16
+Z8772,3,30 días,preparto,4,19,13/08/26,
+Z8774,2,Preparto,destete,2,16,08/06/26,
+Z8776,3,60 días,preparto,4,14,27/08/26,
+Z8779,3,30 días,preparto,4,15,06/08/26,
+Z8782,3,30 días,preparto,4,17,06/08/26,
+Z8783,3,30 días,preparto,4,14,13/08/26,
+Z8784,3,30 días,preparto,4,15.5,06/08/26,
+Z8785,3,30 días,preparto,4,16.5,06/08/26,
+Z8787,3,30 días,preparto,4,14,06/08/26,
+Z8789,3,30 días,preparto,4,16,13/08/26,
+Z8792,3,Preparto,destete,3,12,21/06/26,N1-1-16
+Z8795,3,30 días,preparto,4,15.5,06/08/26,
+Z8796,3,30 días,preparto,4,14,06/08/26,
+Z8797,3,30 días,preparto,4,15,13/08/26,
+Z8798,3,30 días,preparto,4,17,06/08/26,
+Z8799,3,30 días,preparto,4,14,06/08/26,
+Z8805,2,Preparto,destete,2,15,08/06/26,
+Z8806,3,30 días,preparto,4,17,06/08/26,N1-2-14
+Z8808,3,30 días,preparto,4,17,13/08/26,N1-1-11
+Z8811,3,Preparto,destete,3,15,17/06/26,N2-1-7
+Z8815,3,Preparto,destete,3,15,20/06/26,N1-3-13
+Z8816,3,Servicio,preparto,4,16,18/07/26,
+Z8817,2,Preparto,destete,2,16,08/06/26,
+Z8819,3,Servicio,preparto,4,11.5,13/07/26,N1-3-4
+Z8821,2,Preparto,destete,2,14,08/06/26,
+Z8823,3,30 días,preparto,4,14.5,20/08/26,N2-1-16
+Z8825,2,Preparto,destete,2,17,08/06/26,
+Z8826,3,30 días,preparto,4,14,13/08/26,N2-2-4
+Z8828,3,Preparto,destete,3,15,07/08/26,V13-19
+Z8829,3,30 días,preparto,4,15,13/08/26,N2-2-15
+Z8830,3,30 días,preparto,4,15,06/08/26,
+Z8831,3,30 días,preparto,4,15,20/08/26,N2-2-9
+Z8834,3,30 días,preparto,4,16.5,13/08/26,N1-3-19
+Z8835,3,30 días,preparto,4,19,20/08/26,N2-2-12
+Z8842,3,30 días,preparto,4,14,13/08/26,N2-1-9
+Z8845,3,30 días,preparto,4,16,13/08/26,N2-2-14
+Z8850,3,30 días,preparto,4,14.5,13/08/26,N2-1-18
+Z8851,3,30 días,preparto,4,18.5,20/08/26,V1-41
+Z8853,3,30 días,preparto,4,19,27/08/26,V4-10
+Z8855,2,60 días,preparto,3,17.5,07/05/26,
+Z8856,3,Servicio,preparto,4,13,06/08/26,N4-3-4
+Z8857,3,30 días,preparto,4,14,20/08/26,V1-36
+Z8861,3,Servicio,preparto,4,12,28/07/26,V11-3
+Z8863,3,30 días,preparto,4,14,20/08/26,V4-12
+Z8864,3,Preparto,destete,3,12,26/07/26,N1-2-16
+Z8867,3,30 días,preparto,4,14.5,20/08/26,V2-09
+Z8871,3,30 días,preparto,4,14.5,27/08/26,V7-11
+Z8872,3,Servicio,preparto,4,13.5,15/07/26,N2-3-6
+Z8873,3,Preparto,destete,3,15,25/06/26,V1-27
+Z8875,3,Preparto,destete,3,15,10/08/26,V13-40
+Z8876,3,30 días,preparto,4,16,20/08/26,V1-13
+Z8878,3,30 días,preparto,4,15.5,20/08/26,V1-44
+Z8880,3,Preparto,destete,3,17,25/06/26,V1-49
+Z8881,3,30 días,preparto,4,16,27/08/26,V12-46
+Z8882,3,30 días,preparto,4,15.5,27/08/26,V8-9
+Z8883,3,30 días,preparto,4,12.5,20/08/26,V1-12
+Z8885,3,30 días,preparto,4,15,20/08/26,V4-02
+Z8886,3,Preparto,destete,3,15,22/07/26,N1-3-1
+Z8887,3,30 días,preparto,4,17,20/08/26,V7-4
+Z8891,3,30 días,preparto,4,15.5,20/08/26,V7-9
+Z8893,3,30 días,preparto,4,14.5,27/08/26,V8-2
+Z8895,3,30 días,preparto,4,12.5,20/08/26,V4-03
+Z8897,3,30 días,preparto,4,14,27/08/26,V12-43
+Z8900,3,Preparto,destete,3,15,22/07/26,N1-3-10
+Z8905,3,30 días,preparto,4,14.5,20/08/26,V8-11
+Z8914,3,30 días,preparto,4,14.5,27/08/26,V10-10
+Z8916,3,Servicio,preparto,4,16,31/07/26,V13-18
+Z8918,3,30 días,preparto,4,15.5,27/08/26,V12-44
+Z8925,3,30 días,preparto,4,16,20/08/26,V10-2
+Z8928,3,30 días,preparto,4,12.5,27/08/26,V12-23
+Z8930,3,Servicio,preparto,4,13,03/08/26,V14-14
+Z8931,3,Preparto,destete,3,17,09/07/26,V14-17
+Z8932,3,Servicio,preparto,4,13,03/08/26,V14-21
+Z8934,3,Servicio,preparto,4,13,03/08/26,V14-07
+Z8937,3,Servicio,preparto,4,9,07/08/26,N4-2-11
+Z8939,3,Preparto,destete,3,13,07/07/26,
+Z8940,3,Preparto,destete,3,12,08/07/26,V14-05
+Z8943,3,30 días,preparto,4,15.5,27/08/26,V13-14
+Z8950,3,30 días,preparto,4,14,27/08/26,V14-15
+Z8952,3,Servicio,preparto,4,11,06/08/26,N4-2-5
+Z8954,3,Servicio,preparto,4,13,03/08/26,V14-01
+Z8957,3,Servicio,preparto,4,13,05/08/26,N3-1-19
+Z8959,3,Preparto,destete,3,13,09/08/26,V13-12
+Z8960,3,Preparto,destete,3,13,10/07/26,V14-24
+Z8962,3,Servicio,preparto,4,14.5,06/08/26,N4-2-3
+Z8964,3,Preparto,destete,3,16,07/08/26,V12-22
+Z8965,3,Servicio,preparto,4,15,03/08/26,N3-2-2
+Z8966,3,30 días,preparto,4,14.5,27/08/26,V13-31
+Z8969,3,Servicio,preparto,4,14.5,31/07/26,V14-20
+Z8976,3,Servicio,preparto,4,17,03/08/26,N3-2-14
+Z8977,3,Preparto,destete,3,13,10/08/26,V13-44
+Z8978,3,Preparto,destete,3,14,05/08/26,V12-20
+Z8981,3,Servicio,preparto,4,7,31/07/26,N3-2-7
+Z8982,2,60 días,preparto,3,13.5,14/05/26,
+Z8987,3,Servicio,preparto,4,17,07/08/26,N4-1-13
+Z8988,3,Servicio,preparto,4,16,04/08/26,N3-1-16
+Z8989,3,Servicio,preparto,4,12,04/08/26,N3-4-3
+Z8991,3,Servicio,preparto,4,15,03/08/26,N3-2-12
+Z8992,3,Servicio,preparto,4,12,07/08/26,N4-2-14
+Z8993,3,Preparto,destete,3,13,06/08/26,V12-17
+Z8996,3,Preparto,destete,3,17,06/08/26,V12-21
+Z8997,3,Servicio,preparto,4,14,06/08/26,N4-2-4
+Z8998,3,Preparto,destete,3,14,04/08/26,V10-1
+Z8999,2,60 días,preparto,3,15,14/05/26,
+Z9001,3,Preparto,destete,3,16,18/07/26,N4-4-10
+Z9003,2,60 días,preparto,3,12,14/05/26,
+Z9004,3,Preparto,destete,3,13,22/07/26,N1-2-8
+Z9006,3,Servicio,preparto,4,12,07/08/26,N4-2-17
+Z9008,3,Servicio,preparto,4,14,04/08/26,N3-2-8
+Z9009,3,Preparto,destete,3,9,15/07/26,N4-4-6
+Z9010,3,Preparto,destete,3,12,21/07/26,N5-2-18
+Z9011,3,Servicio,preparto,4,11,07/08/26,N4-2-16
+Z9012,3,Servicio,preparto,4,14,04/08/26,N3-1-18
+Z9014,3,Preparto,destete,3,9,07/07/26,
+Z9016,3,Preparto,destete,3,11,18/07/26,N4-4-5
+Z9017,3,Servicio,preparto,4,15,05/08/26,N4-1-19
+Z9018,3,Parto,destete,3,18,11/06/26,N3-3-17
+Z9019,3,Preparto,destete,3,14,03/08/26,V11-5
+Z9020,3,Servicio,preparto,4,10,06/08/26,N4-1-16
+Z9021,3,Preparto,destete,3,15,17/07/26,N4-4-15
+Z9023,3,Parto,destete,3,16,10/08/26,N4-4-18
+Z9033,3,Parto,destete,3,16,10/08/26,N4-4-17
+Z9034,3,Preparto,destete,3,15,19/07/26,N5-2-14
+Z9037,2,60 días,preparto,3,12,21/05/26,
+Z9041,3,Preparto,destete,3,12,18/07/26,N5-2-1
+Z9045,3,Preparto,destete,3,14,21/07/26,N5-2-15
+Z9047,3,Preparto,destete,3,13,28/07/26,V1-52
+Z9049,3,Servicio,preparto,4,11,07/08/26,N4-3-2
+Z9053,2,60 días,preparto,3,14,21/05/26,
+Z9054,3,Preparto,destete,3,17,26/07/26,N1-3-5
+Z9055,3,Preparto,destete,3,17,21/07/26,N5-1-18
+Z9056,3,Preparto,destete,3,13,06/08/26,V10-10
+Z9058,3,30 días,preparto,4,15,23/07/26,N5-3-5
+Z9060,3,Preparto,destete,3,17,18/07/26,N5-4-1
+Z9063,2,60 días,preparto,3,15,28/05/26,
+Z9067,3,Preparto,destete,3,13,22/07/26,N1-4-3
+Z9068,3,Preparto,destete,3,12,22/07/26,N1-4-2
+Z9070,3,Preparto,destete,3,19,24/07/26,N1-4-17
+Z9071,3,Preparto,destete,3,16,23/07/26,N1-3-16
+Z9072,3,Preparto,destete,3,17,19/07/26,N1-4-19
+Z9073,3,Preparto,destete,3,15,19/07/26,N4-1-12
+Z9076,3,Preparto,destete,3,15,24/07/26,N1-3-9
+Z9078,3,Preparto,destete,3,13,18/07/26,N5-1-14
+Z9079,3,Preparto,destete,3,15,26/07/26,N2-3-19
+Z9082,3,Preparto,destete,3,13,22/07/26,N1-2-2
+Z9083,3,Parto,destete,3,16,10/08/26,N4-3-6
+Z9084,3,Preparto,destete,3,14,28/07/26,N2-4-11
+Z9087,3,Preparto,destete,3,14,27/07/26,N2-2-16
+Z9089,3,Preparto,destete,3,13,23/08/26,N1-2-11
+Z9091,3,Preparto,destete,3,13,25/07/26,N1-4-5
+Z9095,3,Preparto,destete,3,10,25/07/26,N1-4-9
+Z9098,3,Preparto,destete,3,14,28/07/26,N2-3-3
+Z9101,3,Preparto,destete,3,13,26/07/26,N2-2-14
+Z9102,3,Preparto,destete,3,13,23/07/26,N1-4-4
+Z9105,3,Preparto,destete,3,13,25/07/26,N1-2-6
+Z9107,3,Parto,destete,3,14.5,02/07/26,V1-47
+Z9108,3,Preparto,destete,3,14,24/07/26,N1-3-14
+Z9109,3,Preparto,destete,3,11,24/07/26,N1-4-8
+Z9112,3,Preparto,destete,3,17,28/07/26,N2-2-18
+Z9115,3,Preparto,destete,3,16,24/07/26,N2-2-4
+Z9116,3,Parto,destete,3,17.5,25/06/26,N1-3-18
+Z9118,2,60 días,preparto,3,14,28/05/26,
+Z9124,3,Preparto,destete,3,12,29/07/26,V1-36
+Z9125,3,Preparto,destete,3,19,24/07/26,N1-3-17
+Z9128,3,Preparto,destete,3,15,27/07/26,V1-45
+Z9129,3,Preparto,destete,3,13,27/07/26,N2-2-17
+Z9130,3,Preparto,destete,3,13,28/07/26,N2-4-15
+Z9135,3,Preparto,destete,3,14,29/07/26,V1-37
+Z9137,3,Preparto,destete,3,16,31/07/26,V2-9
+Z9139,3,Preparto,destete,3,16,28/07/26,N2-3-5
+Z9141,3,Preparto,destete,3,13,28/07/26,V1-12
+Z9144,3,Preparto,destete,3,17,29/07/26,V1-24
+Z9153,3,Preparto,destete,3,9,31/07/26,V7-4
+Z9155,3,Preparto,destete,3,14,01/08/26,V7-5
+Z9156,3,Preparto,destete,3,11,04/08/26,V4-3
+Z9160,3,Preparto,destete,3,12,05/08/26,V11-11
+Z9161,3,Preparto,destete,3,14,30/07/26,V3-11
+Z9162,3,Preparto,destete,3,13,02/08/26,V4-8
+Z9163,3,Parto,destete,3,17,09/07/26,V12-21
+Z9169,3,Preparto,destete,3,12,06/08/26,V9-6
+Z9170,3,Preparto,destete,3,13,02/08/26,V10-7
+Z9171,3,Preparto,destete,3,16,05/08/26,V10-6
+Z9178,3,Preparto,destete,3,6,03/08/26,V10-9
+Z9179,3,Preparto,destete,3,11,12/08/26,V13-52
+Z9183,2,60 días,preparto,3,16,04/06/26,
+Z9184,3,Parto,destete,3,16,02/07/26,V1-33
+Z9193,3,Preparto,destete,3,12,07/08/26,V10-12
+Z9194,3,Preparto,destete,3,15,11/08/26,V13-14
+Z9195,3,Preparto,destete,3,14,10/08/26,V13-13
+Z9197,2,30 días,preparto,3,15,07/05/26,
+Z9199,3,Parto,destete,3,18.5,02/07/26,V8-2
+Z9201,3,Preparto,destete,3,14,04/08/26,V12-18
+Z9202,3,Preparto,destete,3,13,04/08/26,V12-26
+Z9212,2,60 días,preparto,3,16.5,23/07/26,
+Z9213,3,Preparto,destete,3,18,12/08/26,N3-2-2
+Z9216,3,Parto,destete,3,16,10/08/26,N3-3-6
+Z9217,3,Preparto,destete,3,16,13/08/26,N3-4-18
+Z9222,3,Preparto,destete,3,14,12/08/26,N3-3-12
+Z9225,3,Preparto,destete,3,14,12/08/26,N3-4-13
+Z9235,3,Parto,destete,3,20,02/07/26,V3-4
+Z9237,2,60 días,preparto,3,17,11/06/26,
+Z9238,3,Parto,destete,3,18,09/07/26,V9-6
+Z9241,2,60 días,preparto,3,18,25/06/26,
+Z9242,3,Parto,destete,3,14,09/08/26,N2-3-10
+Z9244,3,Preparto,destete,3,14,08/08/26,V13-18
+Z9247,3,Preparto,destete,3,14,11/08/26,N3-4-7
+Z9249,2,60 días,preparto,3,14,23/07/26,
+Z9251,3,Parto,destete,3,15,02/07/26,V5-6
+Z9254,3,Preparto,destete,3,19,12/08/26,N3-4-12
+Z9257,3,Parto,destete,3,13,10/08/26,N4-3-3
+Z9258,3,Parto,destete,3,13,10/08/26,N4-1-17
+Z9260,3,Preparto,destete,3,12,07/08/26,V13-9
+Z9261,3,Preparto,destete,3,15,11/08/26,N3-4-1
+Z9262,3,Preparto,destete,3,16,10/08/26,N3-3-14
+Z9263,3,Preparto,destete,3,16,11/08/26,N3-4-6
+Z9264,3,Preparto,destete,3,13,17/08/26,N3-2-11
+Z9265,3,Preparto,destete,3,13,16/08/26,N1-2-8
+Z9266,3,Parto,destete,3,19.5,09/07/26,V13-31
+Z9267,3,Parto,destete,3,13,10/08/26,N4-4-5
+Z9268,3,Parto,destete,3,15,16/07/26,N3-2-2
+Z9271,3,Preparto,destete,3,16,13/08/26,N3-2-18
+Z9272,3,Parto,destete,3,18,02/07/26,V3-8
+Z9274,3,Preparto,destete,3,15,13/08/26,N3-2-10
+Z9275,3,Preparto,destete,3,16,13/08/26,N3-2-5
+Z9277,3,Preparto,destete,3,14,11/08/26,N3-2-14
+Z9280,3,Preparto,destete,3,14,12/08/26,N3-2-9
+Z9282,3,Parto,destete,3,12.5,18/06/26,N5-3-16
+Z9283,3,Parto,destete,3,12,10/08/26,N4-3-16
+Z9284,3,Parto,destete,3,13,10/08/26,N4-4-10
+Z9288,3,Parto,destete,3,17.5,25/06/26,N5-1-17
+Z9292,3,Parto,destete,3,14,10/08/26,N4-4-4
+Z9294,3,Parto,destete,3,14,10/08/26,N4-3-9
+Z9299,3,Parto,destete,3,16,09/07/26,V12-28
+Z9300,3,Parto,destete,3,16.5,18/06/26,N5-4-4
+Z9303,3,Parto,destete,3,16.5,18/06/26,N4-4-14
+Z9307,3,Parto,destete,3,15,25/06/26,N5-2-16
+Z9308,3,Parto,destete,3,14,18/06/26,N5-4-5
+Z9310,3,Parto,destete,3,15,18/06/26,N5-3-3
+Z9317,3,Parto,destete,3,20,09/07/26,V13-27
+Z9319,3,Parto,destete,3,16.5,25/06/26,N5-4-1
+Z9320,2,60 días,preparto,3,17,25/06/26,
+Z9324,3,Parto,destete,3,16.5,25/06/26,N1-4-10
+Z9325,3,Parto,destete,3,15,25/06/26,N5-2-18
+Z9326,2,60 días,preparto,3,13,25/06/26,
+Z9328,3,Preparto,destete,3,10,22/08/26,N1-2-13
+Z9330,3,Parto,destete,3,15.5,16/07/26,N4-1-17
+Z9331,3,Parto,destete,3,14,25/06/26,N1-4-15
+Z9333,3,Parto,destete,3,15.5,25/06/26,N2-3-16
+Z9335,2,60 días,preparto,3,14.5,23/07/26,
+Z9338,3,Parto,destete,3,16,25/06/26,N1-4-5
+Z9339,2,60 días,preparto,3,11,25/06/26,
+Z9341,3,Parto,destete,3,15.5,25/06/26,N2-4-19
+Z9346,2,60 días,preparto,3,14.5,23/07/26,
+Z9347,2,60 días,preparto,3,18,23/07/26,
+Z9348,2,60 días,preparto,3,18,23/07/26,
+Z9349,3,Parto,destete,3,14,25/06/26,N1-3-16
+Z9354,3,Parto,destete,3,14,25/06/26,N2-3-14
+Z9355,3,Parto,destete,3,15.5,25/06/26,N2-4-11
+Z9360,3,Parto,destete,3,15,02/07/26,V3-9
+Z9365,3,Parto,destete,3,19,02/07/26,V3-10
+Z9369,3,Parto,destete,3,15.5,02/07/26,V4-7
+Z9372,3,Parto,destete,3,16.5,02/07/26,V5-1
+Z9373,3,Parto,destete,3,17,02/07/26,V4-3
+Z9375,3,Parto,destete,3,17.5,02/07/26,V1-29
+Z9379,3,Parto,destete,3,14,09/07/26,V9-11
+Z9380,2,60 días,preparto,3,17,30/07/26,
+Z9381,3,Parto,destete,3,15.5,02/07/26,V3-5
+Z9382,3,Parto,destete,3,12.5,02/07/26,V1-46
+Z9385,3,Parto,destete,3,19,02/07/26,V3-7
+Z9386,3,Parto,destete,3,17.5,02/07/26,V8-6
+Z9390,3,Parto,destete,3,14,09/07/26,V9-3
+Z9392,3,Parto,destete,3,14,09/07/26,V10-3
+Z9394,3,Parto,destete,3,12,09/07/26,V9-7
+Z9395,3,Parto,destete,3,17,09/07/26,V10-11
+Z9396,3,Parto,destete,3,16,02/07/26,V5-3
+Z9400,3,Parto,destete,3,14,09/07/26,V10-7
+Z9401,2,60 días,preparto,3,16,16/07/26,
+Z9402,2,60 días,preparto,3,15.5,23/07/26,
+Z9403,2,60 días,preparto,3,16.5,30/07/26,
+Z9405,3,Parto,destete,3,15,09/07/26,V12-29
+Z9408,3,Parto,destete,3,15.5,02/07/26,V4-4
+Z9410,3,Parto,destete,3,13,09/07/26,V12-49
+Z9412,3,Parto,destete,3,18.5,09/07/26,V12-43
+Z9418,3,Parto,destete,3,16.5,09/07/26,V12-38
+Z9422,3,Parto,destete,3,11,09/07/26,V10-9
+Z9425,3,Parto,destete,3,17.5,16/07/26,N3-3-11
+Z9428,3,Parto,destete,3,14,16/07/26,N3-2-1
+Z9429,2,30 días,preparto,3,15,18/06/26,
+Z9430,3,Parto,destete,3,14.5,09/07/26,V14-8
+Z9431,3,Parto,destete,3,19,09/07/26,V13-39
+Z9432,3,Parto,destete,3,14,09/07/26,V13-25
+Z9435,2,60 días,preparto,3,17.5,09/07/26,
+Z9437,3,Parto,destete,3,14.5,09/07/26,V14-2
+Z9439,3,Parto,destete,3,15,16/07/26,V14-17
+Z9440,3,Parto,destete,3,12,16/07/26,N3-4-11
+Z9445,3,Parto,destete,3,18,16/07/26,N3-4-12
+Z9446,3,Parto,destete,3,19,09/07/26,V13-21
+Z9447,3,Parto,destete,3,16,09/07/26,V14-6
+Z9455,3,Parto,destete,3,14.5,09/07/26,V14-5
+Z9457,3,Parto,destete,3,16.5,16/07/26,N3-3-17
+Z9458,2,60 días,preparto,3,14.5,06/08/26,
+Z9460,3,Parto,destete,3,18,16/07/26,V14-20
+Z9464,3,Parto,destete,3,14,16/07/26,N3-3-15
+Z9467,3,Parto,destete,3,16,09/07/26,V13-28
+Z9468,3,Parto,destete,3,16,16/07/26,V14-16
+Z9471,2,60 días,preparto,3,12,13/08/26,
+Z9473,3,Parto,destete,3,14.5,16/07/26,N3-4-14
+Z9474,2,60 días,preparto,3,18.5,23/07/26,
+Z9475,2,60 días,preparto,3,15.5,13/08/26,
+Z9476,3,Parto,destete,3,14,16/07/26,N3-3-12
+Z9477,3,Parto,destete,3,16.5,16/07/26,N4-2-13
+Z9478,3,Parto,destete,3,14,16/07/26,N3-3-9
+Z9479,2,Servicio,preparto,3,14.5,26/05/26,
+Z9480,2,60 días,preparto,3,16,13/08/26,
+Z9482,3,Parto,destete,3,15,16/07/26,V14-21
+Z9484,2,60 días,preparto,3,16,20/08/26,
+Z9487,2,60 días,preparto,3,15,23/07/26,
+Z9489,2,60 días,preparto,3,15.5,23/07/26,
+Z9490,3,Parto,destete,3,16,16/07/26,N4-1-14
+Z9492,3,Parto,destete,3,17,16/07/26,N4-1-18
+Z9493,3,Parto,destete,3,17,16/07/26,N3-4-1
+Z9496,2,60 días,preparto,3,15,13/08/26,
+Z9498,2,60 días,preparto,3,15.5,23/07/26,
+Z9499,2,60 días,preparto,3,15.5,23/07/26,
+Z9500,3,Parto,destete,3,13,16/07/26,N4-1-10
+Z9501,2,60 días,preparto,3,15,16/07/26,
+Z9505,2,60 días,preparto,3,18,23/07/26,
+Z9509,2,60 días,preparto,3,21,23/07/26,
+Z9511,2,60 días,preparto,3,21,30/07/26,
+Z9512,2,60 días,preparto,3,16,13/08/26,
+Z9513,2,60 días,preparto,3,15,13/08/26,
+Z9514,2,60 días,preparto,3,16,23/07/26,
+Z9517,2,60 días,preparto,3,17,30/07/26,
+Z9523,2,Servicio,preparto,3,16,28/08/26,
+Z9527,2,60 días,preparto,3,17,30/07/26,
+Z9528,2,60 días,preparto,3,16,20/08/26,
+Z9529,3,Parto,destete,3,15,23/07/26,N1-2-2
+Z9530,2,60 días,preparto,3,17,13/08/26,
+Z9536,2,60 días,preparto,3,16,30/07/26,
+Z9537,2,60 días,preparto,3,18.5,20/08/26,
+Z9539,2,60 días,preparto,3,16.5,30/07/26,
+Z9541,2,60 días,preparto,3,15.5,06/08/26,
+Z9542,2,60 días,preparto,3,14,27/08/26,
+Z9544,3,Parto,destete,3,16.5,23/07/26,N1-2-16
+Z9546,2,60 días,preparto,3,14,30/07/26,
+Z9547,2,60 días,preparto,3,16,30/07/26,
+Z9548,2,60 días,preparto,3,14.5,30/07/26,
+Z9550,2,60 días,preparto,3,15,30/07/26,
+Z9552,2,60 días,preparto,3,16,30/07/26,
+Z9553,2,60 días,preparto,3,16.5,27/08/26,
+Z9562,2,60 días,preparto,3,14.5,30/07/26,
+Z9564,2,60 días,preparto,3,17.5,30/07/26,
+Z9565,2,60 días,preparto,3,14.5,20/08/26,
+Z9566,2,60 días,preparto,3,16.5,20/08/26,
+Z9567,2,60 días,preparto,3,14.5,30/07/26,
+Z9570,2,60 días,preparto,3,14.5,30/07/26,
+Z9571,2,60 días,preparto,3,15,30/07/26,
+Z9573,2,60 días,preparto,3,14.5,30/07/26,
+Z9574,2,60 días,preparto,3,16,30/07/26,
+Z9575,2,60 días,preparto,3,16.5,30/07/26,
+Z9576,2,60 días,preparto,3,15,30/07/26,
+Z9577,2,60 días,preparto,3,14.5,30/07/26,
+Z9578,2,60 días,preparto,3,16,06/08/26,
+Z9581,2,60 días,preparto,3,15,06/08/26,
+Z9582,2,60 días,preparto,3,15,06/08/26,
+Z9583,2,60 días,preparto,3,17,06/08/26,
+Z9584,2,60 días,preparto,3,18,30/07/26,
+Z9585,2,60 días,preparto,3,15.5,06/08/26,
+Z9586,2,60 días,preparto,3,18.5,30/07/26,
+Z9592,2,60 días,preparto,3,16,30/07/26,
+Z9594,2,60 días,preparto,3,18,06/08/26,
+Z9595,2,60 días,preparto,3,19,30/07/26,
+Z9598,2,60 días,preparto,3,16,06/08/26,
+Z9600,2,60 días,preparto,3,14.5,06/08/26,
+Z9602,2,60 días,preparto,3,16.5,06/08/26,
+Z9605,2,60 días,preparto,3,18,06/08/26,
+Z9606,2,60 días,preparto,3,15.5,06/08/26,
+Z9607,2,60 días,preparto,3,15,06/08/26,
+Z9608,2,60 días,preparto,3,18,06/08/26,
+Z9609,2,60 días,preparto,3,15,13/08/26,
+Z9610,2,30 días,preparto,3,17,06/08/26,
+Z9611,2,60 días,preparto,3,14,06/08/26,
+Z9613,2,60 días,preparto,3,15,06/08/26,
+Z9614,2,60 días,preparto,3,18,27/08/26,
+Z9617,2,60 días,preparto,3,19.5,06/08/26,
+Z9619,2,60 días,preparto,3,16.5,06/08/26,
+Z9621,2,60 días,preparto,3,17,13/08/26,
+Z9623,2,60 días,preparto,3,17,13/08/26,
+Z9628,2,30 días,preparto,3,15,06/08/26,
+Z9629,2,30 días,preparto,3,14,13/08/26,
+Z9630,2,60 días,preparto,3,19,13/08/26,
+Z9631,2,60 días,preparto,3,17,13/08/26,
+Z9634,2,60 días,preparto,3,17.5,13/08/26,
+Z9638,2,30 días,preparto,3,16,06/08/26,
+Z9641,2,60 días,preparto,3,14,06/08/26,
+Z9643,2,60 días,preparto,3,14.5,27/08/26,
+Z9648,2,60 días,preparto,3,16,13/08/26,
+Z9650,2,60 días,preparto,3,20,13/08/26,
+Z9651,2,60 días,preparto,3,14.5,13/08/26,
+Z9652,2,30 días,preparto,3,19,13/08/26,N1-4-18
+Z9653,2,60 días,preparto,3,16,13/08/26,
+Z9654,2,30 días,preparto,3,16,13/08/26,N1-3-17
+Z9655,2,60 días,preparto,3,14.5,13/08/26,
+Z9656,2,60 días,preparto,3,16,13/08/26,
+Z9659,2,60 días,preparto,3,15,13/08/26,
+Z9660,2,60 días,preparto,3,14,13/08/26,
+Z9661,2,60 días,preparto,3,16.5,13/08/26,
+Z9662,2,30 días,preparto,3,14,13/08/26,N2-2-17
+Z9663,2,60 días,preparto,3,18,13/08/26,
+Z9664,2,60 días,preparto,3,13,13/08/26,
+Z9665,2,60 días,preparto,3,16.5,13/08/26,
+Z9667,2,60 días,preparto,3,15.5,13/08/26,
+Z9669,2,60 días,preparto,3,15,20/08/26,
+Z9671,2,60 días,preparto,3,15,13/08/26,
+Z9672,2,60 días,preparto,3,15,13/08/26,
+Z9673,2,60 días,preparto,3,14.5,13/08/26,
+Z9675,2,60 días,preparto,3,12,20/08/26,
+Z9678,2,60 días,preparto,3,14,13/08/26,
+Z9679,2,60 días,preparto,3,19.5,20/08/26,
+Z9680,2,60 días,preparto,3,15,20/08/26,
+Z9683,2,60 días,preparto,3,17,20/08/26,
+Z9684,2,60 días,preparto,3,14.5,13/08/26,
+Z9685,2,60 días,preparto,3,14,20/08/26,
+Z9687,2,30 días,preparto,3,16.5,20/08/26,V5-11
+Z9688,2,30 días,preparto,3,15.5,27/08/26,V7-6
+Z9690,2,60 días,preparto,3,14,13/08/26,
+Z9691,2,60 días,preparto,3,16,20/08/26,
+Z9692,2,60 días,preparto,3,14.5,20/08/26,
+Z9694,2,60 días,preparto,3,19.5,20/08/26,
+Z9695,2,60 días,preparto,3,14.5,20/08/26,
+Z9696,2,60 días,preparto,3,15,20/08/26,
+Z9698,2,30 días,preparto,3,16,13/08/26,V1-43
+Z9700,2,60 días,preparto,3,17,20/08/26,
+Z9701,2,60 días,preparto,3,18.5,20/08/26,
+Z9702,2,60 días,preparto,3,19,20/08/26,
+Z9706,2,60 días,preparto,3,16,27/08/26,
+Z9708,2,60 días,preparto,3,14,27/08/26,
+Z9709,2,60 días,preparto,3,15,20/08/26,
+Z9711,2,60 días,preparto,3,18.5,27/08/26,
+Z9713,2,60 días,preparto,3,16,20/08/26,
+Z9714,2,60 días,preparto,3,15,20/08/26,
+Z9715,2,Servicio,preparto,3,14.5,29/06/26,
+Z9716,2,60 días,preparto,3,14,27/08/26,
+Z9718,1,Preparto,destete,1,14,01/06/26,
+Z9719,2,60 días,preparto,3,14,27/08/26,
+Z9721,2,60 días,preparto,3,18,27/08/26,
+Z9722,2,30 días,preparto,3,14,20/08/26,V1-40
+Z9727,2,60 días,preparto,3,15.5,27/08/26,
+Z9729,2,60 días,preparto,3,15.5,20/08/26,
+Z9731,2,60 días,preparto,3,14,27/08/26,
+Z9733,2,60 días,preparto,3,14,27/08/26,
+Z9734,2,60 días,preparto,3,16.5,27/08/26,
+Z9736,2,60 días,preparto,3,17.5,27/08/26,
+Z9740,2,60 días,preparto,3,12,27/08/26,
+Z9742,2,60 días,preparto,3,17,27/08/26,
+Z9746,2,60 días,preparto,3,14,27/08/26,
+Z9748,2,60 días,preparto,3,18.5,27/08/26,
+Z9749,2,60 días,preparto,3,18,27/08/26,
+Z9751,2,60 días,preparto,3,15.5,27/08/26,
+Z9752,2,30 días,preparto,3,16,06/08/26,
+Z9753,2,60 días,preparto,3,15,27/08/26,
+Z9755,2,30 días,preparto,3,16.5,27/08/26,V12-52
+Z9756,2,60 días,preparto,3,15,27/08/26,
+Z9757,2,60 días,preparto,3,16,27/08/26,
+Z9759,2,60 días,preparto,3,14.5,27/08/26,
+Z9760,2,30 días,preparto,3,15,13/08/26,N1-4-15
+Z9761,2,30 días,preparto,3,15,06/08/26,
+Z9764,2,60 días,preparto,3,17,27/08/26,
+Z9766,2,30 días,preparto,3,14.5,06/08/26,
+Z9769,2,30 días,preparto,3,16.5,06/08/26,
+Z9770,2,30 días,preparto,3,16.5,06/08/26,
+Z9771,2,30 días,preparto,3,15,06/08/26,
+Z9772,2,30 días,preparto,3,14,06/08/26,
+Z9773,2,30 días,preparto,3,15.5,06/08/26,
+Z9776,2,30 días,preparto,3,17,06/08/26,
+Z9777,2,Servicio,preparto,3,19,21/07/26,V1-11
+Z9779,2,30 días,preparto,3,14.5,06/08/26,
+Z9781,2,Servicio,preparto,3,11,04/08/26,N3-2-16
+Z9783,2,30 días,preparto,3,17,06/08/26,
+Z9785,2,30 días,preparto,3,15.5,06/08/26,
+Z9787,2,30 días,preparto,3,12,06/08/26,
+Z9789,2,30 días,preparto,3,12,06/08/26,
+Z9790,2,30 días,preparto,3,15.5,06/08/26,
+Z9792,2,30 días,preparto,3,16,06/08/26,
+Z9793,2,30 días,preparto,3,16,06/08/26,
+Z9797,2,30 días,preparto,3,16,06/08/26,
+Z9798,2,30 días,preparto,3,15.5,06/08/26,N1-4-8
+Z9799,2,30 días,preparto,3,14,13/08/26,N1-2-4
+Z9804,2,30 días,preparto,3,15,13/08/26,
+Z9805,2,30 días,preparto,3,15,13/08/26,
+Z9806,2,30 días,preparto,3,16,13/08/26,N2-3-5
+Z9807,2,Servicio,preparto,3,12,04/08/26,N3-4-18
+Z9808,2,30 días,preparto,3,18,06/08/26,
+Z9809,2,30 días,preparto,3,14,13/08/26,
+Z9810,2,30 días,preparto,3,16.5,13/08/26,N1-1-17
+Z9813,2,30 días,preparto,3,14,13/08/26,N1-2-6
+Z9815,2,30 días,preparto,3,14.5,20/08/26,N2-1-13
+Z9818,2,30 días,preparto,3,16,13/08/26,N2-3-19
+Z9822,2,30 días,preparto,3,15.5,20/08/26,N2-2-11
+Z9823,2,30 días,preparto,3,17,13/08/26,N1-2-5
+Z9825,2,Servicio,preparto,3,12,13/07/26,N1-1-19
+Z9827,2,30 días,preparto,3,14,20/08/26,V1-34
+Z9829,2,30 días,preparto,3,15.5,20/08/26,N2-1-15
+Z9830,2,30 días,preparto,3,16,20/08/26,N2-4-10
+Z9831,2,Preparto,destete,2,16,24/07/26,N1-3-18
+Z9834,2,30 días,preparto,3,17,13/08/26,N2-4-11
+Z9835,2,Preparto,destete,2,14,31/07/26,V4-1
+Z9836,2,30 días,preparto,3,17,20/08/26,V1-38
+Z9837,2,30 días,preparto,3,17,13/08/26,N2-4-16
+Z9838,2,30 días,preparto,3,17,13/08/26,N2-3-18
+Z9840,2,30 días,preparto,3,17.5,13/08/26,N2-1-17
+Z9841,2,Preparto,destete,2,15,26/06/26,N2-2-19
+Z9842,2,30 días,preparto,3,16.5,13/08/26,N2-3-1
+Z9843,2,30 días,preparto,3,15,20/08/26,V1-46
+Z9845,2,Preparto,destete,2,18,27/07/26,N2-1-10
+Z9846,2,30 días,preparto,3,14,13/08/26,N2-3-2
+Z9847,2,30 días,preparto,3,16,13/08/26,N2-4-15
+Z9848,2,30 días,preparto,3,14.5,20/08/26,V1-52
+Z9849,2,30 días,preparto,3,16.5,20/08/26,
+Z9851,2,30 días,preparto,3,15,13/08/26,N2-3-13
+Z9852,2,30 días,preparto,3,16.5,20/08/26,V1-33
+Z9853,2,30 días,preparto,3,15.5,20/08/26,V1-16
+Z9854,2,30 días,preparto,3,15,23/07/26,N5-3-7
+Z9859,2,30 días,preparto,3,17,20/08/26,V1-37
+Z9860,2,Preparto,destete,2,16,21/07/26,N5-1-17
+Z9861,2,30 días,preparto,3,16,20/08/26,V1-19
+Z9862,2,30 días,preparto,3,14.5,20/08/26,V1-10
+Z9867,2,30 días,preparto,3,14,20/08/26,V1-24
+Z9870,2,Preparto,destete,2,17,21/07/26,N1-2-17
+Z9871,2,Preparto,destete,2,19,21/07/26,N1-4-18
+Z9873,2,30 días,preparto,3,14,20/08/26,V1-9
+Z9876,2,30 días,preparto,3,15,27/08/26,V7-12
+Z9877,2,30 días,preparto,3,16,27/08/26,V8-8
+Z9878,2,30 días,preparto,3,15.5,20/08/26,V5-07
+Z9880,2,30 días,preparto,3,14,20/08/26,V1-22
+Z9884,2,Preparto,destete,2,15,19/07/26,N1-3-11
+Z9889,2,30 días,preparto,3,17,27/08/26,V8-12
+Z9891,2,30 días,preparto,3,15.5,27/08/26,V12-21
+Z9892,2,30 días,preparto,3,15,27/08/26,V9-6
+Z9893,1,60 días,preparto,2,17.5,07/05/26,
+Z9894,2,Servicio,preparto,3,13.5,27/07/26,V12-29
+Z9896,2,30 días,preparto,3,16,27/08/26,V12-28
+Z9897,2,Servicio,preparto,3,11,31/07/26,V13-33
+Z9898,2,30 días,preparto,3,16.5,27/08/26,V10-8
+Z9899,2,Preparto,destete,2,18,04/07/26,V12-18
+Z9900,2,30 días,preparto,3,18,27/08/26,V10-9
+Z9903,2,30 días,preparto,3,16,27/08/26,V12-50
+Z9905,2,30 días,preparto,3,15,27/08/26,V9-7
+Z9906,2,Preparto,destete,2,13,26/07/26,N2-4-12
+Z9907,2,Preparto,destete,2,16,29/07/26,V1-20
+Z9908,2,Preparto,destete,2,16,30/07/26,V3-5
+Z9909,2,30 días,preparto,3,17.5,27/08/26,V12-16
+Z9912,2,Preparto,destete,2,18,07/08/26,V13-16
+Z9914,2,Preparto,destete,2,14,27/07/26,N2-4-4
+Z9915,2,Servicio,preparto,3,13,31/07/26,V13-34
+Z9916,2,Preparto,destete,2,17,28/07/26,V1-22
+Z9917,2,Servicio,preparto,3,12,03/08/26,N3-2-4
+Z9924,2,Servicio,preparto,3,14,03/08/26,V14-10
+Z9925,2,Servicio,preparto,3,14,31/07/26,V13-38
+Z9927,2,Servicio,preparto,3,12.5,30/07/26,V13-36
+Z9928,1,60 días,preparto,2,15,07/05/26,
+Z9929,2,30 días,preparto,3,16,27/08/26,V13-46
+Z9930,1,60 días,preparto,2,14.5,07/05/26,
+Z9931,2,Preparto,destete,2,13,02/08/26,V7-3
+Z9932,2,Servicio,preparto,3,13,31/07/26,V13-39
+Z9934,2,Servicio,preparto,3,17,04/08/26,V14-03
+Z9935,2,Servicio,preparto,3,14,03/08/26,V14-08
+Z9938,1,60 días,preparto,2,13,14/05/26,
+Z9939,2,Servicio,preparto,3,13,04/08/26,N3-3-5
+Z9940,2,Servicio,preparto,3,16,31/07/26,V14-06
+Z9944,2,Preparto,destete,2,7,12/07/26,N3-3-7
+Z9950,2,Preparto,destete,2,16,04/08/26,V9-8
+Z9954,2,Preparto,destete,2,11,17/07/26,N4-1-15
+Z9957,2,Preparto,destete,2,15,07/07/26,
+Z9958,2,Servicio,preparto,3,11,04/08/26,N3-3-16
+Z9962,1,60 días,preparto,2,14.5,14/05/26,
+Z9963,2,Servicio,preparto,3,13,05/08/26,N4-4-19
+Z9964,2,Preparto,destete,2,10,09/08/26,V14-13
+Z9966,2,Preparto,destete,2,16,11/08/26,N3-4-14
+Z9968,2,Servicio,preparto,3,11,05/08/26,N4-2-8
+Z9971,2,Servicio,preparto,3,13,07/08/26,N4-3-12
+Z9973,2,Preparto,destete,2,14,08/08/26,V13-17
+Z9974,2,Servicio,preparto,3,13,06/08/26,N4-2-15
+Z9975,1,Preparto,destete,1,15,07/07/26,
+Z9979,2,Servicio,preparto,3,12,06/08/26,N4-3-10
+Z9980,2,Preparto,destete,2,14,17/07/26,N4-3-9
+Z9981,2,Preparto,destete,2,18,17/07/26,N4-3-17
+Z9983,2,Preparto,destete,2,18,18/07/26,N4-4-14
+Z9984,2,30 días,preparto,3,19,23/07/26,N5-3-4
+Z9986,2,Preparto,destete,2,13,17/07/26,N4-4-8
+Z9987,2,Preparto,destete,2,11,08/08/26,V13-49
+Z9988,2,Preparto,destete,2,14,19/07/26,N5-2-7
+Z9993,2,Preparto,destete,2,11,17/07/26,N4-4-3
+Z9994,2,Preparto,destete,2,15,17/07/26,N5-4-11
+Z9995,2,Preparto,destete,2,18,18/07/26,N5-4-19
+Z9998,2,Preparto,destete,2,16,21/07/26,N5-4-13
